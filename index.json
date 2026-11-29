@@ -242782,6 +242782,25 @@
     "votes": 7
   },
   {
+    "id": 3913508,
+    "url": "https://hackerone.com/reports/3913508",
+    "title": "WordPress core-updater extracted-installer race: full pre-authentication-to-RCE PoC",
+    "visibility": "full",
+    "program": "WordPress",
+    "program_handle": "wordpress",
+    "reporter": "umutbayram3806",
+    "severity": "low",
+    "cvss": null,
+    "weakness": "Improper Access Control - Generic",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-08-03",
+    "disclosed_at": "2026-11-29T07:17:50.117Z",
+    "votes": 2
+  },
+  {
     "id": 3915935,
     "url": "https://hackerone.com/reports/3915935",
     "title": "Heap Use-After-Free in Materialized_cursor::open via SYS_REFCURSOR Array Reallocation",

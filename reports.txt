@@ -12422,6 +12422,7 @@ https://hackerone.com/reports/3911605 | SMTP CRLF injection in custom SMTP recip
 https://hackerone.com/reports/3911968 | Heap use-after-free (write) in mev_forget_socket() via reentrant curl_easy_pause() — incomplete fix for CVE-2026-9080
 https://hackerone.com/reports/3913007 | SMTP header injection via C-escape `\r` in the recipient display name
 https://hackerone.com/reports/3913012 | Persistent SMTP header injection via identity `organization` / `name`
+https://hackerone.com/reports/3913508 | WordPress core-updater extracted-installer race: full pre-authentication-to-RCE PoC
 https://hackerone.com/reports/3915935 | Heap Use-After-Free in Materialized_cursor::open via SYS_REFCURSOR Array Reallocation
 https://hackerone.com/reports/3916059 | CVE-2026-18924: HTTP/2 server push UAF
 https://hackerone.com/reports/3917775 | curl Missing Sec-WebSocket-Accept Verification Enables MITM WebSocket Session Hijacking
