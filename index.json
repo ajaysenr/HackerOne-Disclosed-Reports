@@ -248126,6 +248126,27 @@
     "votes": 1
   },
   {
+    "id": 4237284,
+    "url": "https://hackerone.com/reports/4237284",
+    "title": "CVE-2026-125702: failed redirect another protocol upload UAF",
+    "visibility": "full",
+    "program": "curl",
+    "program_handle": "curl",
+    "reporter": "wakefield",
+    "severity": "medium",
+    "cvss": null,
+    "weakness": "Use After Free",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-125702"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-11-25",
+    "disclosed_at": "2026-11-30T16:09:48.730Z",
+    "votes": 6
+  },
+  {
     "id": 4247943,
     "url": "https://hackerone.com/reports/4247943",
     "title": "Schannel: CURLSSLOPT_AUTO_CLIENT_CERT authenticates after cross-origin redirect via session cache",

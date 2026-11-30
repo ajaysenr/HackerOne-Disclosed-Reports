@@ -12689,4 +12689,5 @@ https://hackerone.com/reports/4224454 | Use-after-free read of the CURLOPT_RESOL
 https://hackerone.com/reports/4227402 | Multiple Vulnerabilities in curl/libcurl URL Parser (RFC3986 Compliance Issues)
 https://hackerone.com/reports/4228805 | SQL injection via includebanner array keys in zone-include.php
 https://hackerone.com/reports/4235206 | Reflected XSS through the ct0 delivery parameter
+https://hackerone.com/reports/4237284 | CVE-2026-125702: failed redirect another protocol upload UAF
 https://hackerone.com/reports/4247943 | Schannel: CURLSSLOPT_AUTO_CLIENT_CERT authenticates after cross-origin redirect via session cache
