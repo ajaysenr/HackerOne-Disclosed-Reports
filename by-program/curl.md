@@ -1,4 +1,4 @@
-# curl — Disclosed Reports (690 total)
+# curl — Disclosed Reports (691 total)
 
 Sorted by bounty amount, then severity, then votes. Reports with no bounty shown at the bottom.
 
@@ -691,6 +691,7 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 685 | [3971538](../reports/3971538.md) | 27: IMAP custom FETCH listing classification skips literal b | None | — | 0 | [giant_anteater](https://hackerone.com/giant_anteater) | 2026-09-10 |
 | 686 | [4022568](../reports/4022568.md) | CVE-2026-92389: TFTP direction confusion | None | — | 0 | [giant_anteater](https://hackerone.com/giant_anteater) | 2026-10-14 |
 | 687 | [3973245](../reports/3973245.md) | 55: Heap-buffer-overflow read in `curl_formadd_ccsid()` with | None | — | 0 | [giant_anteater](https://hackerone.com/giant_anteater) | 2026-09-10 |
-| 688 | [3973135](../reports/3973135.md) | CVE-2026-86409: stale SigV4 headers sent unintended | None | — | 0 | [giant_anteater](https://hackerone.com/giant_anteater) | 2026-10-14 |
-| 689 | [4033108](../reports/4033108.md) | Retry-independent time-condition HTTP/2 UAF | None | — | 0 | [cmeister2](https://hackerone.com/cmeister2) | 2026-10-14 |
-| 690 | [3972357](../reports/3972357.md) | CVE-2026-87862: HSTS cache import drops longer-lived child | None | — | 0 | [giant_anteater](https://hackerone.com/giant_anteater) | 2026-10-14 |
+| 688 | [4247943](../reports/4247943.md) | Schannel: CURLSSLOPT_AUTO_CLIENT_CERT authenticates after cr | None | — | 0 | [ayman005](https://hackerone.com/ayman005) | 2026-11-30 |
+| 689 | [3973135](../reports/3973135.md) | CVE-2026-86409: stale SigV4 headers sent unintended | None | — | 0 | [giant_anteater](https://hackerone.com/giant_anteater) | 2026-10-14 |
+| 690 | [4033108](../reports/4033108.md) | Retry-independent time-condition HTTP/2 UAF | None | — | 0 | [cmeister2](https://hackerone.com/cmeister2) | 2026-10-14 |
+| 691 | [3972357](../reports/3972357.md) | CVE-2026-87862: HSTS cache import drops longer-lived child | None | — | 0 | [giant_anteater](https://hackerone.com/giant_anteater) | 2026-10-14 |

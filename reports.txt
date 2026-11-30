@@ -12253,6 +12253,7 @@ https://hackerone.com/reports/3754343 | CVE-2026-9546: sending old referer
 https://hackerone.com/reports/3756699 | lib/ldap.c follows attacker-controlled LDAP referrals and binds to a second server; WinLDAP builds leak current logon credentials (confirmed on Window
 https://hackerone.com/reports/3760016 | Node.js WebCrypto AES Integer Overflow Leads to Remote Process Abort (DoS)
 https://hackerone.com/reports/3761342 | Permission Model: --allow-fs-read/--allow-fs-write radix-tree prefix-boundary over-grant
+https://hackerone.com/reports/3761455 | Stord HTML Injection in Contact Form
 https://hackerone.com/reports/3761647 | TLS conn reuse and session cache ignore fsslctx callback and ssl_config_data flags ( incomplete fix variant of 7541ae569 )
 https://hackerone.com/reports/3761789 | Mentioned unites are at the same time .Then we have to increase the bounty.
 https://hackerone.com/reports/3764217 | Any installed app can force immediate logout and persistent DOS of authenticated Basecamp sessions via unprotected exported StartActivity
@@ -12688,3 +12689,4 @@ https://hackerone.com/reports/4224454 | Use-after-free read of the CURLOPT_RESOL
 https://hackerone.com/reports/4227402 | Multiple Vulnerabilities in curl/libcurl URL Parser (RFC3986 Compliance Issues)
 https://hackerone.com/reports/4228805 | SQL injection via includebanner array keys in zone-include.php
 https://hackerone.com/reports/4235206 | Reflected XSS through the ct0 delivery parameter
+https://hackerone.com/reports/4247943 | Schannel: CURLSSLOPT_AUTO_CLIENT_CERT authenticates after cross-origin redirect via session cache

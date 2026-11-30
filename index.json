@@ -239455,6 +239455,25 @@
     "votes": 1
   },
   {
+    "id": 3761455,
+    "url": "https://hackerone.com/reports/3761455",
+    "title": "Stord HTML Injection in Contact Form",
+    "visibility": "full",
+    "program": "Essity",
+    "program_handle": "essity",
+    "reporter": "oxel2rsh",
+    "severity": "medium",
+    "cvss": null,
+    "weakness": "XSS Targeting HTML Attributes",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "URL",
+    "reported_at": "2026-05-25",
+    "disclosed_at": "2026-11-30T10:09:54.078Z",
+    "votes": 4
+  },
+  {
     "id": 3761647,
     "url": "https://hackerone.com/reports/3761647",
     "title": "TLS conn reuse and session cache ignore fsslctx callback and ssl_config_data flags ( incomplete fix variant of 7541ae569 )",
@@ -248105,5 +248124,24 @@
     "reported_at": "2026-11-24",
     "disclosed_at": "2026-11-25T10:55:48.002Z",
     "votes": 1
+  },
+  {
+    "id": 4247943,
+    "url": "https://hackerone.com/reports/4247943",
+    "title": "Schannel: CURLSSLOPT_AUTO_CLIENT_CERT authenticates after cross-origin redirect via session cache",
+    "visibility": "full",
+    "program": "curl",
+    "program_handle": "curl",
+    "reporter": "ayman005",
+    "severity": "none",
+    "cvss": null,
+    "weakness": "Authentication Bypass by Primary Weakness",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "duplicate",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-11-28",
+    "disclosed_at": "2026-11-30T10:23:22.860Z",
+    "votes": 0
   }
 ]

@@ -1,4 +1,4 @@
-# Weakness: Authentication Bypass by Primary Weakness (19 reports)
+# Weakness: Authentication Bypass by Primary Weakness (20 reports)
 
 *Sorted by bounty amount, then severity, then votes.*
 
@@ -23,3 +23,4 @@
 | 17 | [3636244](../reports/3636244.md) | HackerOne Vulnerability Report: libcurl SSL/TLS Identity Leakage  | [curl](../by-program/curl.md) | None | — | 26 |
 | 18 | [3973121](../reports/3973121.md) | 11: `CURLOPT_FORBID_REUSE` silently lost on multiplexed HTTP/2 co | [curl](../by-program/curl.md) | None | — | 2 |
 | 19 | [3973190](../reports/3973190.md) | CVE-2026-86411: FTP connection reuse inherits client-certificate | [curl](../by-program/curl.md) | None | — | 0 |
+| 20 | [4247943](../reports/4247943.md) | Schannel: CURLSSLOPT_AUTO_CLIENT_CERT authenticates after cross-o | [curl](../by-program/curl.md) | None | — | 0 |
