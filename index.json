@@ -247527,6 +247527,27 @@
     "votes": 1
   },
   {
+    "id": 4133874,
+    "url": "https://hackerone.com/reports/4133874",
+    "title": "SSRF Protection Bypass via IPv4-Compatible IPv6 Addresses in private_address_check",
+    "visibility": "no-content",
+    "program": "HackerOne",
+    "program_handle": "security",
+    "reporter": "aidenh1",
+    "severity": "low",
+    "cvss": null,
+    "weakness": "Server-Side Request Forgery (SSRF)",
+    "bounty": 200.0,
+    "cve_ids": [
+      "CVE-2026-72916"
+    ],
+    "substate": "resolved",
+    "asset_type": "URL",
+    "reported_at": "2026-10-21",
+    "disclosed_at": "2026-12-01T04:30:39.923Z",
+    "votes": 7
+  },
+  {
     "id": 4135291,
     "url": "https://hackerone.com/reports/4135291",
     "title": "Heap-use-after-free in libcurl's multi event machinery (curl_multi_remove_handle() from a socket callback nested under a notify callback)",

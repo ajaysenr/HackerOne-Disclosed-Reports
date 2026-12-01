@@ -12659,6 +12659,7 @@ https://hackerone.com/reports/4129950 | IDN decoding inserts authority delimiter
 https://hackerone.com/reports/4130124 | server filename with control characters printed to terminal (`-J`)
 https://hackerone.com/reports/4131903 | A server response that answers nothing is used as the next transfer's reply — and with IMAP, a fully compliant server does this by accident
 https://hackerone.com/reports/4132132 | POP3: data after the end-of-body terminator is written into the retrieved message
+https://hackerone.com/reports/4133874 | SSRF Protection Bypass via IPv4-Compatible IPv6 Addresses in private_address_check
 https://hackerone.com/reports/4135291 | Heap-use-after-free in libcurl's multi event machinery (curl_multi_remove_handle() from a socket callback nested under a notify callback)
 https://hackerone.com/reports/4135826 | --cert-status with OpenSSL accepts a stapled OCSP response of any age when it lacks nextUpdate (revoked certificate keeps passing)
 https://hackerone.com/reports/4136767 | CVE-2026-115529: Schannel TLS auto client session resumption
