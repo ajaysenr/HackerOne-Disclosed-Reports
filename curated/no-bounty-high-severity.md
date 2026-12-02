@@ -1,4 +1,4 @@
-# High/Critical Severity — No Bounty Paid (2470 total)
+# High/Critical Severity — No Bounty Paid (2471 total)
 
 High or Critical severity reports that received no bounty. Useful for understanding out-of-scope rulings, informative closures, and program policy gaps.
 
@@ -654,6 +654,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [1433581](../reports/1433581.md) | The Return of the Grinch | [h1-ctf](../by-program/h1-ctf.md) | Critical | Resolved | 8 |
 | [392311](../reports/392311.md) | Malware in `active-support` gem | [RubyGems](../by-program/rubygems.md) | Critical | Resolved | 8 |
 | [683024](../reports/683024.md) | Unrestricted File Upload | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | Critical | Resolved | 8 |
+| [3883762](../reports/3883762.md) | DNS rebinding vulnerability allows browser-based control of datab | [IBM](../by-program/ibm.md) | Critical — CVSS 9.6 | Resolved | 8 |
 | [858674](../reports/858674.md) | [wireguard-wrapper] Command Injection via insecure command concat | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | Critical | Resolved | 8 |
 | [460642](../reports/460642.md) | HTTP PUT method enabled | [RATELIMITED](../by-program/ratelimited.md) | Critical | Spam | 8 |
 | [226712](../reports/226712.md) | Broken Authentication & Session Management - Failure to Invalidat | [Paragon Initiative Enterprises](../by-program/paragonie.md) | Critical | Not Applicable | 8 |

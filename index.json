@@ -242179,6 +242179,25 @@
     "votes": 6
   },
   {
+    "id": 3883762,
+    "url": "https://hackerone.com/reports/3883762",
+    "title": "DNS rebinding vulnerability allows browser-based control of database management tools",
+    "visibility": "no-content",
+    "program": "IBM",
+    "program_handle": "ibm",
+    "reporter": "avishaigonen",
+    "severity": "critical",
+    "cvss": 9.6,
+    "weakness": "Improper Authentication - Generic",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "OTHER",
+    "reported_at": "2026-07-23",
+    "disclosed_at": "2026-12-01T16:02:41.452Z",
+    "votes": 8
+  },
+  {
     "id": 3883840,
     "url": "https://hackerone.com/reports/3883840",
     "title": "Cross-agency disclosure in website listing",
@@ -243287,6 +243306,25 @@
     "reported_at": "2026-08-15",
     "disclosed_at": "2026-11-05T14:18:24.953Z",
     "votes": 5
+  },
+  {
+    "id": 3943272,
+    "url": "https://hackerone.com/reports/3943272",
+    "title": "SSRF via Service Configuration",
+    "visibility": "no-content",
+    "program": "IBM",
+    "program_handle": "ibm",
+    "reporter": "570rm_",
+    "severity": null,
+    "cvss": null,
+    "weakness": "Server-Side Request Forgery (SSRF)",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "OTHER",
+    "reported_at": "2026-08-16",
+    "disclosed_at": "2026-12-01T16:04:41.719Z",
+    "votes": 10
   },
   {
     "id": 3943339,
@@ -247701,6 +247739,25 @@
     "reported_at": "2026-10-28",
     "disclosed_at": "2026-11-10T15:05:41.660Z",
     "votes": 3
+  },
+  {
+    "id": 4162843,
+    "url": "https://hackerone.com/reports/4162843",
+    "title": "Inconsistent Authorization Allows Glossary Terminology Flag Updates Without `\"glossary.edit\"`",
+    "visibility": "full",
+    "program": "Weblate",
+    "program_handle": "weblate",
+    "reporter": "4upasta",
+    "severity": "medium",
+    "cvss": null,
+    "weakness": "Improper Access Control - Generic",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-10-31",
+    "disclosed_at": "2026-12-02T09:50:18.145Z",
+    "votes": 1
   },
   {
     "id": 4166602,
