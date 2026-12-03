@@ -12312,6 +12312,7 @@ https://hackerone.com/reports/3791191 | Trailing-Dot Hostname in Redirect Silent
 https://hackerone.com/reports/3793243 | Reflected XSS in stats‑video.php via improperly encoded URL parameters
 https://hackerone.com/reports/3793260 | CVE-2026-11856: cross-origin Digest auth state leak
 https://hackerone.com/reports/3793495 | Incomplete Suppression of  Transfer-Encoding: chunked Header in HTTP/2 After Redirect From HTTP/1.1
+https://hackerone.com/reports/3794259 | Unauthenticated .NET SOAP services on www.████████ expose a hidden B2B distributor directory and global download analytics
 https://hackerone.com/reports/3795615 | Duplicate chunked Transfer-Encoding lets a malicious origin smuggle a response across reused HTTP proxy connections
 https://hackerone.com/reports/3795657 | dns.resolveAny() Aborts the Node.js Process When a DNS Response Contains More Than 256 A Records
 https://hackerone.com/reports/3795900 | node:sqlite SQLTagStore Iterator Replay Lets Attacker Re-Execute Victim-Bound Writes Indefinitely
@@ -12524,6 +12525,8 @@ https://hackerone.com/reports/3979217 | Cross-account webhook takeover: PUT and 
 https://hackerone.com/reports/3981292 | Cross-account XSS on app.basecamp.com: oEmbed option injection chained through Turbo defeats the CSP nonce
 https://hackerone.com/reports/3981716 | Cross-origin redirect reuses a pooled Negotiate-authenticated connection from an unrelated transfer
 https://hackerone.com/reports/3981932 | CSRF in tracker invocation page
+https://hackerone.com/reports/3986567 | Authentication Bypass via CVE-2023-45023 in TYPO3 femanager on ████████
+https://hackerone.com/reports/3986667 | Stored XSS in TYPO3 femanager backend via unsanitized registration fields on ████████
 https://hackerone.com/reports/3987499 | Client-Side Denial of Service (DoS) via Memory Exhaustion on Password Reset Endpoint
 https://hackerone.com/reports/3988961 | Stored XSS on the public Pontoon dashboards: the latest-activity tooltip re-parses a contributor's account address as HTML
 https://hackerone.com/reports/3989514 | CVE-2026-87866: wolfSSL public-key pinning bypass
@@ -12596,6 +12599,7 @@ https://hackerone.com/reports/4081135 | Privilege escalation via unfiltered role
 https://hackerone.com/reports/4082665 | ActionText `to_markdown` still allows `javascript:` links in kramdown via Rails-generated table cells after PR #58754
 https://hackerone.com/reports/4085412 | Rustls backend discloses out-of-bounds heap data during legal IMAP upload cancellation
 https://hackerone.com/reports/4088592 | CPU-based Denial of Service in translation-finder via O(N²) per-result wildcard mask matching
+https://hackerone.com/reports/4089063 | Dot-segment request canonicalization crosses cache route identity
 https://hackerone.com/reports/4093443 | Cookie attribute truncation in curl drops Secure/HttpOnly protections
 https://hackerone.com/reports/4094236 | Billion laughs entity expansion in Qt .ts discovery: a crafted ~950 KB file forces ~55 MB of XML expansion per parse, cost scales with crafted file c
 https://hackerone.com/reports/4098761 | HTTP/1.1 connection reuse returns unsolicited server data as the next request's response (regression in 8.22.0)
@@ -12666,6 +12670,7 @@ https://hackerone.com/reports/4135291 | Heap-use-after-free in libcurl's multi e
 https://hackerone.com/reports/4135826 | --cert-status with OpenSSL accepts a stapled OCSP response of any age when it lacks nextUpdate (revoked certificate keeps passing)
 https://hackerone.com/reports/4136767 | CVE-2026-115529: Schannel TLS auto client session resumption
 https://hackerone.com/reports/4137523 | CURL_NETRC_REQUIRED sends the URL password when the .netrc file has no matching entry
+https://hackerone.com/reports/4145445 | Unauthenticated disclosure of trashed/draft post content via o2 read API suppress_filters bypass on make.wordpress.org
 https://hackerone.com/reports/4147581 | Incomplete IDN hostname check on the transfer path can lead to credential disclosure to an unintended host
 https://hackerone.com/reports/4151790 | Public board pages are served Cache-Control: public with no Vary: Cookie, so a   signed-in visitor's response is cached at the edge and returned to ev
 https://hackerone.com/reports/4152553 | Unauthenticated Disclosure of Private, Draft, and Password-Protected Post Content via Core Read-Permission Bypass in SCF Reference Fields
@@ -12695,3 +12700,6 @@ https://hackerone.com/reports/4228805 | SQL injection via includebanner array ke
 https://hackerone.com/reports/4235206 | Reflected XSS through the ct0 delivery parameter
 https://hackerone.com/reports/4237284 | CVE-2026-125702: failed redirect another protocol upload UAF
 https://hackerone.com/reports/4247943 | Schannel: CURLSSLOPT_AUTO_CLIENT_CERT authenticates after cross-origin redirect via session cache
+https://hackerone.com/reports/4257154 | Set-Cookie whose first Domain attribute does not match is dropped whole, discarding the matching later Domain (RFC 6265 5.3)
+https://hackerone.com/reports/4260460 | CRLF injection in the XOAUTH2 bearer token allows HTTP header injection and HTTP/1.1 request splitting
+https://hackerone.com/reports/4260611 | Quadratic-time parsing of an FTP PASV reply can stall curl

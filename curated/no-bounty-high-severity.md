@@ -1,4 +1,4 @@
-# High/Critical Severity — No Bounty Paid (2471 total)
+# High/Critical Severity — No Bounty Paid (2475 total)
 
 High or Critical severity reports that received no bounty. Useful for understanding out-of-scope rulings, informative closures, and program policy gaps.
 
@@ -1853,6 +1853,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [268805](../reports/268805.md) | CVE-2017-13008 The IEEE 802.11 parser in tcpdump before 4.9.2 has | [Internet Bug Bounty](../by-program/ibb.md) | High — CVSS 7.3 | Resolved | 11 |
 | [216699](../reports/216699.md) | SQL Injection vulnerability in a DoD website | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | High | Resolved | 11 |
 | [507159](../reports/507159.md) | [fileview] Inadequate Output Encoding and Escaping  | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | High — CVSS 7.1 | Resolved | 11 |
+| [4145445](../reports/4145445.md) | Unauthenticated disclosure of trashed/draft post content via o2 r | [WordPress](../by-program/wordpress.md) | High | Resolved | 11 |
 | [308355](../reports/308355.md) | Opcode Cache | [VK.com](../by-program/vkcom.md) | High | Resolved | 11 |
 | [2915426](../reports/2915426.md) | Git repository found | [curl](../by-program/curl.md) | High | Not Applicable | 10 |
 | [181677](../reports/181677.md) | NULL pointer dereference when parsing ternary operators | [shopify-scripts](../by-program/shopify-scripts.md) | High | Resolved | 10 |
@@ -2080,6 +2081,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [315760](../reports/315760.md) | Path Traversal on Resolve-Path | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | High — CVSS 8.6 | Resolved | 7 |
 | [319003](../reports/319003.md) | [stattic] Inproper path validation leads to Path Traversal and al | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | High — CVSS 8.6 | Resolved | 7 |
 | [1066083](../reports/1066083.md) | ███████mill is vulnerable to cross site request forgery that lead | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | High | Resolved | 7 |
+| [4260460](../reports/4260460.md) | CRLF injection in the XOAUTH2 bearer token allows HTTP header inj | [curl](../by-program/curl.md) | High | Not Applicable | 7 |
 | [982130](../reports/982130.md) | Fetching the update json scheme from concrete5 over HTTP leads to | [Concrete CMS](../by-program/concretecms.md) | High — CVSS 7.6 | Resolved | 6 |
 | [664044](../reports/664044.md) | App Takeover ( makerdao.herokuapp.com ) | [BlockDev Sp. Z o.o](../by-program/makerdao_bbp.md) | High | Not Applicable | 6 |
 | [852413](../reports/852413.md) | SSRF in my.stripo.email | [Stripo Inc](../by-program/stripo.md) | High | Resolved | 6 |
@@ -2248,6 +2250,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [2928785](../reports/2928785.md) | ASP.NET Application Trace Enabled | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | High | Resolved | 4 |
 | [888021](../reports/888021.md) | [wappalyzer] ReDoS allows an attacker to completely break Wappaly | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | High | Resolved | 4 |
 | [1422641](../reports/1422641.md) | Wrong settings in ADF Faces leads to information disclosure | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | High | Resolved | 4 |
+| [4260611](../reports/4260611.md) | Quadratic-time parsing of an FTP PASV reply can stall curl | [curl](../by-program/curl.md) | High | Not Applicable | 4 |
 | [3871816](../reports/3871816.md) | Unauthenticated private CSV export of Meetup organizer PII via br | [WordPress](../by-program/wordpress.md) | High — CVSS 8.7 | Resolved | 4 |
 | [192110](../reports/192110.md) | SQL Injection vulnerability in a DoD website | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | High | Resolved | 4 |
 | [1304490](../reports/1304490.md) | i can join without user and pass in this website  https://argocd. | [UPchieve](../by-program/upchieve.md) | High | Not Applicable | 4 |
@@ -2440,6 +2443,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [4030333](../reports/4030333.md) | CVE-2026-92392: HTTP/2 upload Use-After-Free | [curl](../by-program/curl.md) | High | Resolved | 1 |
 | [790623](../reports/790623.md) | [sirloin] Web Server Directory Traversal via Crafted GET Request | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | High | Resolved | 1 |
 | [692360](../reports/692360.md) | UNRESTRICTED FILE UPLOAD AT chat.makerdao.com | [BlockDev Sp. Z o.o](../by-program/makerdao_bbp.md) | High | Not Applicable | 1 |
+| [3794259](../reports/3794259.md) | Unauthenticated .NET SOAP services on www.████████ expose a hidde | [Essity](../by-program/essity.md) | High | Resolved | 1 |
 | [877515](../reports/877515.md) | [keyd] Prototype pollution | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | High | Resolved | 1 |
 | [506791](../reports/506791.md) | Pippo XML Entity Expansion (Billion Laughs Attack) | [Central Security Project](../by-program/central-security-project.md) | High — CVSS 8.3 | Informative | 1 |
 | [287666](../reports/287666.md) | CVE-2017-13089 wget stack smash | [Internet Bug Bounty](../by-program/ibb.md) | High — CVSS 8.8 | Resolved | 1 |

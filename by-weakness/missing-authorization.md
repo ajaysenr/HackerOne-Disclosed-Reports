@@ -1,4 +1,4 @@
-# Weakness: Missing Authorization (7 reports)
+# Weakness: Missing Authorization (8 reports)
 
 *Sorted by bounty amount, then severity, then votes.*
 
@@ -11,3 +11,4 @@
 | 5 | [3780695](../reports/3780695.md) | SELECT ... INTO OUTFILE does not enforce the FILE WRITE privilege | [SingleStore](../by-program/singlestore.md) | High | — | 4 |
 | 6 | [963161](../reports/963161.md) | Unauthorized access to choice.av.ru control panel | [Azbuka Vkusa](../by-program/av.md) | Medium — CVSS 6.5 | — | 8 |
 | 7 | [3839914](../reports/3839914.md) | Unauthenticated Plugin Settings Modification on Three Crocoblock/ | [Essity](../by-program/essity.md) | Medium | — | 3 |
+| 8 | [3986567](../reports/3986567.md) | Authentication Bypass via CVE-2023-45023 in TYPO3 femanager on ██ | [Essity](../by-program/essity.md) | Medium | — | 1 |

@@ -1,4 +1,4 @@
-# Reports with CVE Assignments (2105 total)
+# Reports with CVE Assignments (2106 total)
 
 | # | Report | Title | CVE IDs | Severity | Bounty | Votes |
 |---|---|---|---|---|---|---|
@@ -2017,93 +2017,94 @@
 | 2013 | [3971985](../reports/3971985.md) | Reflected XSS in popup invocation options | CVE-2026-108565 | Medium — CVSS 4.7 | — | 1 |
 | 2014 | [3793243](../reports/3793243.md) | Reflected XSS in stats‑video.php via improperly encoded | CVE-2026-50745 | Medium — CVSS 4.7 | — | 1 |
 | 2015 | [3751712](../reports/3751712.md) | CVE-2026-9547: SSH improper host validation | CVE-2026-9547 | None | — | 1 |
-| 2016 | [3993870](../reports/3993870.md) | CVE-2026-86415: auto client cert connection reuse mixup | CVE-2026-86415 | Low | — | 0 |
-| 2017 | [4124583](../reports/4124583.md) | SSH (SCP/SFTP) host-key verification is skipped on conn | CVE-2022-27782 | Medium | — | 0 |
-| 2018 | [104019](../reports/104019.md) | Files extracted from archive may be placed outside of d | CVE-2015-6833 | None | — | 0 |
-| 2019 | [4123474](../reports/4123474.md) | Cross-protocol redirect to imap:// or smtp:// uploads t | CVE-2025-14524, CVE-2018-1000007, CVE-2022-27776 | Low | — | 0 |
-| 2020 | [4004290](../reports/4004290.md) | Node.js ZipFile returns attacker-controlled prefix byte | CVE-2026-106070 | Low — CVSS 3.7 | — | 0 |
-| 2021 | [4122175](../reports/4122175.md) | CVE-2026-111950: TLS session cache diff scheme reuse | CVE-2026-111950 | Low | — | 0 |
-| 2022 | [4022003](../reports/4022003.md) | CVE-2026-92387: never-ending loop via server response o | CVE-2026-92387 | None | — | 0 |
-| 2023 | [103990](../reports/103990.md) | Null pointer dereference in phar_get_fp_offset() | CVE-2015-7803 | None | $500 | 0 |
-| 2024 | [4059814](../reports/4059814.md) | crypto.randomUUID() and randomInt() entropy caches are  | CVE-2026-106074 | Medium — CVSS 4.8 | — | 0 |
-| 2025 | [104014](../reports/104014.md) | libcurl duphandle read out of bounds | CVE-2014-3707 | None | $1,000 | 0 |
-| 2026 | [3625932](../reports/3625932.md) | Unauthorised access with hidden public link creation wh | CVE-2026-45285 | Low — CVSS 2.6 | $100 | 0 |
-| 2027 | [4129638](../reports/4129638.md) | TLS session cache ignores CURLOPT_SSL_CTX_FUNCTION iden | CVE-2016-5419, CVE-2017-7468 | Medium | — | 0 |
-| 2028 | [104010](../reports/104010.md) | SOAP serialize_function_call() type confusion / RCE | CVE-2015-6836 | None | — | 0 |
-| 2029 | [4112912](../reports/4112912.md) | CVE-2026-111481: server-set cookie still aborts cookie  | CVE-2026-111481, CVE-2026-92386 | Low | — | 0 |
-| 2030 | [4022070](../reports/4022070.md) | CVE-2026-92388: FTP wildcard write callback mixup | CVE-2026-92388 | None | — | 0 |
-| 2031 | [3972403](../reports/3972403.md) | CVE-2026-87864: IMAP APPEND plus CRLF conversion comman | CVE-2026-87864 | None | — | 0 |
-| 2032 | [4129642](../reports/4129642.md) | HSTS cache file: three trailing dots silently disable H | CVE-2026-8924, CVE-2023-46219 | Medium | — | 0 |
-| 2033 | [661959](../reports/661959.md) | Command Injection vulnerability in kill-port-process pa | CVE-2019-15609 | Medium — CVSS 6.1 | — | 0 |
-| 2034 | [3566607](../reports/3566607.md) | No password confirmation required when using apptoken o | CVE-2026-77172 | Medium — CVSS 5.3 | — | 0 |
-| 2035 | [254895](../reports/254895.md) | SSL BREACH attack (CVE-2013-3587) | CVE-2013-3587 | Low | — | 0 |
-| 2036 | [104027](../reports/104027.md) | Memory Corruption in phar_parse_tarfile when entry file | CVE-2015-4021 | None | $500 | 0 |
-| 2037 | [3975408](../reports/3975408.md) | CVE-2026-87865: knownhost callback mismatches key as mi | CVE-2026-87865, CVE-2026-9547 | Low | — | 0 |
-| 2038 | [104008](../reports/104008.md) | Uninitialized pointer in phar_make_dirstream | CVE-2015-7804 | None | $1,000 | 0 |
-| 2039 | [3962304](../reports/3962304.md) | Improper certificate validation for non-canonical IPv4  | CVE-2026-106072 | Medium — CVSS 6.7 | — | 0 |
-| 2040 | [4136767](../reports/4136767.md) | CVE-2026-115529: Schannel TLS auto client session resum | CVE-2026-115529, CVE-2026-86415 | Low | — | 0 |
-| 2041 | [104013](../reports/104013.md) | heap buffer overflow in enchant_broker_request_dict() | CVE-2014-9705 | None | $500 | 0 |
-| 2042 | [4125065](../reports/4125065.md) | curl EXPIRE_SHUTDOWN timer never armed for silent serve | CVE-2026-92387 | Medium | — | 0 |
-| 2043 | [3972395](../reports/3972395.md) | CVE-2026-80255: secure cookie attribute bypass with tab | CVE-2026-80255 | None | — | 0 |
-| 2044 | [4021979](../reports/4021979.md) | CVE-2026-92386: server-set cookie aborts cookie jar loa | CVE-2026-92386 | None | — | 0 |
-| 2045 | [777274](../reports/777274.md) | DoS of https://blog.makerdao.com/ via CVE-2018-6389 | CVE-2018-6389 | None | — | 0 |
-| 2046 | [715413](../reports/715413.md) | curl successfully matches IP address literal in URL aga | CVE-2019-14553 | None | — | 0 |
-| 2047 | [872089](../reports/872089.md) | Curl_auth_create_plain_message integer overflow leads t | CVE-2018-16839 | Low — CVSS 2.8 | — | 0 |
-| 2048 | [4204516](../reports/4204516.md) | Cross-agency campaign and banner name disclosure in zon | CVE-2026-133204 | Medium — CVSS 4.3 | — | 0 |
-| 2049 | [3958112](../reports/3958112.md) | Missing campaign ownership check in zone bulk linking | CVE-2026-68486 | Medium — CVSS 5.4 | — | 0 |
-| 2050 | [3576823](../reports/3576823.md) | SSRF on Nextcloud Whiteboard Application via Recordings | CVE-2026-87897 | Medium — CVSS 4.6 | $250 | 0 |
-| 2051 | [4116433](../reports/4116433.md) | Stored XSS in report date selection | CVE-2026-108561 | Medium — CVSS 6.1 | — | 0 |
-| 2052 | [4123654](../reports/4123654.md) | SCP upload with --crlf sends more bytes than the size d | CVE-2026-87864 | Low | — | 0 |
-| 2053 | [104017](../reports/104017.md) | Arbitrary code execution in str_ireplace function | CVE-2015-6527 | None | — | 0 |
-| 2054 | [4116527](../reports/4116527.md) | CVE-2026-111878: OpenSSL provider UAF on TLS shutdown | CVE-2026-111878, CVE-2026-80229 | Low | — | 0 |
-| 2055 | [4075098](../reports/4075098.md) | Unauthenticated reflected XSS in update history | CVE-2026-108560 | Medium — CVSS 6.1 | — | 0 |
-| 2056 | [104011](../reports/104011.md) | AddressSanitizer reports a global buffer overflow in mk | CVE-2014-3668 | None | $500 | 0 |
-| 2057 | [3973201](../reports/3973201.md) | CVE-2026-86412: server-set cookie erases cookie jar | CVE-2026-86412 | None | — | 0 |
-| 2058 | [812969](../reports/812969.md) | curl still vulnerable to SMB access smuggling via FILE  | CVE-2019-15601 | None | — | 0 |
-| 2059 | [4023192](../reports/4023192.md) | CVE-2026-92390: -J no-clobber guarantee bypassed with 1 | CVE-2026-92390, CVE-2020-8177 | None | — | 0 |
-| 2060 | [104016](../reports/104016.md) | Dangling pointer in the unserialization of ArrayObject  | CVE-2015-6832 | None | $1,000 | 0 |
-| 2061 | [4007917](../reports/4007917.md) |  One Strict-Transport-Security response header empties  | CVE-2023-46219, CVE-2023-23915, CVE-2023-23914, CVE-2024-9681 | Medium | — | 0 |
-| 2062 | [103993](../reports/103993.md) | Request Hijacking Vulnerability In RubyGems 2.4.6 And E | CVE-2015-3900 | None | — | 0 |
-| 2063 | [3973190](../reports/3973190.md) | CVE-2026-86411: FTP connection reuse inherits client-ce | CVE-2026-86411, CVE-2016-5420 | None | — | 0 |
-| 2064 | [4125601](../reports/4125601.md) | OpenSSL `--cert-status` accepts indefinitely stale GOOD | CVE-2020-8286, CVE-2024-8096, CVE-2026-7009, CVE-2026-93493 | Medium | — | 0 |
-| 2065 | [4123190](../reports/4123190.md) | CVE-2026-111954: upload reader failed redirect UAF | CVE-2026-111954 | Low | — | 0 |
-| 2066 | [606526](../reports/606526.md) | [tianma-static] Security issue with XSS. | CVE-2018-16474 | None | — | 0 |
-| 2067 | [3973176](../reports/3973176.md) | CVE-2026-86410:  redirect to SFTP or SCP bypasses host  | CVE-2026-86410, CVE-2026-12064 | None | — | 0 |
-| 2068 | [3620539](../reports/3620539.md) | Public shares remain accessible via alternate endpoints | CVE-2026-114601 | Medium — CVSS 5.3 | $270 | 0 |
-| 2069 | [3896617](../reports/3896617.md) | Connector/C TLS auth-switch bypass exposes plaintext pa | CVE-2026-107819 | None | — | 0 |
-| 2070 | [4124276](../reports/4124276.md) | GnuTLS + Apple SecTrust discards authenticated OCSP fai | CVE-2024-8096, CVE-2026-7009 | Medium | — | 0 |
-| 2071 | [3972373](../reports/3972373.md) | CVE-2026-87863: HSTS response erases persisted entries | CVE-2026-87863 | None | — | 0 |
-| 2072 | [3981716](../reports/3981716.md) | Cross-origin redirect reuses a pooled Negotiate-authent | CVE-2026-1965 | Medium | — | 0 |
-| 2073 | [4123304](../reports/4123304.md) | OpenSSL+Apple SecTrust: SecTrust accepts certificates t | CVE-2026-82208 | Low | — | 0 |
-| 2074 | [4123646](../reports/4123646.md) | TLS session cache key omits native_ca_store: a session  | CVE-2026-11564 | Low | — | 0 |
-| 2075 | [950299](../reports/950299.md) | Use after free vulnerability  in phar_parse_zipfile | CVE-2020-7068 | Medium | — | 0 |
-| 2076 | [4122239](../reports/4122239.md) | CVE-2026-111952: OpenSSL provider use-after-free again | CVE-2026-111952 | Medium | — | 0 |
-| 2077 | [3772818](../reports/3772818.md) | Code injection allows unprivileged local attacker to ex | CVE-2020-8140, CVE-2024-37885 | Low — CVSS 3.6 | — | 0 |
-| 2078 | [3642236](../reports/3642236.md) | Tables application does not respect sharing limitations | CVE-2026-82986 | Medium — CVSS 4.6 | — | 0 |
-| 2079 | [4113412](../reports/4113412.md) | libcurl RTSP `CURLOPT_CRLF` conversion allows a request | CVE-2026-87864 | Low | — | 0 |
-| 2080 | [315037](../reports/315037.md) | Media parsing in canvas is at least vulnerable to Denia | CVE-2020-8215 | Medium | — | 0 |
-| 2081 | [3766065](../reports/3766065.md) | CURLOPT_COOKIE leaked to cross-origin redirect target — | CVE-2022-27774 | Medium | — | 0 |
-| 2082 | [4122300](../reports/4122300.md) | CVE-2026-111953: GnuTLS SecTrust OCSP staple bypass | CVE-2026-111953, CVE-2026-111484, CVE-2026-7009 | Low | — | 0 |
-| 2083 | [104012](../reports/104012.md) | Integer overflow in unserialize() (32-bits only) | CVE-2014-3669 | None | $500 | 0 |
-| 2084 | [3993566](../reports/3993566.md) | CVE-2026-86414: leaking host credentials to HTTP proxy | CVE-2026-86414 | Low | — | 0 |
-| 2085 | [4118610](../reports/4118610.md) | CVE-2026-111484: OpenSSL with SecTrust accepts bad OCSP | CVE-2026-111484, CVE-2026-7009 | Medium | — | 0 |
-| 2086 | [4215622](../reports/4215622.md) | Unauthenticated cross-tracker variable injection can su | CVE-2026-133203 | Medium — CVSS 5.3 | — | 0 |
-| 2087 | [3973124](../reports/3973124.md) | 14: HSTS cache import silently drops a longer-lived chi | CVE-2024-9681 | None | — | 0 |
-| 2088 | [1564922](../reports/1564922.md) | Integer overflows in unescape_word() | CVE-2019-5435 | Low | — | 0 |
-| 2089 | [4022568](../reports/4022568.md) | CVE-2026-92389: TFTP direction confusion | CVE-2026-92389 | None | — | 0 |
-| 2090 | [4124549](../reports/4124549.md) | CURLOPT_PROXYHEADER is not part of the HTTP-proxy conne | CVE-2026-3784 | Medium | — | 0 |
-| 2091 | [104026](../reports/104026.md) | invalid pointer free() in phar_tar_process_metadata() | CVE-2015-3307 | None | $500 | 0 |
-| 2092 | [3678395](../reports/3678395.md) | Path Traversal in mbstream Extract | CVE-2018-1002200, CVE-2018-1002201 | High — CVSS 7.8 | — | 0 |
-| 2093 | [104028](../reports/104028.md) | Improved fix for bug #69545 (Integer overflow in ftp_ge | CVE-2015-4643 | None | — | 0 |
-| 2094 | [3973135](../reports/3973135.md) | CVE-2026-86409: stale SigV4 headers sent unintended | CVE-2026-86409 | None | — | 0 |
-| 2095 | [3733905](../reports/3733905.md) | CVE-2026-8924: trailing dot domain super cookie | CVE-2026-8924 | Low | — | 0 |
-| 2096 | [24984](../reports/24984.md) | openssh-server Forced Command Handling Information Disc | CVE-2012-0814 | None | — | 0 |
-| 2097 | [3812439](../reports/3812439.md) | HTTPS Agent TLS session reuse skips hostname verificati | CVE-2026-58040 | Medium — CVSS 6.3 | — | 0 |
-| 2098 | [3972357](../reports/3972357.md) | CVE-2026-87862: HSTS cache import drops longer-lived ch | CVE-2026-87862, CVE-2024-9681 | None | — | 0 |
-| 2099 | [510336](../reports/510336.md) | Uninitialized read in exif_process_IFD_in_TIFF | CVE-2019-9641 | Critical — CVSS 9.8 | — | 0 |
-| 2100 | [4102061](../reports/4102061.md) | CVE-2026-111480: pause UAF from within callback | CVE-2026-111480 | Low | — | 0 |
-| 2101 | [3908050](../reports/3908050.md) | Reflected XSS via invocation iFrame size fields | CVE-2026-108559 | Medium — CVSS 6.1 | — | 0 |
-| 2102 | [116774](../reports/116774.md) | UDP port 5060 (SIP) Open | CVE-2011-3280 | None | — | 0 |
-| 2103 | [3831102](../reports/3831102.md) | Access control bypass due to request precedence issue i | CVE-2026-107247 | High — CVSS 8.1 | — | 0 |
-| 2104 | [3679640](../reports/3679640.md) | Unauthenticated Persistent Denial-of-Service via Federa | CVE-2026-77167 | High — CVSS 7.5 | — | 0 |
-| 2105 | [4112709](../reports/4112709.md) | CVE-2026-111482: libssh2 knownhosts prefix match | CVE-2026-111482, CVE-2026-87865 | Low | — | 0 |
+| 2016 | [3986567](../reports/3986567.md) | Authentication Bypass via CVE-2023-45023 in TYPO3 feman | CVE-2023-45023 | Medium | — | 1 |
+| 2017 | [3993870](../reports/3993870.md) | CVE-2026-86415: auto client cert connection reuse mixup | CVE-2026-86415 | Low | — | 0 |
+| 2018 | [4124583](../reports/4124583.md) | SSH (SCP/SFTP) host-key verification is skipped on conn | CVE-2022-27782 | Medium | — | 0 |
+| 2019 | [104019](../reports/104019.md) | Files extracted from archive may be placed outside of d | CVE-2015-6833 | None | — | 0 |
+| 2020 | [4123474](../reports/4123474.md) | Cross-protocol redirect to imap:// or smtp:// uploads t | CVE-2025-14524, CVE-2018-1000007, CVE-2022-27776 | Low | — | 0 |
+| 2021 | [4004290](../reports/4004290.md) | Node.js ZipFile returns attacker-controlled prefix byte | CVE-2026-106070 | Low — CVSS 3.7 | — | 0 |
+| 2022 | [4122175](../reports/4122175.md) | CVE-2026-111950: TLS session cache diff scheme reuse | CVE-2026-111950 | Low | — | 0 |
+| 2023 | [4022003](../reports/4022003.md) | CVE-2026-92387: never-ending loop via server response o | CVE-2026-92387 | None | — | 0 |
+| 2024 | [103990](../reports/103990.md) | Null pointer dereference in phar_get_fp_offset() | CVE-2015-7803 | None | $500 | 0 |
+| 2025 | [4059814](../reports/4059814.md) | crypto.randomUUID() and randomInt() entropy caches are  | CVE-2026-106074 | Medium — CVSS 4.8 | — | 0 |
+| 2026 | [104014](../reports/104014.md) | libcurl duphandle read out of bounds | CVE-2014-3707 | None | $1,000 | 0 |
+| 2027 | [3625932](../reports/3625932.md) | Unauthorised access with hidden public link creation wh | CVE-2026-45285 | Low — CVSS 2.6 | $100 | 0 |
+| 2028 | [4129638](../reports/4129638.md) | TLS session cache ignores CURLOPT_SSL_CTX_FUNCTION iden | CVE-2016-5419, CVE-2017-7468 | Medium | — | 0 |
+| 2029 | [104010](../reports/104010.md) | SOAP serialize_function_call() type confusion / RCE | CVE-2015-6836 | None | — | 0 |
+| 2030 | [4112912](../reports/4112912.md) | CVE-2026-111481: server-set cookie still aborts cookie  | CVE-2026-111481, CVE-2026-92386 | Low | — | 0 |
+| 2031 | [4022070](../reports/4022070.md) | CVE-2026-92388: FTP wildcard write callback mixup | CVE-2026-92388 | None | — | 0 |
+| 2032 | [3972403](../reports/3972403.md) | CVE-2026-87864: IMAP APPEND plus CRLF conversion comman | CVE-2026-87864 | None | — | 0 |
+| 2033 | [4129642](../reports/4129642.md) | HSTS cache file: three trailing dots silently disable H | CVE-2026-8924, CVE-2023-46219 | Medium | — | 0 |
+| 2034 | [661959](../reports/661959.md) | Command Injection vulnerability in kill-port-process pa | CVE-2019-15609 | Medium — CVSS 6.1 | — | 0 |
+| 2035 | [3566607](../reports/3566607.md) | No password confirmation required when using apptoken o | CVE-2026-77172 | Medium — CVSS 5.3 | — | 0 |
+| 2036 | [254895](../reports/254895.md) | SSL BREACH attack (CVE-2013-3587) | CVE-2013-3587 | Low | — | 0 |
+| 2037 | [104027](../reports/104027.md) | Memory Corruption in phar_parse_tarfile when entry file | CVE-2015-4021 | None | $500 | 0 |
+| 2038 | [3975408](../reports/3975408.md) | CVE-2026-87865: knownhost callback mismatches key as mi | CVE-2026-87865, CVE-2026-9547 | Low | — | 0 |
+| 2039 | [104008](../reports/104008.md) | Uninitialized pointer in phar_make_dirstream | CVE-2015-7804 | None | $1,000 | 0 |
+| 2040 | [3962304](../reports/3962304.md) | Improper certificate validation for non-canonical IPv4  | CVE-2026-106072 | Medium — CVSS 6.7 | — | 0 |
+| 2041 | [4136767](../reports/4136767.md) | CVE-2026-115529: Schannel TLS auto client session resum | CVE-2026-115529, CVE-2026-86415 | Low | — | 0 |
+| 2042 | [104013](../reports/104013.md) | heap buffer overflow in enchant_broker_request_dict() | CVE-2014-9705 | None | $500 | 0 |
+| 2043 | [4125065](../reports/4125065.md) | curl EXPIRE_SHUTDOWN timer never armed for silent serve | CVE-2026-92387 | Medium | — | 0 |
+| 2044 | [3972395](../reports/3972395.md) | CVE-2026-80255: secure cookie attribute bypass with tab | CVE-2026-80255 | None | — | 0 |
+| 2045 | [4021979](../reports/4021979.md) | CVE-2026-92386: server-set cookie aborts cookie jar loa | CVE-2026-92386 | None | — | 0 |
+| 2046 | [777274](../reports/777274.md) | DoS of https://blog.makerdao.com/ via CVE-2018-6389 | CVE-2018-6389 | None | — | 0 |
+| 2047 | [715413](../reports/715413.md) | curl successfully matches IP address literal in URL aga | CVE-2019-14553 | None | — | 0 |
+| 2048 | [872089](../reports/872089.md) | Curl_auth_create_plain_message integer overflow leads t | CVE-2018-16839 | Low — CVSS 2.8 | — | 0 |
+| 2049 | [4204516](../reports/4204516.md) | Cross-agency campaign and banner name disclosure in zon | CVE-2026-133204 | Medium — CVSS 4.3 | — | 0 |
+| 2050 | [3958112](../reports/3958112.md) | Missing campaign ownership check in zone bulk linking | CVE-2026-68486 | Medium — CVSS 5.4 | — | 0 |
+| 2051 | [3576823](../reports/3576823.md) | SSRF on Nextcloud Whiteboard Application via Recordings | CVE-2026-87897 | Medium — CVSS 4.6 | $250 | 0 |
+| 2052 | [4116433](../reports/4116433.md) | Stored XSS in report date selection | CVE-2026-108561 | Medium — CVSS 6.1 | — | 0 |
+| 2053 | [4123654](../reports/4123654.md) | SCP upload with --crlf sends more bytes than the size d | CVE-2026-87864 | Low | — | 0 |
+| 2054 | [104017](../reports/104017.md) | Arbitrary code execution in str_ireplace function | CVE-2015-6527 | None | — | 0 |
+| 2055 | [4116527](../reports/4116527.md) | CVE-2026-111878: OpenSSL provider UAF on TLS shutdown | CVE-2026-111878, CVE-2026-80229 | Low | — | 0 |
+| 2056 | [4075098](../reports/4075098.md) | Unauthenticated reflected XSS in update history | CVE-2026-108560 | Medium — CVSS 6.1 | — | 0 |
+| 2057 | [104011](../reports/104011.md) | AddressSanitizer reports a global buffer overflow in mk | CVE-2014-3668 | None | $500 | 0 |
+| 2058 | [3973201](../reports/3973201.md) | CVE-2026-86412: server-set cookie erases cookie jar | CVE-2026-86412 | None | — | 0 |
+| 2059 | [812969](../reports/812969.md) | curl still vulnerable to SMB access smuggling via FILE  | CVE-2019-15601 | None | — | 0 |
+| 2060 | [4023192](../reports/4023192.md) | CVE-2026-92390: -J no-clobber guarantee bypassed with 1 | CVE-2026-92390, CVE-2020-8177 | None | — | 0 |
+| 2061 | [104016](../reports/104016.md) | Dangling pointer in the unserialization of ArrayObject  | CVE-2015-6832 | None | $1,000 | 0 |
+| 2062 | [4007917](../reports/4007917.md) |  One Strict-Transport-Security response header empties  | CVE-2023-46219, CVE-2023-23915, CVE-2023-23914, CVE-2024-9681 | Medium | — | 0 |
+| 2063 | [103993](../reports/103993.md) | Request Hijacking Vulnerability In RubyGems 2.4.6 And E | CVE-2015-3900 | None | — | 0 |
+| 2064 | [3973190](../reports/3973190.md) | CVE-2026-86411: FTP connection reuse inherits client-ce | CVE-2026-86411, CVE-2016-5420 | None | — | 0 |
+| 2065 | [4125601](../reports/4125601.md) | OpenSSL `--cert-status` accepts indefinitely stale GOOD | CVE-2020-8286, CVE-2024-8096, CVE-2026-7009, CVE-2026-93493 | Medium | — | 0 |
+| 2066 | [4123190](../reports/4123190.md) | CVE-2026-111954: upload reader failed redirect UAF | CVE-2026-111954 | Low | — | 0 |
+| 2067 | [606526](../reports/606526.md) | [tianma-static] Security issue with XSS. | CVE-2018-16474 | None | — | 0 |
+| 2068 | [3973176](../reports/3973176.md) | CVE-2026-86410:  redirect to SFTP or SCP bypasses host  | CVE-2026-86410, CVE-2026-12064 | None | — | 0 |
+| 2069 | [3620539](../reports/3620539.md) | Public shares remain accessible via alternate endpoints | CVE-2026-114601 | Medium — CVSS 5.3 | $270 | 0 |
+| 2070 | [3896617](../reports/3896617.md) | Connector/C TLS auth-switch bypass exposes plaintext pa | CVE-2026-107819 | None | — | 0 |
+| 2071 | [4124276](../reports/4124276.md) | GnuTLS + Apple SecTrust discards authenticated OCSP fai | CVE-2024-8096, CVE-2026-7009 | Medium | — | 0 |
+| 2072 | [3972373](../reports/3972373.md) | CVE-2026-87863: HSTS response erases persisted entries | CVE-2026-87863 | None | — | 0 |
+| 2073 | [3981716](../reports/3981716.md) | Cross-origin redirect reuses a pooled Negotiate-authent | CVE-2026-1965 | Medium | — | 0 |
+| 2074 | [4123304](../reports/4123304.md) | OpenSSL+Apple SecTrust: SecTrust accepts certificates t | CVE-2026-82208 | Low | — | 0 |
+| 2075 | [4123646](../reports/4123646.md) | TLS session cache key omits native_ca_store: a session  | CVE-2026-11564 | Low | — | 0 |
+| 2076 | [950299](../reports/950299.md) | Use after free vulnerability  in phar_parse_zipfile | CVE-2020-7068 | Medium | — | 0 |
+| 2077 | [4122239](../reports/4122239.md) | CVE-2026-111952: OpenSSL provider use-after-free again | CVE-2026-111952 | Medium | — | 0 |
+| 2078 | [3772818](../reports/3772818.md) | Code injection allows unprivileged local attacker to ex | CVE-2020-8140, CVE-2024-37885 | Low — CVSS 3.6 | — | 0 |
+| 2079 | [3642236](../reports/3642236.md) | Tables application does not respect sharing limitations | CVE-2026-82986 | Medium — CVSS 4.6 | — | 0 |
+| 2080 | [4113412](../reports/4113412.md) | libcurl RTSP `CURLOPT_CRLF` conversion allows a request | CVE-2026-87864 | Low | — | 0 |
+| 2081 | [315037](../reports/315037.md) | Media parsing in canvas is at least vulnerable to Denia | CVE-2020-8215 | Medium | — | 0 |
+| 2082 | [3766065](../reports/3766065.md) | CURLOPT_COOKIE leaked to cross-origin redirect target — | CVE-2022-27774 | Medium | — | 0 |
+| 2083 | [4122300](../reports/4122300.md) | CVE-2026-111953: GnuTLS SecTrust OCSP staple bypass | CVE-2026-111953, CVE-2026-111484, CVE-2026-7009 | Low | — | 0 |
+| 2084 | [104012](../reports/104012.md) | Integer overflow in unserialize() (32-bits only) | CVE-2014-3669 | None | $500 | 0 |
+| 2085 | [3993566](../reports/3993566.md) | CVE-2026-86414: leaking host credentials to HTTP proxy | CVE-2026-86414 | Low | — | 0 |
+| 2086 | [4118610](../reports/4118610.md) | CVE-2026-111484: OpenSSL with SecTrust accepts bad OCSP | CVE-2026-111484, CVE-2026-7009 | Medium | — | 0 |
+| 2087 | [4215622](../reports/4215622.md) | Unauthenticated cross-tracker variable injection can su | CVE-2026-133203 | Medium — CVSS 5.3 | — | 0 |
+| 2088 | [3973124](../reports/3973124.md) | 14: HSTS cache import silently drops a longer-lived chi | CVE-2024-9681 | None | — | 0 |
+| 2089 | [1564922](../reports/1564922.md) | Integer overflows in unescape_word() | CVE-2019-5435 | Low | — | 0 |
+| 2090 | [4022568](../reports/4022568.md) | CVE-2026-92389: TFTP direction confusion | CVE-2026-92389 | None | — | 0 |
+| 2091 | [4124549](../reports/4124549.md) | CURLOPT_PROXYHEADER is not part of the HTTP-proxy conne | CVE-2026-3784 | Medium | — | 0 |
+| 2092 | [104026](../reports/104026.md) | invalid pointer free() in phar_tar_process_metadata() | CVE-2015-3307 | None | $500 | 0 |
+| 2093 | [3678395](../reports/3678395.md) | Path Traversal in mbstream Extract | CVE-2018-1002200, CVE-2018-1002201 | High — CVSS 7.8 | — | 0 |
+| 2094 | [104028](../reports/104028.md) | Improved fix for bug #69545 (Integer overflow in ftp_ge | CVE-2015-4643 | None | — | 0 |
+| 2095 | [3973135](../reports/3973135.md) | CVE-2026-86409: stale SigV4 headers sent unintended | CVE-2026-86409 | None | — | 0 |
+| 2096 | [3733905](../reports/3733905.md) | CVE-2026-8924: trailing dot domain super cookie | CVE-2026-8924 | Low | — | 0 |
+| 2097 | [24984](../reports/24984.md) | openssh-server Forced Command Handling Information Disc | CVE-2012-0814 | None | — | 0 |
+| 2098 | [3812439](../reports/3812439.md) | HTTPS Agent TLS session reuse skips hostname verificati | CVE-2026-58040 | Medium — CVSS 6.3 | — | 0 |
+| 2099 | [3972357](../reports/3972357.md) | CVE-2026-87862: HSTS cache import drops longer-lived ch | CVE-2026-87862, CVE-2024-9681 | None | — | 0 |
+| 2100 | [510336](../reports/510336.md) | Uninitialized read in exif_process_IFD_in_TIFF | CVE-2019-9641 | Critical — CVSS 9.8 | — | 0 |
+| 2101 | [4102061](../reports/4102061.md) | CVE-2026-111480: pause UAF from within callback | CVE-2026-111480 | Low | — | 0 |
+| 2102 | [3908050](../reports/3908050.md) | Reflected XSS via invocation iFrame size fields | CVE-2026-108559 | Medium — CVSS 6.1 | — | 0 |
+| 2103 | [116774](../reports/116774.md) | UDP port 5060 (SIP) Open | CVE-2011-3280 | None | — | 0 |
+| 2104 | [3831102](../reports/3831102.md) | Access control bypass due to request precedence issue i | CVE-2026-107247 | High — CVSS 8.1 | — | 0 |
+| 2105 | [3679640](../reports/3679640.md) | Unauthenticated Persistent Denial-of-Service via Federa | CVE-2026-77167 | High — CVSS 7.5 | — | 0 |
+| 2106 | [4112709](../reports/4112709.md) | CVE-2026-111482: libssh2 knownhosts prefix match | CVE-2026-111482, CVE-2026-87865 | Low | — | 0 |
