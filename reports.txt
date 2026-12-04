@@ -12407,6 +12407,7 @@ https://hackerone.com/reports/3891423 | Python Sandbox Escape in AWS MCP Server 
 https://hackerone.com/reports/3891779 | Connector/ODBC injects unquoted column names into positioned DELETE and UPDATE via MADB_DynStrGetWhere
 https://hackerone.com/reports/3892948 | Broken access control: any member can self-assign arbitrary BuddyPress member types via the ungated "types" REST parameter, bypassing the bp_moderate
 https://hackerone.com/reports/3893632 | Unauthenticated disclosure of draft/private/pending post titles & IDs via Secure Custom Fields nopriv AJAX field-query handlers (post_object/relations
+https://hackerone.com/reports/3894647 | Tokenless GET request releases held private messages and applies mailbox rules
 https://hackerone.com/reports/3896507 | Server crash (stack-overflow DoS) via unbounded recursion in MariaDB WKB GEOMETRYCOLLECTION parser
 https://hackerone.com/reports/3896617 | Connector/C TLS auth-switch bypass exposes plaintext password on hostname verification failure
 https://hackerone.com/reports/3896671 | Connector/C Out-of-bounds read in `unpack_fields()` from short metadata field
@@ -12418,6 +12419,7 @@ https://hackerone.com/reports/3897914 | Out-of-bounds read in MariaDB .frm parsi
 https://hackerone.com/reports/3898281 | Unauthenticated ?q= search query causes exponential pyparsing backtracking under a process-global lock in Weblate
 https://hackerone.com/reports/3908050 | Reflected XSS via invocation iFrame size fields
 https://hackerone.com/reports/3908163 | HTTPS Agent reuses TLS authentication state across distinct secureContext policies
+https://hackerone.com/reports/3908287 | GRANT OPTION-only user can enumerate all database names via SHOW DATABASES / I_S.SCHEMATA - incomplete fix of MDEV-37951
 https://hackerone.com/reports/3908943 | DROP PACKAGE leaves PACKAGE BODY grant in mysql.procs_priv causing privilege escalation
 https://hackerone.com/reports/3909248 | MariaDB: heap buffer overflow in ha_tina::chain_append() lets a low-privileged user crash the server via CSV row deletion
 https://hackerone.com/reports/3909372 | Unauthorized vertical privilege escalation vulnerability found on ibm.com endpoint

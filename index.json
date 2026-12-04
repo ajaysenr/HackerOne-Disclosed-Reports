@@ -242485,6 +242485,25 @@
     "votes": 5
   },
   {
+    "id": 3894647,
+    "url": "https://hackerone.com/reports/3894647",
+    "title": "Tokenless GET request releases held private messages and applies mailbox rules",
+    "visibility": "full",
+    "program": "phpBB",
+    "program_handle": "phpbb",
+    "reporter": "dogeshark",
+    "severity": "medium",
+    "cvss": null,
+    "weakness": "Cross-Site Request Forgery (CSRF)",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-07-27",
+    "disclosed_at": "2026-12-04T15:14:28.255Z",
+    "votes": 1
+  },
+  {
     "id": 3896507,
     "url": "https://hackerone.com/reports/3896507",
     "title": "Server crash (stack-overflow DoS) via unbounded recursion in MariaDB WKB GEOMETRYCOLLECTION parser",
@@ -242700,6 +242719,25 @@
     "reported_at": "2026-08-01",
     "disclosed_at": "2026-11-12T14:13:08.242Z",
     "votes": 7
+  },
+  {
+    "id": 3908287,
+    "url": "https://hackerone.com/reports/3908287",
+    "title": "GRANT OPTION-only user can enumerate all database names via SHOW DATABASES / I_S.SCHEMATA - incomplete fix of MDEV-37951",
+    "visibility": "full",
+    "program": "MariaDB",
+    "program_handle": "mariadb",
+    "reporter": "fr3akhacks",
+    "severity": "low",
+    "cvss": null,
+    "weakness": "Information Disclosure",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-08-01",
+    "disclosed_at": "2026-12-04T12:16:55.460Z",
+    "votes": 3
   },
   {
     "id": 3908943,

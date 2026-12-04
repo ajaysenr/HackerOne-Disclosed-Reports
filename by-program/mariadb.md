@@ -1,4 +1,4 @@
-# MariaDB — Disclosed Reports (63 total)
+# MariaDB — Disclosed Reports (64 total)
 
 Sorted by bounty amount, then severity, then votes. Reports with no bounty shown at the bottom.
 
@@ -52,18 +52,19 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 46 | [386160](../reports/386160.md) | xmlrpc.php on mariadb.org can lead to DDOS and brute force a | Low | — | 10 | [indoappsec](https://hackerone.com/indoappsec) | 2018-10-12 |
 | 47 | [392761](../reports/392761.md) | vulnerable to Cross-site Request Forgery | Jira | Low | — | 9 | [niteshkumarpandey](https://hackerone.com/niteshkumarpandey) | 2018-10-12 |
 | 48 | [514421](../reports/514421.md) | smtp service vulnerable to POODLE SSLv3 | Low | — | 7 | [rudrahacks007](https://hackerone.com/rudrahacks007) | 2019-05-11 |
-| 49 | [3782405](../reports/3782405.md) | Stack Buffer-Overflow in MariaDB Charset_collation_map_st::i | None | — | 14 | [lukas_kupczyk](https://hackerone.com/lukas_kupczyk) | 2026-09-15 |
-| 50 | [3771139](../reports/3771139.md) | Heap Memory Disclosure via Integer Underflow in Item_func_js | None | — | 12 | [lukas_kupczyk](https://hackerone.com/lukas_kupczyk) | 2026-09-15 |
-| 51 | [3771147](../reports/3771147.md) | Stack Buffer Overflow via Crafted keyseg->start/ keyseg->len | None | — | 11 | [lukas_kupczyk](https://hackerone.com/lukas_kupczyk) | 2026-09-15 |
-| 52 | [3771144](../reports/3771144.md) | Use-After-Free in BTREE Index Traversal via Stale key_versio | None | — | 10 | [lukas_kupczyk](https://hackerone.com/lukas_kupczyk) | 2026-09-14 |
-| 53 | [3849007](../reports/3849007.md) | MariaDB CLI Utility Issues | None | — | 5 | [vortfu](https://hackerone.com/vortfu) | 2026-11-08 |
-| 54 | [3897588](../reports/3897588.md) | KILL authorization trusts the presented login name instead o | None | — | 3 | [dogeshark](https://hackerone.com/dogeshark) | 2026-09-07 |
-| 55 | [3896671](../reports/3896671.md) | Connector/C Out-of-bounds read in `unpack_fields()` from sho | None | — | 3 | [mschorm](https://hackerone.com/mschorm) | 2026-09-30 |
-| 56 | [3910393](../reports/3910393.md) | Stack Buffer Overflow in MariaDB CONNECT storage engine when | None | — | 2 | [dstesk](https://hackerone.com/dstesk) | 2026-10-12 |
-| 57 | [3849025](../reports/3849025.md) | DATA / INDEX DIRECTORY Abuse | None | — | 2 | [vortfu](https://hackerone.com/vortfu) | 2026-10-07 |
-| 58 | [3848978](../reports/3848978.md) | `SHOW [CREATE|GRANTS] ...` / `mariadb-dump` Unescaped SQL Ge | None | — | 2 | [vortfu](https://hackerone.com/vortfu) | 2026-10-07 |
-| 59 | [3880451](../reports/3880451.md) | Privilege escalation via user controlled usernames / roles a | None | — | 2 | [vortfu](https://hackerone.com/vortfu) | 2026-10-07 |
-| 60 | [3849040](../reports/3849040.md) | #mysql50# legacy alias / stale table cache identity mismatch | None | — | 1 | [vortfu](https://hackerone.com/vortfu) | 2026-10-07 |
-| 61 | [3849051](../reports/3849051.md) | #mysql50# legacy alias / internal table collisions | None | — | 1 | [vortfu](https://hackerone.com/vortfu) | 2026-10-07 |
-| 62 | [3896684](../reports/3896684.md) | Connector/C Out-of-bounds read from unterminated GSSAPI SPN  | None | — | 0 | [mschorm](https://hackerone.com/mschorm) | 2026-11-04 |
-| 63 | [3896617](../reports/3896617.md) | Connector/C TLS auth-switch bypass exposes plaintext passwor | None | — | 0 | [mschorm](https://hackerone.com/mschorm) | 2026-11-04 |
+| 49 | [3908287](../reports/3908287.md) | GRANT OPTION-only user can enumerate all database names via  | Low | — | 3 | [fr3akhacks](https://hackerone.com/fr3akhacks) | 2026-12-04 |
+| 50 | [3782405](../reports/3782405.md) | Stack Buffer-Overflow in MariaDB Charset_collation_map_st::i | None | — | 14 | [lukas_kupczyk](https://hackerone.com/lukas_kupczyk) | 2026-09-15 |
+| 51 | [3771139](../reports/3771139.md) | Heap Memory Disclosure via Integer Underflow in Item_func_js | None | — | 12 | [lukas_kupczyk](https://hackerone.com/lukas_kupczyk) | 2026-09-15 |
+| 52 | [3771147](../reports/3771147.md) | Stack Buffer Overflow via Crafted keyseg->start/ keyseg->len | None | — | 11 | [lukas_kupczyk](https://hackerone.com/lukas_kupczyk) | 2026-09-15 |
+| 53 | [3771144](../reports/3771144.md) | Use-After-Free in BTREE Index Traversal via Stale key_versio | None | — | 10 | [lukas_kupczyk](https://hackerone.com/lukas_kupczyk) | 2026-09-14 |
+| 54 | [3849007](../reports/3849007.md) | MariaDB CLI Utility Issues | None | — | 5 | [vortfu](https://hackerone.com/vortfu) | 2026-11-08 |
+| 55 | [3897588](../reports/3897588.md) | KILL authorization trusts the presented login name instead o | None | — | 3 | [dogeshark](https://hackerone.com/dogeshark) | 2026-09-07 |
+| 56 | [3896671](../reports/3896671.md) | Connector/C Out-of-bounds read in `unpack_fields()` from sho | None | — | 3 | [mschorm](https://hackerone.com/mschorm) | 2026-09-30 |
+| 57 | [3910393](../reports/3910393.md) | Stack Buffer Overflow in MariaDB CONNECT storage engine when | None | — | 2 | [dstesk](https://hackerone.com/dstesk) | 2026-10-12 |
+| 58 | [3849025](../reports/3849025.md) | DATA / INDEX DIRECTORY Abuse | None | — | 2 | [vortfu](https://hackerone.com/vortfu) | 2026-10-07 |
+| 59 | [3848978](../reports/3848978.md) | `SHOW [CREATE|GRANTS] ...` / `mariadb-dump` Unescaped SQL Ge | None | — | 2 | [vortfu](https://hackerone.com/vortfu) | 2026-10-07 |
+| 60 | [3880451](../reports/3880451.md) | Privilege escalation via user controlled usernames / roles a | None | — | 2 | [vortfu](https://hackerone.com/vortfu) | 2026-10-07 |
+| 61 | [3849040](../reports/3849040.md) | #mysql50# legacy alias / stale table cache identity mismatch | None | — | 1 | [vortfu](https://hackerone.com/vortfu) | 2026-10-07 |
+| 62 | [3849051](../reports/3849051.md) | #mysql50# legacy alias / internal table collisions | None | — | 1 | [vortfu](https://hackerone.com/vortfu) | 2026-10-07 |
+| 63 | [3896684](../reports/3896684.md) | Connector/C Out-of-bounds read from unterminated GSSAPI SPN  | None | — | 0 | [mschorm](https://hackerone.com/mschorm) | 2026-11-04 |
+| 64 | [3896617](../reports/3896617.md) | Connector/C TLS auth-switch bypass exposes plaintext passwor | None | — | 0 | [mschorm](https://hackerone.com/mschorm) | 2026-11-04 |
