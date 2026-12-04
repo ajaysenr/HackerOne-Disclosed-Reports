@@ -12319,6 +12319,7 @@ https://hackerone.com/reports/3795900 | node:sqlite SQLTagStore Iterator Replay 
 https://hackerone.com/reports/3797526 | CVE-2026-12064: proto-default skips SSH verification
 https://hackerone.com/reports/3797662 | SQL Injection via Unsanitized Identifiers and String Literals in `@aws-cdk/aws-redshift-alpha` Custom Resource Handlers
 https://hackerone.com/reports/3799010 | TaskProcessing callback authorization bypass allows ex-members to post as Assistant Talk Bot
+https://hackerone.com/reports/3799145 | JSON.parse() silently returns wrong object keys; one parse corrupts later parses in the same isolate
 https://hackerone.com/reports/3800870 | connect.8x8.com/api/v1: JWT Algorithm Confusion Vulnerability
 https://hackerone.com/reports/3801107 | Unauthenticated disclosure of private and hidden forum content in bbPress via the WordPress core REST single-item endpoint
 https://hackerone.com/reports/3802451 | HTML Injection in Contact Form Email Enables Phishing via Legitimate ████████ Infrastructure
@@ -12680,7 +12681,10 @@ https://hackerone.com/reports/4166602 | Re-entrant curl_easy_pause UAF in cw-pau
 https://hackerone.com/reports/4172841 | Sensitive Access Tokens Logged in Server Log Files
 https://hackerone.com/reports/4175245 | Cross-account stored XSS on app.basecamp.com leads to persistent administrator takeover
 https://hackerone.com/reports/4177724 | curl 8.23.0 keeps sending requests to an HTTP/3 backend after Alt-Svc: clear
+https://hackerone.com/reports/4179257 | Incomplete fix for GHSA-r9gh-7v7c-6g4j: guests still buy any variant at a cheaper price via the cart
+https://hackerone.com/reports/4180053 | GHSA-rw5f incomplete fix: solidus_admin address save lets user managers set an admin's password
 https://hackerone.com/reports/4180338 | Unauthenticated API Writes  to Full IBM Software Access
+https://hackerone.com/reports/4180378 | Bulk Entitlement Management Vulnerability
 https://hackerone.com/reports/4191812 | Unauthenticated arbitrary local file read via ABCpdf on www.████████
 https://hackerone.com/reports/4191937 | IDOR: private ████████ post comments can be read and written by any authenticated user
 https://hackerone.com/reports/4193662 | Formula injection via entity names in XLS reports

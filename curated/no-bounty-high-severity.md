@@ -1,4 +1,4 @@
-# High/Critical Severity — No Bounty Paid (2475 total)
+# High/Critical Severity — No Bounty Paid (2476 total)
 
 High or Critical severity reports that received no bounty. Useful for understanding out-of-scope rulings, informative closures, and program policy gaps.
 
@@ -731,6 +731,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [324453](../reports/324453.md) | `command-exists` concatenates unsanitized input into exec()/execS | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | Critical — CVSS 10.0 | Resolved | 6 |
 | [1555027](../reports/1555027.md) | CVE-2020-3187 - Unauthenticated Arbitrary File Deletion | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | Critical | Resolved | 6 |
 | [670779](../reports/670779.md) | Lodash "difference" (possibly others) Function Denial of Service  | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | Critical — CVSS 9.3 | Informative | 6 |
+| [4180378](../reports/4180378.md) | Bulk Entitlement Management Vulnerability | [IBM](../by-program/ibm.md) | Critical | Resolved | 6 |
 | [1039325](../reports/1039325.md) | Other misconfiguration on Slack Server | [ImpressCMS](../by-program/impresscms.md) | Critical | Resolved | 5 |
 | [684838](../reports/684838.md) | Directory Indexing on the ████ (https://████/) leads to the backu | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | Critical | Resolved | 5 |
 | [1049375](../reports/1049375.md) | SAML authentication bypass through unauthenticated `addSamlProvid | [Rocket.Chat](../by-program/rocket_chat.md) | Critical — CVSS 10.0 | Resolved | 5 |
