@@ -1,4 +1,4 @@
-# Shopify — Disclosed Reports (469 total)
+# Shopify — Disclosed Reports (470 total)
 
 Sorted by bounty amount, then severity, then votes. Reports with no bounty shown at the bottom.
 
@@ -329,147 +329,148 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 323 | [226408](../reports/226408.md) | Open Redirect in shopify app URL | Low | — | 8 | [pappan](https://hackerone.com/pappan) | 2017-07-21 |
 | 324 | [188266](../reports/188266.md) | Redirect in adding advance cash on delivery app | Low | — | 7 | [ashish_r_padelkar](https://hackerone.com/ashish_r_padelkar) | 2017-06-27 |
 | 325 | [894518](../reports/894518.md) | xss on polaris.shopify.com/demo using postMessage | Low | — | 5 | [coldd](https://hackerone.com/coldd) | 2021-02-11 |
-| 326 | [423541](../reports/423541.md) | H1514 Server Side Template Injection in Return Magic email t | None | — | 408 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2019-04-04 |
-| 327 | [423136](../reports/423136.md) | H1514 Session Fixation on multiple shopify-built apps on *.s | None | — | 144 | [filedescriptor](https://hackerone.com/filedescriptor) | 2019-04-25 |
-| 328 | [763994](../reports/763994.md) | Disclose Any Store products, Files, Purchase Orders Via Emai | None | — | 116 | [securitzboy](https://hackerone.com/securitzboy) | 2020-02-02 |
-| 329 | [892904](../reports/892904.md) | Ability to link a Google account to another staff account/st | None | — | 84 | [imgnotfound](https://hackerone.com/imgnotfound) | 2020-07-14 |
-| 330 | [2552027](../reports/2552027.md) | Exposure of shopify employee summit page allows anonymous us | None | — | 76 | [g0lden1](https://hackerone.com/g0lden1) | 2024-07-29 |
-| 331 | [798599](../reports/798599.md) | xss stored | None | — | 75 | [davscol94](https://hackerone.com/davscol94) | 2020-04-03 |
-| 332 | [229619](../reports/229619.md) | Ability to verify any email address you don't own - accounts | None | — | 74 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2019-11-08 |
-| 333 | [858915](../reports/858915.md) | CircleCI token in github repo allows for access to sensitive | None | — | 73 | [dwimmerlaik](https://hackerone.com/dwimmerlaik) | 2020-09-15 |
-| 334 | [151058](../reports/151058.md) | Stealing livechat token and using it to chat as the user - u | None | — | 70 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2016-07-19 |
-| 335 | [226428](../reports/226428.md) | Reflected XSS in <any>.myshopify.com through theme preview | None | — | 69 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2017-05-29 |
-| 336 | [3161827](../reports/3161827.md) | Session Persistence Designed to Keep Users Logged In Across  | None | — | 63 | [naveenventure](https://hackerone.com/naveenventure) | 2025-09-04 |
-| 337 | [101962](../reports/101962.md) | Open redirect using theme install | None | — | 60 | [blinkms](https://hackerone.com/blinkms) | 2015-12-14 |
-| 338 | [869831](../reports/869831.md) | XSS within Shopify Email App - Admin | None | — | 50 | [imgnotfound](https://hackerone.com/imgnotfound) | 2020-09-14 |
-| 339 | [175490](../reports/175490.md) | Able to Login deactivated staff account in shopify app mobil | None | — | 48 | [0xm1racle](https://hackerone.com/0xm1racle) | 2016-11-29 |
-| 340 | [196458](../reports/196458.md) | apps.shopify.com - CSRF token leakage through Google Analyti | None | — | 47 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2017-02-07 |
-| 341 | [143482](../reports/143482.md) | Authentication Bypass on Icinga monitoring server | None | — | 42 | [wkcaj](https://hackerone.com/wkcaj) | 2016-07-17 |
-| 342 | [808762](../reports/808762.md) | Exposed Slinky Instance Admin Panel | None | — | 41 | [rhynorater](https://hackerone.com/rhynorater) | 2021-01-16 |
-| 343 | [158434](../reports/158434.md) | (BYPASS) Open redirect and XSS in supporthiring.shopify.com | None | — | 37 | [jamesclyde](https://hackerone.com/jamesclyde) | 2016-11-21 |
-| 344 | [1563334](../reports/1563334.md) | One Click XSS in [www.shopify.com] | None | — | 36 | [comwrg](https://hackerone.com/comwrg) | 2022-07-13 |
-| 345 | [214044](../reports/214044.md) | Stored XSS in [shop].myshopify.com/admin/orders/[id] | None | — | 36 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2017-03-28 |
-| 346 | [1590115](../reports/1590115.md) | Production Key and Data Found on Subdomain No Longer Operate | None | — | 34 | [ryanmoles6](https://hackerone.com/ryanmoles6) | 2024-05-01 |
-| 347 | [915940](../reports/915940.md) | Script Editor preview token still working with uninstalled a | None | — | 33 | [imgnotfound](https://hackerone.com/imgnotfound) | 2020-08-25 |
-| 348 | [142709](../reports/142709.md) | Fetching external resources through svg images | None | — | 31 | [detroitsmash](https://hackerone.com/detroitsmash) | 2016-06-21 |
-| 349 | [168458](../reports/168458.md) | Stored XSS in https://productreviews.shopifyapps.com/proxy/v | None | — | 30 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2019-11-08 |
-| 350 | [3679660](../reports/3679660.md) | mruby-engine: UAF in MRubyEngine#initialize enables local RC | None | — | 30 | [0xd0ff9](https://hackerone.com/0xd0ff9) | 2026-04-24 |
-| 351 | [1298809](../reports/1298809.md) | Senseitive data Related to Shopify Host -> https://shopify.z | None | — | 29 | [sam_exploit](https://hackerone.com/sam_exploit) | 2021-11-08 |
-| 352 | [143438](../reports/143438.md) | Potentially Sensitive Information on GitHub | None | — | 29 | [wkcaj](https://hackerone.com/wkcaj) | 2016-07-17 |
-| 353 | [195156](../reports/195156.md) | CSRF in all API endpoints when authenticated using HTTP Auth | None | — | 29 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2017-03-28 |
-| 354 | [103772](../reports/103772.md) | Open Redirect at *.myshopify.com/account/login?checkout_url= | None | — | 29 | [boredengineer21](https://hackerone.com/boredengineer21) | 2015-12-16 |
-| 355 | [73567](../reports/73567.md) | Attention! Remote Code Execution at http://wpt.ec2.shopify.c | None | — | 28 | [prakharprasad](https://hackerone.com/prakharprasad) | 2015-07-16 |
-| 356 | [2886723](../reports/2886723.md) | GraphQL Introspection Enabled on Shopify API Endpoint (Inten | None | — | 28 | [ahmednasr1](https://hackerone.com/ahmednasr1) | 2025-09-17 |
-| 357 | [169759](../reports/169759.md) | Open redirect in bulk edit | None | — | 28 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2016-12-04 |
-| 358 | [211477](../reports/211477.md) | Stealing users' facebook access tokens - kitcrm.com | None | — | 26 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2017-03-15 |
-| 359 | [1421804](../reports/1421804.md) | Direct Access To admin Dashboard | None | — | 26 | [mester_x](https://hackerone.com/mester_x) | 2022-01-20 |
-| 360 | [802286](../reports/802286.md) | user with no draft order permission can still perform action | None | — | 26 | [imranhudaa](https://hackerone.com/imranhudaa) | 2020-07-14 |
-| 361 | [1023669](../reports/1023669.md) | Staff with no permissions can listen to Shopify Ping convers | None | — | 25 | [imgnotfound](https://hackerone.com/imgnotfound) | 2020-11-19 |
-| 362 | [884159](../reports/884159.md) | Ability to generate shipping labels in another store orders | None | — | 25 | [imgnotfound](https://hackerone.com/imgnotfound) | 2020-08-19 |
-| 363 | [1102546](../reports/1102546.md) | Is the Google Bucket Meant To Be Publicly Listable? https:// | None | — | 25 | [ngalog](https://hackerone.com/ngalog) | 2022-02-09 |
-| 364 | [165309](../reports/165309.md) | Subdomain Takeover in http://genghis-cdn.shopify.io/ pointin | None | — | 23 | [peroni](https://hackerone.com/peroni) | 2016-09-06 |
-| 365 | [1262907](../reports/1262907.md) | Apache Flink Dashboard exposure at https://streaming-sales-m | None | — | 23 | [savik](https://hackerone.com/savik) | 2021-11-18 |
-| 366 | [1027873](../reports/1027873.md) | Ability to potentially hit internal NGINX locations on *.mys | None | — | 22 | [imgnotfound](https://hackerone.com/imgnotfound) | 2021-02-11 |
-| 367 | [1344982](../reports/1344982.md) | Domain Takeover at 3hopify.media | None | — | 19 | [m7mdharoun](https://hackerone.com/m7mdharoun) | 2021-10-21 |
-| 368 | [165046](../reports/165046.md) | Open redirect allows changing iframe content in *.myshopify. | None | — | 19 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2016-09-22 |
-| 369 | [154405](../reports/154405.md) | Read access to hidden orders,products,customers etc. by limi | None | — | 19 | [indoappsec](https://hackerone.com/indoappsec) | 2018-12-06 |
-| 370 | [898841](../reports/898841.md) | Password reset link not expired at Stocky App | None | — | 19 | [ayyoub](https://hackerone.com/ayyoub) | 2020-08-18 |
-| 371 | [150374](../reports/150374.md) | https://windsor.shopify.com/ takeover | None | — | 19 | [zseano](https://hackerone.com/zseano) | 2016-07-18 |
-| 372 | [345152](../reports/345152.md) | Publicly Accessible Datadog link | None | — | 18 | [rijalrojan](https://hackerone.com/rijalrojan) | 2018-06-15 |
-| 373 | [111216](../reports/111216.md) | Twitter Disconnect CSRF | None | — | 18 | [akhil-reni](https://hackerone.com/akhil-reni) | 2016-02-01 |
-| 374 | [1400309](../reports/1400309.md) | [https://shipit-sox-staging.shopifycloud.com] Presence of mu | None | — | 17 | [beastglatisant](https://hackerone.com/beastglatisant) | 2022-04-16 |
-| 375 | [159522](../reports/159522.md) | Open redirect using checkout_url | None | — | 17 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2016-09-01 |
-| 376 | [159536](../reports/159536.md) | Open CouchDB on experiments.ec2.shopify.com:5984 | None | — | 17 | [fransrosen](https://hackerone.com/fransrosen) | 2016-09-01 |
-| 377 | [1267677](../reports/1267677.md) | Improper Input Validation on https://oberlo-image-proxy.shop | None | — | 16 | [riramar](https://hackerone.com/riramar) | 2021-08-16 |
-| 378 | [854299](../reports/854299.md) | Self XSS in Timeline  | None | — | 16 | [ryat](https://hackerone.com/ryat) | 2020-08-25 |
-| 379 | [97501](../reports/97501.md) | SVG parser loads external resources on image upload | None | — | 14 | [ogig](https://hackerone.com/ogig) | 2016-06-02 |
-| 380 | [189378](../reports/189378.md) | Unauthenticated Stored XSS on <any>.myshopify.com via checko | None | — | 14 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2016-12-16 |
-| 381 | [1067443](../reports/1067443.md) | Screenshot Service leaks X-ABS-App-Token | None | — | 14 | [corraldev](https://hackerone.com/corraldev) | 2021-02-12 |
-| 382 | [1690951](../reports/1690951.md) | Subdomain Takeover at course.oberlo.com | None | — | 14 | [m7mdharoun](https://hackerone.com/m7mdharoun) | 2022-12-01 |
-| 383 | [166887](../reports/166887.md) | Unsanitized Location Name in POS Channel can lead to XSS in  | None | — | 12 | [nismo](https://hackerone.com/nismo) | 2016-09-19 |
-| 384 | [167075](../reports/167075.md) | XSS in SHOPIFY: Unsanitized Supplier Name  can lead to XSS i | None | — | 12 | [nismo](https://hackerone.com/nismo) | 2016-09-19 |
-| 385 | [155222](../reports/155222.md) | (BYPASS) Open Redirect after login at http://ecommerce.shopi | None | — | 12 | [jamesclyde](https://hackerone.com/jamesclyde) | 2016-09-01 |
-| 386 | [165048](../reports/165048.md) | Access to Splunk via shard3-db2.ec2.shopify.com endpoint | None | — | 12 | [ysx](https://hackerone.com/ysx) | 2016-09-19 |
-| 387 | [965510](../reports/965510.md) | Password protection can be removed for newly created develop | None | — | 11 | [imgnotfound](https://hackerone.com/imgnotfound) | 2020-09-14 |
-| 388 | [103351](../reports/103351.md) | [CSRF] Install premium themes  | None | — | 11 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2016-07-27 |
-| 389 | [57505](../reports/57505.md) | amazon aws s3 bucket content is public :-  http://shopify.co | None | — | 11 | [pulkit_pandey](https://hackerone.com/pulkit_pandey) | 2015-10-15 |
-| 390 | [1092831](../reports/1092831.md) | Password reset token leak via "Host header"  on third party  | None | — | 11 | [danishalkatiri](https://hackerone.com/danishalkatiri) | 2022-02-10 |
-| 391 | [423437](../reports/423437.md) | H1514 Shopify API ruby SDK session setup lacks input validat | None | — | 11 | [jobert](https://hackerone.com/jobert) | 2019-04-05 |
-| 392 | [95089](../reports/95089.md) | Reflected XSS in cart at hardware.shopify.com | None | — | 10 | [juhhga](https://hackerone.com/juhhga) | 2015-12-22 |
-| 393 | [860197](../reports/860197.md) | A staff without export customers permissions can still expor | None | — | 9 | [ryat](https://hackerone.com/ryat) | 2020-09-15 |
-| 394 | [58679](../reports/58679.md) | SSL cookie without secure flag set | None | — | 9 | [blackpanther_pintoo](https://hackerone.com/blackpanther_pintoo) | 2015-07-13 |
-| 395 | [154410](../reports/154410.md) | Delete/modify  your own comment after limited access(IDOR) | None | — | 9 | [indoappsec](https://hackerone.com/indoappsec) | 2016-08-09 |
-| 396 | [58630](../reports/58630.md) | Content Spoofing | None | — | 9 | [zerohat](https://hackerone.com/zerohat) | 2015-05-05 |
-| 397 | [67377](../reports/67377.md) | SSRF via 'Add Image from URL' feature | None | — | 9 | [alpha](https://hackerone.com/alpha) | 2015-07-15 |
-| 398 | [1017576](../reports/1017576.md) | Order lookup features of Shopify Chat Application leads to c | None | — | 8 | [imgnotfound](https://hackerone.com/imgnotfound) | 2020-11-19 |
-| 399 | [157876](../reports/157876.md) | (FULL PATH DISCLOSURE) Unknown MySQL server host 'shardm-rea | None | — | 8 | [jamesclyde](https://hackerone.com/jamesclyde) | 2016-09-01 |
-| 400 | [874574](../reports/874574.md) | Partner's non-verified business email change reflected into  | None | — | 8 | [imgnotfound](https://hackerone.com/imgnotfound) | 2020-09-14 |
-| 401 | [54779](../reports/54779.md) | Missing spf flags for myshopify.com | None | — | 8 | [shpendk13](https://hackerone.com/shpendk13) | 2015-04-16 |
-| 402 | [971599](../reports/971599.md) | damage to the timeline so that comment fields cannot be disp | None | — | 8 | [jaka-tingkir](https://hackerone.com/jaka-tingkir) | 2020-09-09 |
-| 403 | [1018336](../reports/1018336.md) | Customer's full name disclosure via Shopify Chat (by email l | None | — | 8 | [imgnotfound](https://hackerone.com/imgnotfound) | 2020-11-19 |
-| 404 | [962895](../reports/962895.md) | Stocky App Administrator can create a backdoor admin account | None | — | 8 | [imgnotfound](https://hackerone.com/imgnotfound) | 2020-08-24 |
-| 405 | [56002](../reports/56002.md) | Shopify android client all API request's response leakage, i | None | — | 8 | [sukhoi](https://hackerone.com/sukhoi) | 2015-07-04 |
-| 406 | [117449](../reports/117449.md) | XSS in Draft Orders in Timeline i SHOPIFY Admin Site! | None | — | 7 | [nismo](https://hackerone.com/nismo) | 2016-07-28 |
-| 407 | [135756](../reports/135756.md) | View all deleted comments and rating of any app . | None | — | 7 | [vijay_kumar](https://hackerone.com/vijay_kumar) | 2016-09-01 |
-| 408 | [55716](../reports/55716.md) | Force 500 Internal Server Error on any shop (for one user) | None | — | 7 | [4lemon](https://hackerone.com/4lemon) | 2015-06-09 |
-| 409 | [952035](../reports/952035.md) | Admin web sessions remain active after logout of Shopify ID | None | — | 7 | [jaka-tingkir](https://hackerone.com/jaka-tingkir) | 2020-09-14 |
-| 410 | [167846](../reports/167846.md) | Deleted Post and Administrative Function Access in eCommerce | None | — | 7 | [ysx](https://hackerone.com/ysx) | 2016-10-05 |
-| 411 | [57459](../reports/57459.md) | XSS in experts.shopify.com | None | — | 7 | [haxs101](https://hackerone.com/haxs101) | 2015-05-19 |
-| 412 | [155704](../reports/155704.md) | Staff member can delete Private Apps | None | — | 7 | [indoappsec](https://hackerone.com/indoappsec) | 2016-08-09 |
-| 413 | [56628](../reports/56628.md) | Payment gateway status transferred to Shopify without authen | None | — | 7 | [ishwar_prasad_bhat](https://hackerone.com/ishwar_prasad_bhat) | 2016-09-27 |
-| 414 | [161991](../reports/161991.md) | Open Redirect possible in https://www.shopify.com/admin/ | None | — | 6 | [jamesclyde](https://hackerone.com/jamesclyde) | 2016-08-31 |
-| 415 | [77802](../reports/77802.md) | TCP Source Port Pass Firewall | None | — | 6 | [salmankhanchampion](https://hackerone.com/salmankhanchampion) | 2015-08-11 |
-| 416 | [95589](../reports/95589.md) | Privilege escalation and circumvention of permission to limi | None | — | 6 | [egrep](https://hackerone.com/egrep) | 2015-11-11 |
-| 417 | [105363](../reports/105363.md) | [livechat.shopify.com] Cookie bomb at customer chats | None | — | 6 | [s_p_q_r](https://hackerone.com/s_p_q_r) | 2016-01-19 |
-| 418 | [54321](../reports/54321.md) | Xss in website's link | None | — | 5 | [bohdansec](https://hackerone.com/bohdansec) | 2015-05-13 |
-| 419 | [123125](../reports/123125.md) | XSS on hardware.shopify.com | None | — | 5 | [virtualhunter](https://hackerone.com/virtualhunter) | 2016-04-09 |
-| 420 | [57125](../reports/57125.md) | comment out causes information disclosure | None | — | 5 | [shhnjk](https://hackerone.com/shhnjk) | 2015-04-19 |
-| 421 | [838231](../reports/838231.md) | *.shopify.com - Authentication bypass | None | — | 5 | [nooblife](https://hackerone.com/nooblife) | 2020-08-24 |
-| 422 | [216389](../reports/216389.md) | Full access at an internal service of Shopify | None | — | 5 | [jamesclyde](https://hackerone.com/jamesclyde) | 2017-03-28 |
-| 423 | [3697491](../reports/3697491.md) | Missing HMAC validation on /uninstall webhook in Shopify/sam | None | — | 5 | [cipher-kid](https://hackerone.com/cipher-kid) | 2026-06-01 |
-| 424 | [111218](../reports/111218.md) | Attach Pinterest account - no State/CSRF parameter in Oauth  | None | — | 5 | [akhil-reni](https://hackerone.com/akhil-reni) | 2016-02-01 |
-| 425 | [3628961](../reports/3628961.md) | admin.shopify.com: Shopify Flow continues sending internal e | None | — | 5 | [abahack](https://hackerone.com/abahack) | 2026-07-03 |
-| 426 | [67389](../reports/67389.md) | SSRF via 'Insert Image' feature of Products/Collections/Fron | None | — | 5 | [alpha](https://hackerone.com/alpha) | 2015-08-24 |
-| 427 | [96855](../reports/96855.md) | Staff members with no permission to  access domains can acce | None | — | 5 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2015-11-03 |
-| 428 | [94899](../reports/94899.md) | Paid account can review\download any invoice of any other sh | None | — | 5 | [dvl](https://hackerone.com/dvl) | 2015-10-22 |
-| 429 | [99374](../reports/99374.md) | deleted staff member can add his amazon marketplace web serv | None | — | 4 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2015-11-18 |
-| 430 | [95441](../reports/95441.md) | Unauthorized access to any Store Admin's First & Last name | None | — | 4 | [hazimaslam](https://hackerone.com/hazimaslam) | 2015-11-07 |
-| 431 | [96007](../reports/96007.md) | Domain takoever - https://sellocdn.com | None | — | 4 | [uname](https://hackerone.com/uname) | 2015-11-03 |
-| 432 | [64941](../reports/64941.md) | Header Misconfiguration - PHP API | None | — | 4 | [paulos__](https://hackerone.com/paulos__) | 2015-06-11 |
-| 433 | [56662](../reports/56662.md) | XSS - URL Redirects | None | — | 4 | [vlazeg](https://hackerone.com/vlazeg) | 2015-05-16 |
-| 434 | [111643](../reports/111643.md) | Full access to Amazon S3 bucket containing AWS CloudTrail lo | None | — | 4 | [koenrh](https://hackerone.com/koenrh) | 2016-02-01 |
-| 435 | [100667](../reports/100667.md) | CSV Excel Macro Injection Vulnerability in export list of cu | None | — | 4 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2015-12-01 |
-| 436 | [56936](../reports/56936.md) | Notification request disclose private information about othe | None | — | 4 | [dvl](https://hackerone.com/dvl) | 2015-09-24 |
-| 437 | [99321](../reports/99321.md) |  [CSRF] Activate PayPal Express Checkout | None | — | 4 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2015-12-03 |
-| 438 | [55842](../reports/55842.md) | [persistent cross-site scripting] customers can target admin | None | — | 4 | [akhil-reni](https://hackerone.com/akhil-reni) | 2015-07-01 |
-| 439 | [98151](../reports/98151.md) | Non-owner user can remove online store channel and re-add it | None | — | 4 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2015-12-03 |
-| 440 | [62427](../reports/62427.md) | XSS in myshopify.com Admin site in TAX Overrides | None | — | 4 | [nismo](https://hackerone.com/nismo) | 2015-06-09 |
-| 441 | [409973](../reports/409973.md) | Some store settings/data are accessible to "No Access" permi | None | — | 4 | [tolo7010](https://hackerone.com/tolo7010) | 2020-08-18 |
-| 442 | [72793](../reports/72793.md) | Prevent Shop Admin From Seeing his Installed Apps / Install  | None | — | 4 | [prakharprasad](https://hackerone.com/prakharprasad) | 2015-09-29 |
-| 443 | [55644](../reports/55644.md) | Lack of SSL Pinning on POS Application ( iOS ) | None | — | 3 | [ishikawa](https://hackerone.com/ishikawa) | 2015-05-21 |
-| 444 | [93394](../reports/93394.md) | Unauthenticated access to details of hidden products in any  | None | — | 3 | [juhhga](https://hackerone.com/juhhga) | 2015-10-23 |
-| 445 | [81757](../reports/81757.md) | Reflected XSS in chat. | None | — | 3 | [dz_samir](https://hackerone.com/dz_samir) | 2015-09-02 |
-| 446 | [93901](../reports/93901.md) | Bypassing password requirement during deletion of accout | None | — | 3 | [computerk](https://hackerone.com/computerk) | 2015-11-03 |
-| 447 | [101450](../reports/101450.md) | XSS in creating tweets | None | — | 3 | [haxs101](https://hackerone.com/haxs101) | 2015-12-03 |
-| 448 | [90862](../reports/90862.md) | Passwords Returned in Later Responses. | None | — | 3 | [iamavinasht](https://hackerone.com/iamavinasht) | 2015-09-30 |
-| 449 | [90671](../reports/90671.md) | Privilege escalation vulnerability | None | — | 3 | [marhvhelous](https://hackerone.com/marhvhelous) | 2015-10-14 |
-| 450 | [67220](../reports/67220.md) | Expire User Sessions in Admin Site does not expire user sess | None | — | 3 | [nismo](https://hackerone.com/nismo) | 2015-07-15 |
-| 451 | [4062639](../reports/4062639.md) | Unauthenticated UCP/MCP catalog access on a password-protect | None | — | 3 | [c2at3x](https://hackerone.com/c2at3x) | 2026-11-12 |
-| 452 | [56800](../reports/56800.md) | Multiple issues on Checkout Process | None | — | 3 | [ishikawa](https://hackerone.com/ishikawa) | 2015-05-21 |
-| 453 | [93294](../reports/93294.md) | First & Last Name Disclosure of any Shopify Store Admin | None | — | 3 | [hazimaslam](https://hackerone.com/hazimaslam) | 2015-11-09 |
-| 454 | [56726](../reports/56726.md) | Invitation issue | None | — | 3 | [frozen](https://hackerone.com/frozen) | 2015-09-16 |
-| 455 | [56760](../reports/56760.md) | XSS on support.shopify.com | None | — | 3 | [abze](https://hackerone.com/abze) | 2015-06-09 |
-| 456 | [92633](../reports/92633.md) | The POS Firmware is leaking the root Password which can be u | None | — | 3 | [patrik](https://hackerone.com/patrik) | 2015-10-09 |
-| 457 | [73566](../reports/73566.md) | Reflected XSS in chat | None | — | 2 | [skavans](https://hackerone.com/skavans) | 2015-08-11 |
-| 458 | [62861](../reports/62861.md) | Bulk Discount App in myshopify.com exposes http://bulkdiscou | None | — | 2 | [nismo](https://hackerone.com/nismo) | 2015-07-23 |
-| 459 | [71614](../reports/71614.md) | XSS in Myshopify Admin Site in DISCOUNTS | None | — | 2 | [nismo](https://hackerone.com/nismo) | 2015-07-20 |
-| 460 | [72976](../reports/72976.md) | Body injection in mailto link while commenting shop blog | None | — | 2 | [skavans](https://hackerone.com/skavans) | 2015-09-10 |
-| 461 | [100956](../reports/100956.md) | Cookie securing your "Opening soon" store is not secured aga | None | — | 2 | [hafolife](https://hackerone.com/hafolife) | 2015-12-01 |
-| 462 | [134757](../reports/134757.md) | staff memeber can install apps even if have limitied access  | None | — | 2 | [abdellahya](https://hackerone.com/abdellahya) | 2016-05-04 |
-| 463 | [118103](../reports/118103.md) | Injection via CSV Export feature in Admin Orders | None | — | 2 | [wakadotz](https://hackerone.com/wakadotz) | 2016-03-12 |
-| 464 | [56779](../reports/56779.md) | XSS on ecommerce.shopify.com | None | — | 2 | [abze](https://hackerone.com/abze) | 2015-09-06 |
-| 465 | [81441](../reports/81441.md) | XSS https://delivery.shopifyapps.com/  (Digital Downloads Ap | None | — | 2 | [dz_samir](https://hackerone.com/dz_samir) | 2015-08-24 |
-| 466 | [153652](../reports/153652.md) | Redirect url after login is not validated | None | — | 2 | [capripio](https://hackerone.com/capripio) | 2016-07-28 |
-| 467 | [213991](../reports/213991.md) | Setting Arbitrary Cookie at kitcrm.com | None | — | 2 | [dhaval](https://hackerone.com/dhaval) | 2017-08-23 |
-| 468 | [106897](../reports/106897.md) | Stored XSS in /admin/orders  | None | — | 2 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2016-02-17 |
-| 469 | [104931](../reports/104931.md) | CSRF in Connecting Pinterest Account | None | — | 2 | [mercurii](https://hackerone.com/mercurii) | 2016-02-02 |
+| 326 | [3576972](../reports/3576972.md) | Theme Access passwords could read staff-member PII through t | Low | — | 3 | [zenmeyang](https://hackerone.com/zenmeyang) | 2026-12-04 |
+| 327 | [423541](../reports/423541.md) | H1514 Server Side Template Injection in Return Magic email t | None | — | 408 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2019-04-04 |
+| 328 | [423136](../reports/423136.md) | H1514 Session Fixation on multiple shopify-built apps on *.s | None | — | 144 | [filedescriptor](https://hackerone.com/filedescriptor) | 2019-04-25 |
+| 329 | [763994](../reports/763994.md) | Disclose Any Store products, Files, Purchase Orders Via Emai | None | — | 116 | [securitzboy](https://hackerone.com/securitzboy) | 2020-02-02 |
+| 330 | [892904](../reports/892904.md) | Ability to link a Google account to another staff account/st | None | — | 84 | [imgnotfound](https://hackerone.com/imgnotfound) | 2020-07-14 |
+| 331 | [2552027](../reports/2552027.md) | Exposure of shopify employee summit page allows anonymous us | None | — | 76 | [g0lden1](https://hackerone.com/g0lden1) | 2024-07-29 |
+| 332 | [798599](../reports/798599.md) | xss stored | None | — | 75 | [davscol94](https://hackerone.com/davscol94) | 2020-04-03 |
+| 333 | [229619](../reports/229619.md) | Ability to verify any email address you don't own - accounts | None | — | 74 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2019-11-08 |
+| 334 | [858915](../reports/858915.md) | CircleCI token in github repo allows for access to sensitive | None | — | 73 | [dwimmerlaik](https://hackerone.com/dwimmerlaik) | 2020-09-15 |
+| 335 | [151058](../reports/151058.md) | Stealing livechat token and using it to chat as the user - u | None | — | 70 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2016-07-19 |
+| 336 | [226428](../reports/226428.md) | Reflected XSS in <any>.myshopify.com through theme preview | None | — | 69 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2017-05-29 |
+| 337 | [3161827](../reports/3161827.md) | Session Persistence Designed to Keep Users Logged In Across  | None | — | 63 | [naveenventure](https://hackerone.com/naveenventure) | 2025-09-04 |
+| 338 | [101962](../reports/101962.md) | Open redirect using theme install | None | — | 60 | [blinkms](https://hackerone.com/blinkms) | 2015-12-14 |
+| 339 | [869831](../reports/869831.md) | XSS within Shopify Email App - Admin | None | — | 50 | [imgnotfound](https://hackerone.com/imgnotfound) | 2020-09-14 |
+| 340 | [175490](../reports/175490.md) | Able to Login deactivated staff account in shopify app mobil | None | — | 48 | [0xm1racle](https://hackerone.com/0xm1racle) | 2016-11-29 |
+| 341 | [196458](../reports/196458.md) | apps.shopify.com - CSRF token leakage through Google Analyti | None | — | 47 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2017-02-07 |
+| 342 | [143482](../reports/143482.md) | Authentication Bypass on Icinga monitoring server | None | — | 42 | [wkcaj](https://hackerone.com/wkcaj) | 2016-07-17 |
+| 343 | [808762](../reports/808762.md) | Exposed Slinky Instance Admin Panel | None | — | 41 | [rhynorater](https://hackerone.com/rhynorater) | 2021-01-16 |
+| 344 | [158434](../reports/158434.md) | (BYPASS) Open redirect and XSS in supporthiring.shopify.com | None | — | 37 | [jamesclyde](https://hackerone.com/jamesclyde) | 2016-11-21 |
+| 345 | [1563334](../reports/1563334.md) | One Click XSS in [www.shopify.com] | None | — | 36 | [comwrg](https://hackerone.com/comwrg) | 2022-07-13 |
+| 346 | [214044](../reports/214044.md) | Stored XSS in [shop].myshopify.com/admin/orders/[id] | None | — | 36 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2017-03-28 |
+| 347 | [1590115](../reports/1590115.md) | Production Key and Data Found on Subdomain No Longer Operate | None | — | 34 | [ryanmoles6](https://hackerone.com/ryanmoles6) | 2024-05-01 |
+| 348 | [915940](../reports/915940.md) | Script Editor preview token still working with uninstalled a | None | — | 33 | [imgnotfound](https://hackerone.com/imgnotfound) | 2020-08-25 |
+| 349 | [142709](../reports/142709.md) | Fetching external resources through svg images | None | — | 31 | [detroitsmash](https://hackerone.com/detroitsmash) | 2016-06-21 |
+| 350 | [168458](../reports/168458.md) | Stored XSS in https://productreviews.shopifyapps.com/proxy/v | None | — | 30 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2019-11-08 |
+| 351 | [3679660](../reports/3679660.md) | mruby-engine: UAF in MRubyEngine#initialize enables local RC | None | — | 30 | [0xd0ff9](https://hackerone.com/0xd0ff9) | 2026-04-24 |
+| 352 | [1298809](../reports/1298809.md) | Senseitive data Related to Shopify Host -> https://shopify.z | None | — | 29 | [sam_exploit](https://hackerone.com/sam_exploit) | 2021-11-08 |
+| 353 | [143438](../reports/143438.md) | Potentially Sensitive Information on GitHub | None | — | 29 | [wkcaj](https://hackerone.com/wkcaj) | 2016-07-17 |
+| 354 | [195156](../reports/195156.md) | CSRF in all API endpoints when authenticated using HTTP Auth | None | — | 29 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2017-03-28 |
+| 355 | [103772](../reports/103772.md) | Open Redirect at *.myshopify.com/account/login?checkout_url= | None | — | 29 | [boredengineer21](https://hackerone.com/boredengineer21) | 2015-12-16 |
+| 356 | [73567](../reports/73567.md) | Attention! Remote Code Execution at http://wpt.ec2.shopify.c | None | — | 28 | [prakharprasad](https://hackerone.com/prakharprasad) | 2015-07-16 |
+| 357 | [2886723](../reports/2886723.md) | GraphQL Introspection Enabled on Shopify API Endpoint (Inten | None | — | 28 | [ahmednasr1](https://hackerone.com/ahmednasr1) | 2025-09-17 |
+| 358 | [169759](../reports/169759.md) | Open redirect in bulk edit | None | — | 28 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2016-12-04 |
+| 359 | [211477](../reports/211477.md) | Stealing users' facebook access tokens - kitcrm.com | None | — | 26 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2017-03-15 |
+| 360 | [1421804](../reports/1421804.md) | Direct Access To admin Dashboard | None | — | 26 | [mester_x](https://hackerone.com/mester_x) | 2022-01-20 |
+| 361 | [802286](../reports/802286.md) | user with no draft order permission can still perform action | None | — | 26 | [imranhudaa](https://hackerone.com/imranhudaa) | 2020-07-14 |
+| 362 | [1023669](../reports/1023669.md) | Staff with no permissions can listen to Shopify Ping convers | None | — | 25 | [imgnotfound](https://hackerone.com/imgnotfound) | 2020-11-19 |
+| 363 | [884159](../reports/884159.md) | Ability to generate shipping labels in another store orders | None | — | 25 | [imgnotfound](https://hackerone.com/imgnotfound) | 2020-08-19 |
+| 364 | [1102546](../reports/1102546.md) | Is the Google Bucket Meant To Be Publicly Listable? https:// | None | — | 25 | [ngalog](https://hackerone.com/ngalog) | 2022-02-09 |
+| 365 | [165309](../reports/165309.md) | Subdomain Takeover in http://genghis-cdn.shopify.io/ pointin | None | — | 23 | [peroni](https://hackerone.com/peroni) | 2016-09-06 |
+| 366 | [1262907](../reports/1262907.md) | Apache Flink Dashboard exposure at https://streaming-sales-m | None | — | 23 | [savik](https://hackerone.com/savik) | 2021-11-18 |
+| 367 | [1027873](../reports/1027873.md) | Ability to potentially hit internal NGINX locations on *.mys | None | — | 22 | [imgnotfound](https://hackerone.com/imgnotfound) | 2021-02-11 |
+| 368 | [1344982](../reports/1344982.md) | Domain Takeover at 3hopify.media | None | — | 19 | [m7mdharoun](https://hackerone.com/m7mdharoun) | 2021-10-21 |
+| 369 | [165046](../reports/165046.md) | Open redirect allows changing iframe content in *.myshopify. | None | — | 19 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2016-09-22 |
+| 370 | [154405](../reports/154405.md) | Read access to hidden orders,products,customers etc. by limi | None | — | 19 | [indoappsec](https://hackerone.com/indoappsec) | 2018-12-06 |
+| 371 | [898841](../reports/898841.md) | Password reset link not expired at Stocky App | None | — | 19 | [ayyoub](https://hackerone.com/ayyoub) | 2020-08-18 |
+| 372 | [150374](../reports/150374.md) | https://windsor.shopify.com/ takeover | None | — | 19 | [zseano](https://hackerone.com/zseano) | 2016-07-18 |
+| 373 | [345152](../reports/345152.md) | Publicly Accessible Datadog link | None | — | 18 | [rijalrojan](https://hackerone.com/rijalrojan) | 2018-06-15 |
+| 374 | [111216](../reports/111216.md) | Twitter Disconnect CSRF | None | — | 18 | [akhil-reni](https://hackerone.com/akhil-reni) | 2016-02-01 |
+| 375 | [1400309](../reports/1400309.md) | [https://shipit-sox-staging.shopifycloud.com] Presence of mu | None | — | 17 | [beastglatisant](https://hackerone.com/beastglatisant) | 2022-04-16 |
+| 376 | [159522](../reports/159522.md) | Open redirect using checkout_url | None | — | 17 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2016-09-01 |
+| 377 | [159536](../reports/159536.md) | Open CouchDB on experiments.ec2.shopify.com:5984 | None | — | 17 | [fransrosen](https://hackerone.com/fransrosen) | 2016-09-01 |
+| 378 | [1267677](../reports/1267677.md) | Improper Input Validation on https://oberlo-image-proxy.shop | None | — | 16 | [riramar](https://hackerone.com/riramar) | 2021-08-16 |
+| 379 | [854299](../reports/854299.md) | Self XSS in Timeline  | None | — | 16 | [ryat](https://hackerone.com/ryat) | 2020-08-25 |
+| 380 | [97501](../reports/97501.md) | SVG parser loads external resources on image upload | None | — | 14 | [ogig](https://hackerone.com/ogig) | 2016-06-02 |
+| 381 | [189378](../reports/189378.md) | Unauthenticated Stored XSS on <any>.myshopify.com via checko | None | — | 14 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2016-12-16 |
+| 382 | [1067443](../reports/1067443.md) | Screenshot Service leaks X-ABS-App-Token | None | — | 14 | [corraldev](https://hackerone.com/corraldev) | 2021-02-12 |
+| 383 | [1690951](../reports/1690951.md) | Subdomain Takeover at course.oberlo.com | None | — | 14 | [m7mdharoun](https://hackerone.com/m7mdharoun) | 2022-12-01 |
+| 384 | [166887](../reports/166887.md) | Unsanitized Location Name in POS Channel can lead to XSS in  | None | — | 12 | [nismo](https://hackerone.com/nismo) | 2016-09-19 |
+| 385 | [167075](../reports/167075.md) | XSS in SHOPIFY: Unsanitized Supplier Name  can lead to XSS i | None | — | 12 | [nismo](https://hackerone.com/nismo) | 2016-09-19 |
+| 386 | [155222](../reports/155222.md) | (BYPASS) Open Redirect after login at http://ecommerce.shopi | None | — | 12 | [jamesclyde](https://hackerone.com/jamesclyde) | 2016-09-01 |
+| 387 | [165048](../reports/165048.md) | Access to Splunk via shard3-db2.ec2.shopify.com endpoint | None | — | 12 | [ysx](https://hackerone.com/ysx) | 2016-09-19 |
+| 388 | [965510](../reports/965510.md) | Password protection can be removed for newly created develop | None | — | 11 | [imgnotfound](https://hackerone.com/imgnotfound) | 2020-09-14 |
+| 389 | [103351](../reports/103351.md) | [CSRF] Install premium themes  | None | — | 11 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2016-07-27 |
+| 390 | [57505](../reports/57505.md) | amazon aws s3 bucket content is public :-  http://shopify.co | None | — | 11 | [pulkit_pandey](https://hackerone.com/pulkit_pandey) | 2015-10-15 |
+| 391 | [1092831](../reports/1092831.md) | Password reset token leak via "Host header"  on third party  | None | — | 11 | [danishalkatiri](https://hackerone.com/danishalkatiri) | 2022-02-10 |
+| 392 | [423437](../reports/423437.md) | H1514 Shopify API ruby SDK session setup lacks input validat | None | — | 11 | [jobert](https://hackerone.com/jobert) | 2019-04-05 |
+| 393 | [95089](../reports/95089.md) | Reflected XSS in cart at hardware.shopify.com | None | — | 10 | [juhhga](https://hackerone.com/juhhga) | 2015-12-22 |
+| 394 | [860197](../reports/860197.md) | A staff without export customers permissions can still expor | None | — | 9 | [ryat](https://hackerone.com/ryat) | 2020-09-15 |
+| 395 | [58679](../reports/58679.md) | SSL cookie without secure flag set | None | — | 9 | [blackpanther_pintoo](https://hackerone.com/blackpanther_pintoo) | 2015-07-13 |
+| 396 | [154410](../reports/154410.md) | Delete/modify  your own comment after limited access(IDOR) | None | — | 9 | [indoappsec](https://hackerone.com/indoappsec) | 2016-08-09 |
+| 397 | [58630](../reports/58630.md) | Content Spoofing | None | — | 9 | [zerohat](https://hackerone.com/zerohat) | 2015-05-05 |
+| 398 | [67377](../reports/67377.md) | SSRF via 'Add Image from URL' feature | None | — | 9 | [alpha](https://hackerone.com/alpha) | 2015-07-15 |
+| 399 | [1017576](../reports/1017576.md) | Order lookup features of Shopify Chat Application leads to c | None | — | 8 | [imgnotfound](https://hackerone.com/imgnotfound) | 2020-11-19 |
+| 400 | [157876](../reports/157876.md) | (FULL PATH DISCLOSURE) Unknown MySQL server host 'shardm-rea | None | — | 8 | [jamesclyde](https://hackerone.com/jamesclyde) | 2016-09-01 |
+| 401 | [874574](../reports/874574.md) | Partner's non-verified business email change reflected into  | None | — | 8 | [imgnotfound](https://hackerone.com/imgnotfound) | 2020-09-14 |
+| 402 | [54779](../reports/54779.md) | Missing spf flags for myshopify.com | None | — | 8 | [shpendk13](https://hackerone.com/shpendk13) | 2015-04-16 |
+| 403 | [971599](../reports/971599.md) | damage to the timeline so that comment fields cannot be disp | None | — | 8 | [jaka-tingkir](https://hackerone.com/jaka-tingkir) | 2020-09-09 |
+| 404 | [1018336](../reports/1018336.md) | Customer's full name disclosure via Shopify Chat (by email l | None | — | 8 | [imgnotfound](https://hackerone.com/imgnotfound) | 2020-11-19 |
+| 405 | [962895](../reports/962895.md) | Stocky App Administrator can create a backdoor admin account | None | — | 8 | [imgnotfound](https://hackerone.com/imgnotfound) | 2020-08-24 |
+| 406 | [56002](../reports/56002.md) | Shopify android client all API request's response leakage, i | None | — | 8 | [sukhoi](https://hackerone.com/sukhoi) | 2015-07-04 |
+| 407 | [117449](../reports/117449.md) | XSS in Draft Orders in Timeline i SHOPIFY Admin Site! | None | — | 7 | [nismo](https://hackerone.com/nismo) | 2016-07-28 |
+| 408 | [135756](../reports/135756.md) | View all deleted comments and rating of any app . | None | — | 7 | [vijay_kumar](https://hackerone.com/vijay_kumar) | 2016-09-01 |
+| 409 | [55716](../reports/55716.md) | Force 500 Internal Server Error on any shop (for one user) | None | — | 7 | [4lemon](https://hackerone.com/4lemon) | 2015-06-09 |
+| 410 | [952035](../reports/952035.md) | Admin web sessions remain active after logout of Shopify ID | None | — | 7 | [jaka-tingkir](https://hackerone.com/jaka-tingkir) | 2020-09-14 |
+| 411 | [167846](../reports/167846.md) | Deleted Post and Administrative Function Access in eCommerce | None | — | 7 | [ysx](https://hackerone.com/ysx) | 2016-10-05 |
+| 412 | [57459](../reports/57459.md) | XSS in experts.shopify.com | None | — | 7 | [haxs101](https://hackerone.com/haxs101) | 2015-05-19 |
+| 413 | [155704](../reports/155704.md) | Staff member can delete Private Apps | None | — | 7 | [indoappsec](https://hackerone.com/indoappsec) | 2016-08-09 |
+| 414 | [56628](../reports/56628.md) | Payment gateway status transferred to Shopify without authen | None | — | 7 | [ishwar_prasad_bhat](https://hackerone.com/ishwar_prasad_bhat) | 2016-09-27 |
+| 415 | [161991](../reports/161991.md) | Open Redirect possible in https://www.shopify.com/admin/ | None | — | 6 | [jamesclyde](https://hackerone.com/jamesclyde) | 2016-08-31 |
+| 416 | [77802](../reports/77802.md) | TCP Source Port Pass Firewall | None | — | 6 | [salmankhanchampion](https://hackerone.com/salmankhanchampion) | 2015-08-11 |
+| 417 | [95589](../reports/95589.md) | Privilege escalation and circumvention of permission to limi | None | — | 6 | [egrep](https://hackerone.com/egrep) | 2015-11-11 |
+| 418 | [105363](../reports/105363.md) | [livechat.shopify.com] Cookie bomb at customer chats | None | — | 6 | [s_p_q_r](https://hackerone.com/s_p_q_r) | 2016-01-19 |
+| 419 | [54321](../reports/54321.md) | Xss in website's link | None | — | 5 | [bohdansec](https://hackerone.com/bohdansec) | 2015-05-13 |
+| 420 | [123125](../reports/123125.md) | XSS on hardware.shopify.com | None | — | 5 | [virtualhunter](https://hackerone.com/virtualhunter) | 2016-04-09 |
+| 421 | [57125](../reports/57125.md) | comment out causes information disclosure | None | — | 5 | [shhnjk](https://hackerone.com/shhnjk) | 2015-04-19 |
+| 422 | [838231](../reports/838231.md) | *.shopify.com - Authentication bypass | None | — | 5 | [nooblife](https://hackerone.com/nooblife) | 2020-08-24 |
+| 423 | [216389](../reports/216389.md) | Full access at an internal service of Shopify | None | — | 5 | [jamesclyde](https://hackerone.com/jamesclyde) | 2017-03-28 |
+| 424 | [3697491](../reports/3697491.md) | Missing HMAC validation on /uninstall webhook in Shopify/sam | None | — | 5 | [cipher-kid](https://hackerone.com/cipher-kid) | 2026-06-01 |
+| 425 | [111218](../reports/111218.md) | Attach Pinterest account - no State/CSRF parameter in Oauth  | None | — | 5 | [akhil-reni](https://hackerone.com/akhil-reni) | 2016-02-01 |
+| 426 | [3628961](../reports/3628961.md) | admin.shopify.com: Shopify Flow continues sending internal e | None | — | 5 | [abahack](https://hackerone.com/abahack) | 2026-07-03 |
+| 427 | [67389](../reports/67389.md) | SSRF via 'Insert Image' feature of Products/Collections/Fron | None | — | 5 | [alpha](https://hackerone.com/alpha) | 2015-08-24 |
+| 428 | [96855](../reports/96855.md) | Staff members with no permission to  access domains can acce | None | — | 5 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2015-11-03 |
+| 429 | [94899](../reports/94899.md) | Paid account can review\download any invoice of any other sh | None | — | 5 | [dvl](https://hackerone.com/dvl) | 2015-10-22 |
+| 430 | [99374](../reports/99374.md) | deleted staff member can add his amazon marketplace web serv | None | — | 4 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2015-11-18 |
+| 431 | [95441](../reports/95441.md) | Unauthorized access to any Store Admin's First & Last name | None | — | 4 | [hazimaslam](https://hackerone.com/hazimaslam) | 2015-11-07 |
+| 432 | [96007](../reports/96007.md) | Domain takoever - https://sellocdn.com | None | — | 4 | [uname](https://hackerone.com/uname) | 2015-11-03 |
+| 433 | [64941](../reports/64941.md) | Header Misconfiguration - PHP API | None | — | 4 | [paulos__](https://hackerone.com/paulos__) | 2015-06-11 |
+| 434 | [56662](../reports/56662.md) | XSS - URL Redirects | None | — | 4 | [vlazeg](https://hackerone.com/vlazeg) | 2015-05-16 |
+| 435 | [111643](../reports/111643.md) | Full access to Amazon S3 bucket containing AWS CloudTrail lo | None | — | 4 | [koenrh](https://hackerone.com/koenrh) | 2016-02-01 |
+| 436 | [100667](../reports/100667.md) | CSV Excel Macro Injection Vulnerability in export list of cu | None | — | 4 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2015-12-01 |
+| 437 | [56936](../reports/56936.md) | Notification request disclose private information about othe | None | — | 4 | [dvl](https://hackerone.com/dvl) | 2015-09-24 |
+| 438 | [99321](../reports/99321.md) |  [CSRF] Activate PayPal Express Checkout | None | — | 4 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2015-12-03 |
+| 439 | [55842](../reports/55842.md) | [persistent cross-site scripting] customers can target admin | None | — | 4 | [akhil-reni](https://hackerone.com/akhil-reni) | 2015-07-01 |
+| 440 | [98151](../reports/98151.md) | Non-owner user can remove online store channel and re-add it | None | — | 4 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2015-12-03 |
+| 441 | [62427](../reports/62427.md) | XSS in myshopify.com Admin site in TAX Overrides | None | — | 4 | [nismo](https://hackerone.com/nismo) | 2015-06-09 |
+| 442 | [409973](../reports/409973.md) | Some store settings/data are accessible to "No Access" permi | None | — | 4 | [tolo7010](https://hackerone.com/tolo7010) | 2020-08-18 |
+| 443 | [72793](../reports/72793.md) | Prevent Shop Admin From Seeing his Installed Apps / Install  | None | — | 4 | [prakharprasad](https://hackerone.com/prakharprasad) | 2015-09-29 |
+| 444 | [55644](../reports/55644.md) | Lack of SSL Pinning on POS Application ( iOS ) | None | — | 3 | [ishikawa](https://hackerone.com/ishikawa) | 2015-05-21 |
+| 445 | [93394](../reports/93394.md) | Unauthenticated access to details of hidden products in any  | None | — | 3 | [juhhga](https://hackerone.com/juhhga) | 2015-10-23 |
+| 446 | [81757](../reports/81757.md) | Reflected XSS in chat. | None | — | 3 | [dz_samir](https://hackerone.com/dz_samir) | 2015-09-02 |
+| 447 | [93901](../reports/93901.md) | Bypassing password requirement during deletion of accout | None | — | 3 | [computerk](https://hackerone.com/computerk) | 2015-11-03 |
+| 448 | [101450](../reports/101450.md) | XSS in creating tweets | None | — | 3 | [haxs101](https://hackerone.com/haxs101) | 2015-12-03 |
+| 449 | [90862](../reports/90862.md) | Passwords Returned in Later Responses. | None | — | 3 | [iamavinasht](https://hackerone.com/iamavinasht) | 2015-09-30 |
+| 450 | [90671](../reports/90671.md) | Privilege escalation vulnerability | None | — | 3 | [marhvhelous](https://hackerone.com/marhvhelous) | 2015-10-14 |
+| 451 | [67220](../reports/67220.md) | Expire User Sessions in Admin Site does not expire user sess | None | — | 3 | [nismo](https://hackerone.com/nismo) | 2015-07-15 |
+| 452 | [4062639](../reports/4062639.md) | Unauthenticated UCP/MCP catalog access on a password-protect | None | — | 3 | [c2at3x](https://hackerone.com/c2at3x) | 2026-11-12 |
+| 453 | [56800](../reports/56800.md) | Multiple issues on Checkout Process | None | — | 3 | [ishikawa](https://hackerone.com/ishikawa) | 2015-05-21 |
+| 454 | [93294](../reports/93294.md) | First & Last Name Disclosure of any Shopify Store Admin | None | — | 3 | [hazimaslam](https://hackerone.com/hazimaslam) | 2015-11-09 |
+| 455 | [56726](../reports/56726.md) | Invitation issue | None | — | 3 | [frozen](https://hackerone.com/frozen) | 2015-09-16 |
+| 456 | [56760](../reports/56760.md) | XSS on support.shopify.com | None | — | 3 | [abze](https://hackerone.com/abze) | 2015-06-09 |
+| 457 | [92633](../reports/92633.md) | The POS Firmware is leaking the root Password which can be u | None | — | 3 | [patrik](https://hackerone.com/patrik) | 2015-10-09 |
+| 458 | [73566](../reports/73566.md) | Reflected XSS in chat | None | — | 2 | [skavans](https://hackerone.com/skavans) | 2015-08-11 |
+| 459 | [62861](../reports/62861.md) | Bulk Discount App in myshopify.com exposes http://bulkdiscou | None | — | 2 | [nismo](https://hackerone.com/nismo) | 2015-07-23 |
+| 460 | [71614](../reports/71614.md) | XSS in Myshopify Admin Site in DISCOUNTS | None | — | 2 | [nismo](https://hackerone.com/nismo) | 2015-07-20 |
+| 461 | [72976](../reports/72976.md) | Body injection in mailto link while commenting shop blog | None | — | 2 | [skavans](https://hackerone.com/skavans) | 2015-09-10 |
+| 462 | [100956](../reports/100956.md) | Cookie securing your "Opening soon" store is not secured aga | None | — | 2 | [hafolife](https://hackerone.com/hafolife) | 2015-12-01 |
+| 463 | [134757](../reports/134757.md) | staff memeber can install apps even if have limitied access  | None | — | 2 | [abdellahya](https://hackerone.com/abdellahya) | 2016-05-04 |
+| 464 | [118103](../reports/118103.md) | Injection via CSV Export feature in Admin Orders | None | — | 2 | [wakadotz](https://hackerone.com/wakadotz) | 2016-03-12 |
+| 465 | [56779](../reports/56779.md) | XSS on ecommerce.shopify.com | None | — | 2 | [abze](https://hackerone.com/abze) | 2015-09-06 |
+| 466 | [81441](../reports/81441.md) | XSS https://delivery.shopifyapps.com/  (Digital Downloads Ap | None | — | 2 | [dz_samir](https://hackerone.com/dz_samir) | 2015-08-24 |
+| 467 | [153652](../reports/153652.md) | Redirect url after login is not validated | None | — | 2 | [capripio](https://hackerone.com/capripio) | 2016-07-28 |
+| 468 | [213991](../reports/213991.md) | Setting Arbitrary Cookie at kitcrm.com | None | — | 2 | [dhaval](https://hackerone.com/dhaval) | 2017-08-23 |
+| 469 | [106897](../reports/106897.md) | Stored XSS in /admin/orders  | None | — | 2 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2016-02-17 |
+| 470 | [104931](../reports/104931.md) | CSRF in Connecting Pinterest Account | None | — | 2 | [mercurii](https://hackerone.com/mercurii) | 2016-02-02 |

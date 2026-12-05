@@ -12011,6 +12011,7 @@ https://hackerone.com/reports/3575245 | Integer Overflow in curl_multi_get_handl
 https://hackerone.com/reports/3575250 | RTSP RTP Interleaved Parser Assertion Failure (Zero-Length RTP Payload)
 https://hackerone.com/reports/3575475 | Curl Telnet Handler Buffer Overflow
 https://hackerone.com/reports/3576823 | SSRF on Nextcloud Whiteboard Application via Recordings to Unauthorised Access to Whiteboards
+https://hackerone.com/reports/3576972 | Theme Access passwords could read staff-member PII through the Admin API
 https://hackerone.com/reports/3577145 | QuickSight Authorization Bypass: Chat Agents Accessible Despite Custom Permissions Denial
 https://hackerone.com/reports/3577216 | `exportReportPdf` mutation shows internal Activity
 https://hackerone.com/reports/3578842 | SQL Injection vulnerability found on ibm.com endpoint

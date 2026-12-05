@@ -234652,6 +234652,25 @@
     "votes": 0
   },
   {
+    "id": 3576972,
+    "url": "https://hackerone.com/reports/3576972",
+    "title": "Theme Access passwords could read staff-member PII through the Admin API",
+    "visibility": "full",
+    "program": "Shopify",
+    "program_handle": "shopify",
+    "reporter": "zenmeyang",
+    "severity": "low",
+    "cvss": null,
+    "weakness": "Improper Access Control - Generic",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "OTHER",
+    "reported_at": "2026-02-27",
+    "disclosed_at": "2026-12-04T21:54:07.059Z",
+    "votes": 3
+  },
+  {
     "id": 3577145,
     "url": "https://hackerone.com/reports/3577145",
     "title": "QuickSight Authorization Bypass: Chat Agents Accessible Despite Custom Permissions Denial",
