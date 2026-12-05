@@ -1465,7 +1465,7 @@
 | 1461 | [razahack](https://hackerone.com/razahack) | 1 | $0 | 18 |
 | 1462 | [tp9222](https://hackerone.com/tp9222) | 1 | $0 | 35 |
 | 1463 | [demo--hacker](https://hackerone.com/demo--hacker) | 3 | $0 | 19 |
-| 1464 | [jakubk](https://hackerone.com/jakubk) | 10 | $0 | 41 |
+| 1464 | [jakubk](https://hackerone.com/jakubk) | 11 | $0 | 43 |
 | 1465 | [superkritisch](https://hackerone.com/superkritisch) | 1 | $0 | 2 |
 | 1466 | [keval_j](https://hackerone.com/keval_j) | 1 | $0 | 1 |
 | 1467 | [alexb_616](https://hackerone.com/alexb_616) | 1 | $0 | 31 |

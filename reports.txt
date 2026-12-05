@@ -12604,6 +12604,7 @@ https://hackerone.com/reports/4075098 | Unauthenticated reflected XSS in update 
 https://hackerone.com/reports/4077800 | Unescaped consent-prompt renderer (HTML()) enables concealed-approval OS command injection in strands-agents/tools use_computer — RCE
 https://hackerone.com/reports/4081135 | Privilege escalation via unfiltered role restoration in project backup import
 https://hackerone.com/reports/4082665 | ActionText `to_markdown` still allows `javascript:` links in kramdown via Rails-generated table cells after PR #58754
+https://hackerone.com/reports/4084889 | end_to_end_encryption: the v1 metadata read accepts a share token for any file ID the owner owns, skipping the v2 share-binding and password checks
 https://hackerone.com/reports/4084896 | user_saml: the WebDAV entry point primes an environment-variable SSO session without the group user filter that the login path enforces
 https://hackerone.com/reports/4085412 | Rustls backend discloses out-of-bounds heap data during legal IMAP upload cancellation
 https://hackerone.com/reports/4088592 | CPU-based Denial of Service in translation-finder via O(N²) per-result wildcard mask matching

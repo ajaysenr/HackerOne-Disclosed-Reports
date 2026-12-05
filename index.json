@@ -246393,6 +246393,25 @@
     "votes": 1
   },
   {
+    "id": 4084889,
+    "url": "https://hackerone.com/reports/4084889",
+    "title": "end_to_end_encryption: the v1 metadata read accepts a share token for any file ID the owner owns, skipping the v2 share-binding and password checks",
+    "visibility": "full",
+    "program": "Nextcloud",
+    "program_handle": "nextcloud",
+    "reporter": "jakubk",
+    "severity": "low",
+    "cvss": 3.5,
+    "weakness": "Insecure Direct Object Reference (IDOR)",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-10-04",
+    "disclosed_at": "2026-12-05T19:23:08.949Z",
+    "votes": 2
+  },
+  {
     "id": 4084896,
     "url": "https://hackerone.com/reports/4084896",
     "title": "user_saml: the WebDAV entry point primes an environment-variable SSO session without the group user filter that the login path enforces",
