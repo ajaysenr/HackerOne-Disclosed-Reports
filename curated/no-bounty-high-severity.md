@@ -1,4 +1,4 @@
-# High/Critical Severity — No Bounty Paid (2476 total)
+# High/Critical Severity — No Bounty Paid (2478 total)
 
 High or Critical severity reports that received no bounty. Useful for understanding out-of-scope rulings, informative closures, and program policy gaps.
 
@@ -2206,6 +2206,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [341869](../reports/341869.md) | [entitlements] Command injection on the 'path' parameter | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | High — CVSS 7.5 | Resolved | 5 |
 | [1716249](../reports/1716249.md) | sensitive data exposure | [Reddit](../by-program/reddit.md) | High | Not Applicable | 5 |
 | [293359](../reports/293359.md) | The Uber Promo Customer Endpoint Does Not Implement Multifactor A | [Uber](../by-program/uber.md) | High | Informative | 5 |
+| [4032763](../reports/4032763.md) | Unauthenticated exposure of GatherPress online meeting URL via re | [WordPress](../by-program/wordpress.md) | High — CVSS 7.8 | Resolved | 5 |
 | [3816330](../reports/3816330.md) | Monero IPv6 /128 tracking bypasses per-IP limit, enables remote O | [Monero](../by-program/monero.md) | High — CVSS 7.5 | Resolved | 5 |
 | [858874](../reports/858874.md) | Stored XSS in TSVB Visualizations Markdown Panel | [Elastic](../by-program/elastic.md) | High | Resolved | 5 |
 | [766770](../reports/766770.md) | China - Leaked credentials permitted a limited ability to create  | [Starbucks](../by-program/starbucks.md) | High — CVSS 8.8 | Resolved | 5 |
@@ -2315,6 +2316,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [45050](../reports/45050.md) | [community.informatica.com] - CSRF in Private Messages allows to  | [Informatica](../by-program/informatica.md) | High | Resolved | 3 |
 | [677557](../reports/677557.md) | mod_http2, memory corruption on early pushes (CVE-2019-10081) | [Internet Bug Bounty](../by-program/ibb.md) | High — CVSS 8.6 | Resolved | 3 |
 | [3923967](../reports/3923967.md) | WordPress 7.1 Media Processing Race Enables Persistent PHP File W | [WordPress](../by-program/wordpress.md) | High | Resolved | 3 |
+| [4047639](../reports/4047639.md) | Nextcloud 35.0.0: CVE-2026-45281 calendar takeover is still reach | [Nextcloud](../by-program/nextcloud.md) | High — CVSS 8.1 | Resolved | 3 |
 | [1047086](../reports/1047086.md) | Heap buffer overflow vulnerability while processing a malformed T | [Internet Bug Bounty](../by-program/ibb.md) | High — CVSS 8.6 | Resolved | 3 |
 | [1555021](../reports/1555021.md) | [CVE-2020-3452] Unauthenticated file read in Cisco ASA | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | High | Resolved | 3 |
 | [217381](../reports/217381.md) | doc.owncloud.com: CVE-2015-5477 BIND9 TKEY Vulnerability + Exploi | [ownCloud](../by-program/owncloud.md) | High | Resolved | 3 |

@@ -245695,6 +245695,25 @@
     "votes": 1
   },
   {
+    "id": 4032763,
+    "url": "https://hackerone.com/reports/4032763",
+    "title": "Unauthenticated exposure of GatherPress online meeting URL via registered REST post meta (gatherpress_online_event_link)",
+    "visibility": "full",
+    "program": "WordPress",
+    "program_handle": "wordpress",
+    "reporter": "0xbs0d27",
+    "severity": "high",
+    "cvss": 7.8,
+    "weakness": "Improper Access Control - Generic",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "WILDCARD",
+    "reported_at": "2026-09-15",
+    "disclosed_at": "2026-12-05T13:07:46.654Z",
+    "votes": 5
+  },
+  {
     "id": 4033108,
     "url": "https://hackerone.com/reports/4033108",
     "title": "Retry-independent time-condition HTTP/2 UAF",
@@ -245952,6 +245971,50 @@
     "reported_at": "2026-09-20",
     "disclosed_at": "2026-10-30T05:07:32.370Z",
     "votes": 4
+  },
+  {
+    "id": 4045198,
+    "url": "https://hackerone.com/reports/4045198",
+    "title": "nextcloud/mail: avatars endpoint resolves any address to a local account id with user enumeration off (incomplete CVE-2026-61545 fix)",
+    "visibility": "full",
+    "program": "Nextcloud",
+    "program_handle": "nextcloud",
+    "reporter": "jakubk",
+    "severity": "medium",
+    "cvss": 4.3,
+    "weakness": "Privacy Violation",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-61545",
+      "CVE-2026-45286",
+      "CVE-2025-66510"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-09-20",
+    "disclosed_at": "2026-12-05T15:47:38.872Z",
+    "votes": 3
+  },
+  {
+    "id": 4047639,
+    "url": "https://hackerone.com/reports/4047639",
+    "title": "Nextcloud 35.0.0: CVE-2026-45281 calendar takeover is still reachable \u2014 the legacy CalDAV/CardDAV endpoints use Sabre's ACL-less principal collection",
+    "visibility": "full",
+    "program": "Nextcloud",
+    "program_handle": "nextcloud",
+    "reporter": "jakubk",
+    "severity": "high",
+    "cvss": 8.1,
+    "weakness": "Insecure Direct Object Reference (IDOR)",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-45281"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-09-21",
+    "disclosed_at": "2026-12-05T15:47:50.810Z",
+    "votes": 3
   },
   {
     "id": 4053066,
@@ -246328,6 +246391,25 @@
     "reported_at": "2026-10-03",
     "disclosed_at": "2026-10-10T21:22:44.426Z",
     "votes": 1
+  },
+  {
+    "id": 4084896,
+    "url": "https://hackerone.com/reports/4084896",
+    "title": "user_saml: the WebDAV entry point primes an environment-variable SSO session without the group user filter that the login path enforces",
+    "visibility": "full",
+    "program": "Nextcloud",
+    "program_handle": "nextcloud",
+    "reporter": "jakubk",
+    "severity": "medium",
+    "cvss": 4.3,
+    "weakness": "Improper Access Control - Generic",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-10-04",
+    "disclosed_at": "2026-12-05T15:48:00.661Z",
+    "votes": 3
   },
   {
     "id": 4085412,
@@ -248528,6 +248610,25 @@
     "asset_type": "SOURCE_CODE",
     "reported_at": "2026-12-02",
     "disclosed_at": "2026-12-02T13:13:10.542Z",
+    "votes": 4
+  },
+  {
+    "id": 4265852,
+    "url": "https://hackerone.com/reports/4265852",
+    "title": "heap-use-after-free in HSTS cache save via reentrant HSTS write callback",
+    "visibility": "full",
+    "program": "curl",
+    "program_handle": "curl",
+    "reporter": "imattas",
+    "severity": "low",
+    "cvss": null,
+    "weakness": "Use After Free",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "informative",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-12-03",
+    "disclosed_at": "2026-12-05T11:54:33.472Z",
     "votes": 4
   }
 ]

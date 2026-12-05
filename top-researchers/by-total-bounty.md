@@ -1465,7 +1465,7 @@
 | 1461 | [razahack](https://hackerone.com/razahack) | 1 | $0 | 18 |
 | 1462 | [tp9222](https://hackerone.com/tp9222) | 1 | $0 | 35 |
 | 1463 | [demo--hacker](https://hackerone.com/demo--hacker) | 3 | $0 | 19 |
-| 1464 | [jakubk](https://hackerone.com/jakubk) | 7 | $0 | 32 |
+| 1464 | [jakubk](https://hackerone.com/jakubk) | 10 | $0 | 41 |
 | 1465 | [superkritisch](https://hackerone.com/superkritisch) | 1 | $0 | 2 |
 | 1466 | [keval_j](https://hackerone.com/keval_j) | 1 | $0 | 1 |
 | 1467 | [alexb_616](https://hackerone.com/alexb_616) | 1 | $0 | 31 |
@@ -2806,7 +2806,7 @@
 | 2802 | [wakadotz](https://hackerone.com/wakadotz) | 1 | $0 | 2 |
 | 2803 | [freddyb](https://hackerone.com/freddyb) | 1 | $0 | 17 |
 | 2804 | [myst404](https://hackerone.com/myst404) | 1 | $0 | 9 |
-| 2805 | [0xbs0d27](https://hackerone.com/0xbs0d27) | 4 | $0 | 16 |
+| 2805 | [0xbs0d27](https://hackerone.com/0xbs0d27) | 5 | $0 | 21 |
 | 2806 | [gunda](https://hackerone.com/gunda) | 1 | $0 | 1 |
 | 2807 | [a0005](https://hackerone.com/a0005) | 1 | $0 | 4 |
 | 2808 | [sachinrajput](https://hackerone.com/sachinrajput) | 5 | $0 | 53 |
@@ -3306,7 +3306,7 @@
 | 3302 | [bug_cat](https://hackerone.com/bug_cat) | 1 | $0 | 4 |
 | 3303 | [fthacker101](https://hackerone.com/fthacker101) | 1 | $0 | 11 |
 | 3304 | [l34r00t](https://hackerone.com/l34r00t) | 2 | $0 | 3 |
-| 3305 | [imattas](https://hackerone.com/imattas) | 2 | $0 | 11 |
+| 3305 | [imattas](https://hackerone.com/imattas) | 3 | $0 | 15 |
 | 3306 | [cyberjoker](https://hackerone.com/cyberjoker) | 4 | $0 | 118 |
 | 3307 | [jyoti](https://hackerone.com/jyoti) | 1 | $0 | 1 |
 | 3308 | [l1ackersalman](https://hackerone.com/l1ackersalman) | 1 | $0 | 64 |

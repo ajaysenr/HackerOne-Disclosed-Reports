@@ -12569,6 +12569,7 @@ https://hackerone.com/reports/4027511 | Encoded slash traversal in the IPFS/IPNS
 https://hackerone.com/reports/4028616 | Memory exhaustion (DoS) via unbounded file read in `EncodingDiscovery.detect_encoding()`
 https://hackerone.com/reports/4029867 | WordCamp Meta gpre: password-protected event RSVP list readable without password via /gpre/v1/.../rsvp-responses
 https://hackerone.com/reports/4030333 | CVE-2026-92392: HTTP/2 upload Use-After-Free
+https://hackerone.com/reports/4032763 | Unauthenticated exposure of GatherPress online meeting URL via registered REST post meta (gatherpress_online_event_link)
 https://hackerone.com/reports/4033108 | Retry-independent time-condition HTTP/2 UAF
 https://hackerone.com/reports/4033971 | Use-after-free of the internal multi->admin easy handle via the documented CURLMOPT_NOTIFYFUNCTION callback
 https://hackerone.com/reports/4035023 | Ordinary HEY user can make HEY originate authenticated mail from attacker-selected @hey.com  addresses
@@ -12582,6 +12583,8 @@ https://hackerone.com/reports/4040799 | Windows filename sanitizer misses Unicod
 https://hackerone.com/reports/4041053 | CVE-2026-94266: password leak in CURLINFO_EFFECTIVE_URL
 https://hackerone.com/reports/4043537 | CampTix [camptix_private]: the view token is derived from the requester's own IP, so naming any attendee's e-mail unlocks the gated content
 https://hackerone.com/reports/4044441 | Translation discovery crashes on crafted filenames (regex substitution injection)
+https://hackerone.com/reports/4045198 | nextcloud/mail: avatars endpoint resolves any address to a local account id with user enumeration off (incomplete CVE-2026-61545 fix)
+https://hackerone.com/reports/4047639 | Nextcloud 35.0.0: CVE-2026-45281 calendar takeover is still reachable — the legacy CalDAV/CardDAV endpoints use Sabre's ACL-less principal collection
 https://hackerone.com/reports/4053066 | Missing applicability validation allows non-applicable HTTPS RR to reach ECH processing
 https://hackerone.com/reports/4053116 | curl CONNECT response header colon-check bypass in cf-h1-proxy single_header — proxy authentication bypass via injected HTTP/1.x status line
 https://hackerone.com/reports/4053546 | Information Disclosure - Unauthen Leak Private Content
@@ -12601,6 +12604,7 @@ https://hackerone.com/reports/4075098 | Unauthenticated reflected XSS in update 
 https://hackerone.com/reports/4077800 | Unescaped consent-prompt renderer (HTML()) enables concealed-approval OS command injection in strands-agents/tools use_computer — RCE
 https://hackerone.com/reports/4081135 | Privilege escalation via unfiltered role restoration in project backup import
 https://hackerone.com/reports/4082665 | ActionText `to_markdown` still allows `javascript:` links in kramdown via Rails-generated table cells after PR #58754
+https://hackerone.com/reports/4084896 | user_saml: the WebDAV entry point primes an environment-variable SSO session without the group user filter that the login path enforces
 https://hackerone.com/reports/4085412 | Rustls backend discloses out-of-bounds heap data during legal IMAP upload cancellation
 https://hackerone.com/reports/4088592 | CPU-based Denial of Service in translation-finder via O(N²) per-result wildcard mask matching
 https://hackerone.com/reports/4089063 | Dot-segment request canonicalization crosses cache route identity
@@ -12710,3 +12714,4 @@ https://hackerone.com/reports/4247943 | Schannel: CURLSSLOPT_AUTO_CLIENT_CERT au
 https://hackerone.com/reports/4257154 | Set-Cookie whose first Domain attribute does not match is dropped whole, discarding the matching later Domain (RFC 6265 5.3)
 https://hackerone.com/reports/4260460 | CRLF injection in the XOAUTH2 bearer token allows HTTP header injection and HTTP/1.1 request splitting
 https://hackerone.com/reports/4260611 | Quadratic-time parsing of an FTP PASV reply can stall curl
+https://hackerone.com/reports/4265852 | heap-use-after-free in HSTS cache save via reentrant HSTS write callback
