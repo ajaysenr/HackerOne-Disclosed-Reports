@@ -16,8 +16,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 10 | [3653196](../reports/3653196.md) | Blind SQL injection via clientid parameter in zone‑include.p | High — CVSS 8.3 | — | 9 | [titanrain](https://hackerone.com/titanrain) | 2026-06-03 |
 | 11 | [3656781](../reports/3656781.md) | PHP code injection via delivery limitation logical  | High — CVSS 8.8 | — | 7 | [0x4c616e](https://hackerone.com/0x4c616e) | 2026-06-03 |
 | 12 | [3780854](../reports/3780854.md) | PHP code injection in delivery-limitation `logical` validati | High — CVSS 8.8 | — | 4 | [riodrwn](https://hackerone.com/riodrwn) | 2026-06-25 |
-| 13 | [3781492](../reports/3781492.md) | PHP code injection in delivery-limitation `logical` validati | High — CVSS 8.8 | — | 3 | [doomtech](https://hackerone.com/doomtech) | 2026-06-25 |
-| 14 | [3744200](../reports/3744200.md) | PHP code injection via unexpected delivery limitation parame | High — CVSS 8.8 | — | 3 | [rajib_mahmud](https://hackerone.com/rajib_mahmud) | 2026-06-03 |
+| 13 | [3744200](../reports/3744200.md) | PHP code injection via unexpected delivery limitation parame | High — CVSS 8.8 | — | 3 | [rajib_mahmud](https://hackerone.com/rajib_mahmud) | 2026-06-03 |
+| 14 | [3781492](../reports/3781492.md) | PHP code injection in delivery-limitation `logical` validati | High — CVSS 8.8 | — | 3 | [doomtech](https://hackerone.com/doomtech) | 2026-06-25 |
 | 15 | [3896779](../reports/3896779.md) | Blind SQL injection due to request precedence issue in globa | High — CVSS 8.8 | — | 1 | [sh4d0byss](https://hackerone.com/sh4d0byss) | 2026-11-11 |
 | 16 | [3831102](../reports/3831102.md) | Access control bypass due to request precedence issue in glo | High — CVSS 8.1 | — | 0 | [kushbafti](https://hackerone.com/kushbafti) | 2026-11-11 |
 | 17 | [3434156](../reports/3434156.md) | Username Validation Bypass | Medium — CVSS 5.4 | — | 64 | [kassem_s94](https://hackerone.com/kassem_s94) | 2025-11-26 |
@@ -33,9 +33,9 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 27 | [1083231](../reports/1083231.md) | Reflected XSS on /admin/userlog-index.php | Medium | — | 20 | [solov9ev](https://hackerone.com/solov9ev) | 2021-01-26 |
 | 28 | [3403727](../reports/3403727.md) | Reflected XSS in /admin/banner-zone.php (v6.0.0+) | Medium — CVSS 6.1 | — | 18 | [vidang04](https://hackerone.com/vidang04) | 2025-11-19 |
 | 29 | [3403450](../reports/3403450.md) | Information Disclosure via Verbose Error Messages | Medium — CVSS 4.3 | — | 17 | [yoyomiski](https://hackerone.com/yoyomiski) | 2025-11-19 |
-| 30 | [775693](../reports/775693.md) | Reflected XSS on www/delivery/afr.php | Medium — CVSS 4.3 | — | 16 | [jacopotediosi](https://hackerone.com/jacopotediosi) | 2020-01-21 |
-| 31 | [3401464](../reports/3401464.md) | Information Disclosure via “Add user” lookup in Account Mana | Medium — CVSS 4.3 | — | 16 | [yoyomiski](https://hackerone.com/yoyomiski) | 2025-11-19 |
-| 32 | [986365](../reports/986365.md) | Reflected XSS on /www/delivery/afr.php (bypass of report #77 | Medium | — | 16 | [axfla](https://hackerone.com/axfla) | 2021-01-19 |
+| 30 | [986365](../reports/986365.md) | Reflected XSS on /www/delivery/afr.php (bypass of report #77 | Medium | — | 16 | [axfla](https://hackerone.com/axfla) | 2021-01-19 |
+| 31 | [775693](../reports/775693.md) | Reflected XSS on www/delivery/afr.php | Medium — CVSS 4.3 | — | 16 | [jacopotediosi](https://hackerone.com/jacopotediosi) | 2020-01-21 |
+| 32 | [3401464](../reports/3401464.md) | Information Disclosure via “Add user” lookup in Account Mana | Medium — CVSS 4.3 | — | 16 | [yoyomiski](https://hackerone.com/yoyomiski) | 2025-11-19 |
 | 33 | [1306942](../reports/1306942.md) | Use of a Broken or Risky Cryptographic Algorithm | Medium | — | 15 | [418sec](https://hackerone.com/418sec) | 2021-09-15 |
 | 34 | [1187820](../reports/1187820.md) | Reflected XSS on /admin/stats.php | Medium | — | 12 | [solov9ev](https://hackerone.com/solov9ev) | 2021-06-03 |
 | 35 | [3650504](../reports/3650504.md) | Missing access control when linking banners or campaigns to  | Medium — CVSS 4.3 | — | 11 | [darky_os](https://hackerone.com/darky_os) | 2026-06-03 |
@@ -43,46 +43,46 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 37 | [3650582](../reports/3650582.md) | Missing access control when linking trackers to campaigns | Medium — CVSS 4.3 | — | 8 | [darky_os](https://hackerone.com/darky_os) | 2026-06-03 |
 | 38 | [1097979](../reports/1097979.md) | Reflected XSS on /admin/campaign-zone-zones.php | Medium | — | 7 | [solov9ev](https://hackerone.com/solov9ev) | 2021-03-16 |
 | 39 | [3780806](../reports/3780806.md) | Reflected XSS via unsanitised refresh parameter in zone invo | Medium — CVSS 6.1 | — | 5 | [kanon4](https://hackerone.com/kanon4) | 2026-06-25 |
-| 40 | [3669623](../reports/3669623.md) | Stored XSS via Full Name field in userlog email entries | Medium — CVSS 5.4 | — | 5 | [3l4](https://hackerone.com/3l4) | 2026-06-03 |
-| 41 | [3653316](../reports/3653316.md) | Reflected XSS via clientid parameter in zone‑include.php | Medium — CVSS 6.1 | — | 5 | [titanrain](https://hackerone.com/titanrain) | 2026-06-03 |
+| 40 | [3653316](../reports/3653316.md) | Reflected XSS via clientid parameter in zone‑include.php | Medium — CVSS 6.1 | — | 5 | [titanrain](https://hackerone.com/titanrain) | 2026-06-03 |
+| 41 | [3669623](../reports/3669623.md) | Stored XSS via Full Name field in userlog email entries | Medium — CVSS 5.4 | — | 5 | [3l4](https://hackerone.com/3l4) | 2026-06-03 |
 | 42 | [3783738](../reports/3783738.md) | XML‑RPC login leak exposes valid session ID enabling unautho | Medium — CVSS 4.3 | — | 4 | [garuthacktvist](https://hackerone.com/garuthacktvist) | 2026-06-25 |
-| 43 | [3781311](../reports/3781311.md) | Stored XSS in maintenance tools via unescaped entity names | Medium — CVSS 4.4 | — | 3 | [an_gr_y](https://hackerone.com/an_gr_y) | 2026-06-25 |
-| 44 | [3780709](../reports/3780709.md) | Missing ownership validation allows cross‑manager tracker–ca | Medium — CVSS 4.3 | — | 3 | [hakuopi](https://hackerone.com/hakuopi) | 2026-06-25 |
-| 45 | [3883840](../reports/3883840.md) | Cross-agency disclosure in website listing | Medium — CVSS 4.3 | — | 3 | [shmulc8](https://hackerone.com/shmulc8) | 2026-11-11 |
-| 46 | [3859000](../reports/3859000.md) | Formula injection in conversion tracking report export | Medium — CVSS 4.7 | — | 3 | [baptoutatis](https://hackerone.com/baptoutatis) | 2026-11-11 |
-| 47 | [4195061](../reports/4195061.md) | Reflected XSS through delivery macro re-injection | Medium — CVSS 6.1 | — | 3 | [im4x](https://hackerone.com/im4x) | 2026-11-25 |
-| 48 | [3981932](../reports/3981932.md) | CSRF in tracker invocation page | Medium — CVSS 4.3 | — | 3 | [abhi_hackz](https://hackerone.com/abhi_hackz) | 2026-11-11 |
-| 49 | [3878649](../reports/3878649.md) | Reflected XSS via wrong permission check in conversion stati | Medium — CVSS 6.1 | — | 3 | [7yr](https://hackerone.com/7yr) | 2026-11-11 |
-| 50 | [3672641](../reports/3672641.md) | Session ID reuse allowing XML‑RPC API authentication bypass | Medium — CVSS 4.3 | — | 2 | [0x4c616e](https://hackerone.com/0x4c616e) | 2026-06-03 |
-| 51 | [3677576](../reports/3677576.md) | Missing access control when modifying parent entities via XM | Medium — CVSS 4.3 | — | 2 | [3l4](https://hackerone.com/3l4) | 2026-06-03 |
-| 52 | [4228805](../reports/4228805.md) | SQL injection via includebanner array keys in zone-include.p | Medium — CVSS 6.5 | — | 2 | [titanrain](https://hackerone.com/titanrain) | 2026-11-25 |
-| 53 | [3678828](../reports/3678828.md) | Banner status override by advertiser‑level users | Medium — CVSS 4.3 | — | 2 | [v3rtical](https://hackerone.com/v3rtical) | 2026-06-03 |
-| 54 | [3781691](../reports/3781691.md) | CSRF in zone‑include.php allows unauthorized banner and camp | Medium — CVSS 5.4 | — | 2 | [an_gr_y](https://hackerone.com/an_gr_y) | 2026-06-25 |
-| 55 | [3942028](../reports/3942028.md) | Reflected XSS via invocation banner ID field in admin-genera | Medium — CVSS 4.7 | — | 2 | [blasterx24](https://hackerone.com/blasterx24) | 2026-11-11 |
-| 56 | [4211442](../reports/4211442.md) | Cross-advertiser tracker association exposes tracker metadat | Medium — CVSS 5.4 | — | 2 | [mccss](https://hackerone.com/mccss) | 2026-11-25 |
-| 57 | [3929216](../reports/3929216.md) | Cross-agency delivery rule set creation | Medium — CVSS 4.3 | — | 2 | [vidang04](https://hackerone.com/vidang04) | 2026-11-11 |
+| 43 | [3981932](../reports/3981932.md) | CSRF in tracker invocation page | Medium — CVSS 4.3 | — | 3 | [abhi_hackz](https://hackerone.com/abhi_hackz) | 2026-11-11 |
+| 44 | [3859000](../reports/3859000.md) | Formula injection in conversion tracking report export | Medium — CVSS 4.7 | — | 3 | [baptoutatis](https://hackerone.com/baptoutatis) | 2026-11-11 |
+| 45 | [4195061](../reports/4195061.md) | Reflected XSS through delivery macro re-injection | Medium — CVSS 6.1 | — | 3 | [im4x](https://hackerone.com/im4x) | 2026-11-25 |
+| 46 | [3780709](../reports/3780709.md) | Missing ownership validation allows cross‑manager tracker–ca | Medium — CVSS 4.3 | — | 3 | [hakuopi](https://hackerone.com/hakuopi) | 2026-06-25 |
+| 47 | [3878649](../reports/3878649.md) | Reflected XSS via wrong permission check in conversion stati | Medium — CVSS 6.1 | — | 3 | [7yr](https://hackerone.com/7yr) | 2026-11-11 |
+| 48 | [3781311](../reports/3781311.md) | Stored XSS in maintenance tools via unescaped entity names | Medium — CVSS 4.4 | — | 3 | [an_gr_y](https://hackerone.com/an_gr_y) | 2026-06-25 |
+| 49 | [3883840](../reports/3883840.md) | Cross-agency disclosure in website listing | Medium — CVSS 4.3 | — | 3 | [shmulc8](https://hackerone.com/shmulc8) | 2026-11-11 |
+| 50 | [3678828](../reports/3678828.md) | Banner status override by advertiser‑level users | Medium — CVSS 4.3 | — | 2 | [v3rtical](https://hackerone.com/v3rtical) | 2026-06-03 |
+| 51 | [3929216](../reports/3929216.md) | Cross-agency delivery rule set creation | Medium — CVSS 4.3 | — | 2 | [vidang04](https://hackerone.com/vidang04) | 2026-11-11 |
+| 52 | [3781691](../reports/3781691.md) | CSRF in zone‑include.php allows unauthorized banner and camp | Medium — CVSS 5.4 | — | 2 | [an_gr_y](https://hackerone.com/an_gr_y) | 2026-06-25 |
+| 53 | [3942028](../reports/3942028.md) | Reflected XSS via invocation banner ID field in admin-genera | Medium — CVSS 4.7 | — | 2 | [blasterx24](https://hackerone.com/blasterx24) | 2026-11-11 |
+| 54 | [4211442](../reports/4211442.md) | Cross-advertiser tracker association exposes tracker metadat | Medium — CVSS 5.4 | — | 2 | [mccss](https://hackerone.com/mccss) | 2026-11-25 |
+| 55 | [3672641](../reports/3672641.md) | Session ID reuse allowing XML‑RPC API authentication bypass | Medium — CVSS 4.3 | — | 2 | [0x4c616e](https://hackerone.com/0x4c616e) | 2026-06-03 |
+| 56 | [3677576](../reports/3677576.md) | Missing access control when modifying parent entities via XM | Medium — CVSS 4.3 | — | 2 | [3l4](https://hackerone.com/3l4) | 2026-06-03 |
+| 57 | [4228805](../reports/4228805.md) | SQL injection via includebanner array keys in zone-include.p | Medium — CVSS 6.5 | — | 2 | [titanrain](https://hackerone.com/titanrain) | 2026-11-25 |
 | 58 | [4209444](../reports/4209444.md) | VAST XML injection can replace video playback tracking | Medium — CVSS 4.3 | — | 2 | [a1man12](https://hackerone.com/a1man12) | 2026-11-25 |
 | 59 | [1081406](../reports/1081406.md) | Open redirect in ck.php and lg.php | Medium — CVSS 5.4 | — | 1 | [mbeccati](https://hackerone.com/mbeccati) | 2021-01-20 |
-| 60 | [4206093](../reports/4206093.md) | Cross-agency advertiser and website name disclosure in XLS r | Medium — CVSS 4.3 | — | 1 | [0xe2e](https://hackerone.com/0xe2e) | 2026-11-25 |
-| 61 | [4193662](../reports/4193662.md) | Formula injection via entity names in XLS reports | Medium — CVSS 4.1 | — | 1 | [fiskekutteren](https://hackerone.com/fiskekutteren) | 2026-11-25 |
-| 62 | [4235206](../reports/4235206.md) | Reflected XSS through the ct0 delivery parameter | Medium — CVSS 4.7 | — | 1 | [h2w](https://hackerone.com/h2w) | 2026-11-25 |
-| 63 | [3826207](../reports/3826207.md) | Stored XSS via unescaped tracker name in append-code check | Medium — CVSS 5.4 | — | 1 | [flasks](https://hackerone.com/flasks) | 2026-11-11 |
+| 60 | [4193662](../reports/4193662.md) | Formula injection via entity names in XLS reports | Medium — CVSS 4.1 | — | 1 | [fiskekutteren](https://hackerone.com/fiskekutteren) | 2026-11-25 |
+| 61 | [4235206](../reports/4235206.md) | Reflected XSS through the ct0 delivery parameter | Medium — CVSS 4.7 | — | 1 | [h2w](https://hackerone.com/h2w) | 2026-11-25 |
+| 62 | [3826207](../reports/3826207.md) | Stored XSS via unescaped tracker name in append-code check | Medium — CVSS 5.4 | — | 1 | [flasks](https://hackerone.com/flasks) | 2026-11-11 |
+| 63 | [4206093](../reports/4206093.md) | Cross-agency advertiser and website name disclosure in XLS r | Medium — CVSS 4.3 | — | 1 | [0xe2e](https://hackerone.com/0xe2e) | 2026-11-25 |
 | 64 | [3971985](../reports/3971985.md) | Reflected XSS in popup invocation options | Medium — CVSS 4.7 | — | 1 | [miauuu](https://hackerone.com/miauuu) | 2026-11-11 |
 | 65 | [3793243](../reports/3793243.md) | Reflected XSS in stats‑video.php via improperly encoded URL  | Medium — CVSS 4.7 | — | 1 | [kanon4](https://hackerone.com/kanon4) | 2026-06-25 |
 | 66 | [4204516](../reports/4204516.md) | Cross-agency campaign and banner name disclosure in zone lin | Medium — CVSS 4.3 | — | 0 | [0xe2e](https://hackerone.com/0xe2e) | 2026-11-25 |
-| 67 | [4215622](../reports/4215622.md) | Unauthenticated cross-tracker variable injection can suppres | Medium — CVSS 5.3 | — | 0 | [prakhar0x01](https://hackerone.com/prakhar0x01) | 2026-11-25 |
+| 67 | [3958112](../reports/3958112.md) | Missing campaign ownership check in zone bulk linking | Medium — CVSS 5.4 | — | 0 | [miauuu](https://hackerone.com/miauuu) | 2026-11-11 |
 | 68 | [4116433](../reports/4116433.md) | Stored XSS in report date selection | Medium — CVSS 6.1 | — | 0 | [mlopez01](https://hackerone.com/mlopez01) | 2026-11-11 |
-| 69 | [3908050](../reports/3908050.md) | Reflected XSS via invocation iFrame size fields | Medium — CVSS 6.1 | — | 0 | [kannrisha](https://hackerone.com/kannrisha) | 2026-11-11 |
-| 70 | [4075098](../reports/4075098.md) | Unauthenticated reflected XSS in update history | Medium — CVSS 6.1 | — | 0 | [mlopez01](https://hackerone.com/mlopez01) | 2026-11-11 |
-| 71 | [3958112](../reports/3958112.md) | Missing campaign ownership check in zone bulk linking | Medium — CVSS 5.4 | — | 0 | [miauuu](https://hackerone.com/miauuu) | 2026-11-11 |
+| 69 | [4075098](../reports/4075098.md) | Unauthenticated reflected XSS in update history | Medium — CVSS 6.1 | — | 0 | [mlopez01](https://hackerone.com/mlopez01) | 2026-11-11 |
+| 70 | [4215622](../reports/4215622.md) | Unauthenticated cross-tracker variable injection can suppres | Medium — CVSS 5.3 | — | 0 | [prakhar0x01](https://hackerone.com/prakhar0x01) | 2026-11-25 |
+| 71 | [3908050](../reports/3908050.md) | Reflected XSS via invocation iFrame size fields | Medium — CVSS 6.1 | — | 0 | [kannrisha](https://hackerone.com/kannrisha) | 2026-11-11 |
 | 72 | [3399218](../reports/3399218.md) | Improper sanitisation of input in the settings could cause D | Low — CVSS 2.7 | — | 24 | [lu3ky-13](https://hackerone.com/lu3ky-13) | 2025-11-19 |
 | 73 | [792895](../reports/792895.md) | bypass old password with array in /admin/account-user-email. | Low | — | 22 | [hoangn14](https://hackerone.com/hoangn14) | 2020-03-12 |
 | 74 | [3404968](../reports/3404968.md) | Stored-XSS in Banner Name field  | Low — CVSS 3.5 | — | 21 | [yoyomiski](https://hackerone.com/yoyomiski) | 2025-11-19 |
 | 75 | [3445332](../reports/3445332.md) | INI Format string injection in Revive Adserver 6.0.4 setting | Low — CVSS 2.7 | — | 19 | [pakcyberbot](https://hackerone.com/pakcyberbot) | 2026-01-14 |
-| 76 | [176116](../reports/176116.md) | Weak Forgot Password implementation | Low | — | 17 | [pavanw3b](https://hackerone.com/pavanw3b) | 2017-08-02 |
-| 77 | [3399809](../reports/3399809.md) | Stored XSS on inventory-retrieve.php | Low — CVSS 3.5 | — | 17 | [lu3ky-13](https://hackerone.com/lu3ky-13) | 2025-11-19 |
-| 78 | [794144](../reports/794144.md) | Open redirection bypass in /www/admin/campaign-modify.php | Low | — | 7 | [hoangn14](https://hackerone.com/hoangn14) | 2020-03-12 |
-| 79 | [178611](../reports/178611.md) | Reflected XSS on Zones > Invocation Code | Low | — | 7 | [pavanw3b](https://hackerone.com/pavanw3b) | 2017-08-02 |
+| 76 | [3399809](../reports/3399809.md) | Stored XSS on inventory-retrieve.php | Low — CVSS 3.5 | — | 17 | [lu3ky-13](https://hackerone.com/lu3ky-13) | 2025-11-19 |
+| 77 | [176116](../reports/176116.md) | Weak Forgot Password implementation | Low | — | 17 | [pavanw3b](https://hackerone.com/pavanw3b) | 2017-08-02 |
+| 78 | [178611](../reports/178611.md) | Reflected XSS on Zones > Invocation Code | Low | — | 7 | [pavanw3b](https://hackerone.com/pavanw3b) | 2017-08-02 |
+| 79 | [794144](../reports/794144.md) | Open redirection bypass in /www/admin/campaign-modify.php | Low | — | 7 | [hoangn14](https://hackerone.com/hoangn14) | 2020-03-12 |
 | 80 | [1694171](../reports/1694171.md) | Multiple cross-site scripting (XSS) vulnerabilities in Reviv | Low | — | 5 | [l4stb1t](https://hackerone.com/l4stb1t) | 2023-09-13 |
 | 81 | [819362](../reports/819362.md) | Cross Site Scripting and Open Redirect in affiliate-preview. | Low | — | 4 | [keyurvala](https://hackerone.com/keyurvala) | 2021-01-20 |
 | 82 | [390663](../reports/390663.md) | Open redirect in switch account functionality | Low — CVSS 3.1 | — | 3 | [sumni](https://hackerone.com/sumni) | 2019-04-23 |

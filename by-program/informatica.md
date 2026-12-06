@@ -8,8 +8,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 2 | [1034625](../reports/1034625.md) | Blind SQL injection at tsftp.informatica.com | Critical — CVSS 9.8 | — | 67 | [r1pley](https://hackerone.com/r1pley) | 2020-11-16 |
 | 3 | [178057](../reports/178057.md) | [ipm.informatica.com] Sql injection Oracle  | Critical | — | 28 | [e3xpl0it](https://hackerone.com/e3xpl0it) | 2017-01-21 |
 | 4 | [631348](../reports/631348.md) | Public Github Repo Leaking Internal Credentials Leading To D | Critical | — | 24 | [vinothkumar](https://hackerone.com/vinothkumar) | 2019-08-06 |
-| 5 | [1360593](../reports/1360593.md) | CVE-2021-40870 in [███] | Critical | — | 12 | [fdeleite](https://hackerone.com/fdeleite) | 2021-11-15 |
-| 6 | [299241](../reports/299241.md) | [marketplace.informatica.com] -  Template Injection | Critical | — | 12 | [samengmg](https://hackerone.com/samengmg) | 2018-01-02 |
+| 5 | [299241](../reports/299241.md) | [marketplace.informatica.com] -  Template Injection | Critical | — | 12 | [samengmg](https://hackerone.com/samengmg) | 2018-01-02 |
+| 6 | [1360593](../reports/1360593.md) | CVE-2021-40870 in [███] | Critical | — | 12 | [fdeleite](https://hackerone.com/fdeleite) | 2021-11-15 |
 | 7 | [117073](../reports/117073.md) | [informatica.com] Blind SQL Injection | Critical | — | 11 | [konqi](https://hackerone.com/konqi) | 2016-04-19 |
 | 8 | [178632](../reports/178632.md) | [afocusp.informatica.com] Sql injection  afocusp.informatica | Critical | — | 10 | [e3xpl0it](https://hackerone.com/e3xpl0it) | 2017-01-21 |
 | 9 | [311058](../reports/311058.md) | [http://www.informatica.com]- info disclosure | Critical | — | 9 | [modam3r5](https://hackerone.com/modam3r5) | 2018-02-26 |
@@ -26,25 +26,25 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 20 | [106797](../reports/106797.md) | [marketplace.informatica.com] - XXE | High | — | 14 | [yarbabin](https://hackerone.com/yarbabin) | 2016-12-09 |
 | 21 | [106865](../reports/106865.md) | [rev-app.informatica.com] - XXE via SAML | High | — | 12 | [yarbabin](https://hackerone.com/yarbabin) | 2016-12-09 |
 | 22 | [1095797](../reports/1095797.md) | Cross site scripting   | High | — | 12 | [rawezh_ali](https://hackerone.com/rawezh_ali) | 2021-05-17 |
-| 23 | [204237](../reports/204237.md) | [informatica.com]- Cross Site scripting  | High | — | 10 | [rotembar](https://hackerone.com/rotembar) | 2017-10-30 |
+| 23 | [42537](../reports/42537.md) | [careers.informatica.com] Cross Site Script Vulnerability on | High | — | 10 | [gorkha](https://hackerone.com/gorkha) | 2017-05-10 |
 | 24 | [189834](../reports/189834.md) | [kb.informatica.com] DOM based XSS in the bindBreadCrumb fun | High | — | 10 | [s_p_q_r](https://hackerone.com/s_p_q_r) | 2017-06-24 |
-| 25 | [42537](../reports/42537.md) | [careers.informatica.com] Cross Site Script Vulnerability on | High | — | 10 | [gorkha](https://hackerone.com/gorkha) | 2017-05-10 |
-| 26 | [143323](../reports/143323.md) | [uk.informatica.com] XSS on uk.informatica..com | High | — | 10 | [grampae](https://hackerone.com/grampae) | 2017-02-28 |
-| 27 | [201152](../reports/201152.md) | [ipm.informatica.com]- Broken Authentication | High | — | 9 | [adminadminadmin](https://hackerone.com/adminadminadmin) | 2017-04-11 |
-| 28 | [203912](../reports/203912.md) | Stored XSS via Discussion Title and Send as Email attribute  | High | — | 9 | [fillawful](https://hackerone.com/fillawful) | 2017-04-08 |
+| 25 | [143323](../reports/143323.md) | [uk.informatica.com] XSS on uk.informatica..com | High | — | 10 | [grampae](https://hackerone.com/grampae) | 2017-02-28 |
+| 26 | [204237](../reports/204237.md) | [informatica.com]- Cross Site scripting  | High | — | 10 | [rotembar](https://hackerone.com/rotembar) | 2017-10-30 |
+| 27 | [203912](../reports/203912.md) | Stored XSS via Discussion Title and Send as Email attribute  | High | — | 9 | [fillawful](https://hackerone.com/fillawful) | 2017-04-08 |
+| 28 | [201152](../reports/201152.md) | [ipm.informatica.com]- Broken Authentication | High | — | 9 | [adminadminadmin](https://hackerone.com/adminadminadmin) | 2017-04-11 |
 | 29 | [181816](../reports/181816.md) | [marketplace.informatica.com] Persistent XSS through documen | High | — | 8 | [kasperkarlsson](https://hackerone.com/kasperkarlsson) | 2017-02-02 |
-| 30 | [190016](../reports/190016.md) | [network.informatica.com] The login form XSS via the referer | High | — | 7 | [s_p_q_r](https://hackerone.com/s_p_q_r) | 2017-05-22 |
-| 31 | [170369](../reports/170369.md) | [kb.informatica.com] Stored XSS | High | — | 7 | [albinowax](https://hackerone.com/albinowax) | 2017-04-09 |
-| 32 | [150520](../reports/150520.md) | XXE at Informatica sub-domain | High | — | 7 | [strukt](https://hackerone.com/strukt) | 2018-04-30 |
+| 30 | [150520](../reports/150520.md) | XXE at Informatica sub-domain | High | — | 7 | [strukt](https://hackerone.com/strukt) | 2018-04-30 |
+| 31 | [190016](../reports/190016.md) | [network.informatica.com] The login form XSS via the referer | High | — | 7 | [s_p_q_r](https://hackerone.com/s_p_q_r) | 2017-05-22 |
+| 32 | [170369](../reports/170369.md) | [kb.informatica.com] Stored XSS | High | — | 7 | [albinowax](https://hackerone.com/albinowax) | 2017-04-09 |
 | 33 | [277259](../reports/277259.md) | [marketplace.informatica.com] - Stored XSS | High | — | 6 | [jubabaghdad](https://hackerone.com/jubabaghdad) | 2017-12-15 |
-| 34 | [232320](../reports/232320.md) | [doc.rt.informaticacloud.com] Reflected XSS via Stack Strace | High | — | 6 | [bigbear_](https://hackerone.com/bigbear_) | 2022-07-23 |
-| 35 | [81191](../reports/81191.md) | [now.informatica.com] Reflective Xss | High | — | 6 | [alyssa_herrera](https://hackerone.com/alyssa_herrera) | 2016-05-19 |
-| 36 | [202951](../reports/202951.md) | [marketplace.informatica.com]- Stored XSS on Image title and | High | — | 5 | [fillawful](https://hackerone.com/fillawful) | 2017-04-21 |
+| 34 | [81191](../reports/81191.md) | [now.informatica.com] Reflective Xss | High | — | 6 | [alyssa_herrera](https://hackerone.com/alyssa_herrera) | 2016-05-19 |
+| 35 | [232320](../reports/232320.md) | [doc.rt.informaticacloud.com] Reflected XSS via Stack Strace | High | — | 6 | [bigbear_](https://hackerone.com/bigbear_) | 2022-07-23 |
+| 36 | [200034](../reports/200034.md) | [marketplace.informatica.com] Search XSS | High | — | 5 | [s_p_q_r](https://hackerone.com/s_p_q_r) | 2017-05-22 |
 | 37 | [190020](../reports/190020.md) | [careers.informatica.com] XSS on "isJTN" | High | — | 5 | [huntertxt](https://hackerone.com/huntertxt) | 2017-04-07 |
 | 38 | [106678](../reports/106678.md) | [now.informatica.com] Reflective XSS | High | — | 5 | [robd4k](https://hackerone.com/robd4k) | 2016-12-09 |
-| 39 | [200034](../reports/200034.md) | [marketplace.informatica.com] Search XSS | High | — | 5 | [s_p_q_r](https://hackerone.com/s_p_q_r) | 2017-05-22 |
-| 40 | [190217](../reports/190217.md) | [marketplace.informatica.com] Profile stored XSS | High | — | 4 | [s_p_q_r](https://hackerone.com/s_p_q_r) | 2017-04-19 |
-| 41 | [312292](../reports/312292.md) | [https://life.informatica.com] - information disclose  | High | — | 4 | [modam3r5](https://hackerone.com/modam3r5) | 2019-07-12 |
+| 39 | [202951](../reports/202951.md) | [marketplace.informatica.com]- Stored XSS on Image title and | High | — | 5 | [fillawful](https://hackerone.com/fillawful) | 2017-04-21 |
+| 40 | [312292](../reports/312292.md) | [https://life.informatica.com] - information disclose  | High | — | 4 | [modam3r5](https://hackerone.com/modam3r5) | 2019-07-12 |
+| 41 | [190217](../reports/190217.md) | [marketplace.informatica.com] Profile stored XSS | High | — | 4 | [s_p_q_r](https://hackerone.com/s_p_q_r) | 2017-04-19 |
 | 42 | [45050](../reports/45050.md) | [community.informatica.com] - CSRF in Private Messages allow | High | — | 3 | [artem](https://hackerone.com/artem) | 2016-03-02 |
 | 43 | [1004007](../reports/1004007.md) | ..; bypass leading to  tomcat scripts [Unauthenticated] | Medium | — | 27 | [rodtvs](https://hackerone.com/rodtvs) | 2020-10-13 |
 | 44 | [156166](../reports/156166.md) | [kb.informatica.com] Dom Based xss | Medium | — | 23 | [e3xpl0it](https://hackerone.com/e3xpl0it) | 2019-08-17 |
@@ -54,8 +54,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 48 | [158749](../reports/158749.md) | [alpha.informatica.com] Expensive DOMXSS | Medium | — | 10 | [albinowax](https://hackerone.com/albinowax) | 2017-07-08 |
 | 49 | [327480](../reports/327480.md) | SSRF on infawiki.informatica.com and infawikitest.informatic | Medium | — | 9 | [0ang3el](https://hackerone.com/0ang3el) | 2018-08-16 |
 | 50 | [178278](../reports/178278.md) | [parc.informatica.com] Reflected Cross Site Scripting and Op | Medium | — | 8 | [bogdantc](https://hackerone.com/bogdantc) | 2017-04-29 |
-| 51 | [266801](../reports/266801.md) | [marketplace.informatica.com]-Reflected XSS  | Medium | — | 6 | [0ways](https://hackerone.com/0ways) | 2017-12-15 |
-| 52 | [253202](../reports/253202.md) | Unrestricted file upload - cloudacademy.informatica.com | Medium | — | 6 | [0ways](https://hackerone.com/0ways) | 2017-12-01 |
+| 51 | [253202](../reports/253202.md) | Unrestricted file upload - cloudacademy.informatica.com | Medium | — | 6 | [0ways](https://hackerone.com/0ways) | 2017-12-01 |
+| 52 | [266801](../reports/266801.md) | [marketplace.informatica.com]-Reflected XSS  | Medium | — | 6 | [0ways](https://hackerone.com/0ways) | 2017-12-15 |
 | 53 | [204239](../reports/204239.md) | [informatica.com]- Information Disclosure  | Medium | — | 5 | [rotembar](https://hackerone.com/rotembar) | 2018-09-05 |
 | 54 | [139402](../reports/139402.md) | [kb.informatica.com] Unauthenticated emails and HTML injecti | Medium | — | 4 | [strukt](https://hackerone.com/strukt) | 2016-11-28 |
 | 55 | [205034](../reports/205034.md) | [wave.informatica.com]- Subdomain missconfiguration | Medium | — | 3 | [mohammad-obaid](https://hackerone.com/mohammad-obaid) | 2017-02-19 |

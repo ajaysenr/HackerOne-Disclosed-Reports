@@ -18,8 +18,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 12 | [3235855](../reports/3235855.md) | Improper Access Control - Access to "Active Hiring" (Premium | Medium — CVSS 4.3 | — | 94 | [minex627](https://hackerone.com/minex627) | 2026-02-03 |
 | 13 | [1801427](../reports/1801427.md) | Information disclosure by sending a GIF | Medium — CVSS 4.3 | — | 83 | [qualw1n](https://hackerone.com/qualw1n) | 2023-04-28 |
 | 14 | [1806939](../reports/1806939.md) | Entire database of emails exposed through URN injection | Medium — CVSS 5.3 | — | 79 | [ultrapowa](https://hackerone.com/ultrapowa) | 2023-05-22 |
-| 15 | [1734639](../reports/1734639.md) | IDOR to make someone attend or leave an event | Medium — CVSS 6.5 | — | 78 | [safehacker_2715](https://hackerone.com/safehacker_2715) | 2026-03-06 |
-| 16 | [2649615](../reports/2649615.md) | Forced OAuth authorization using button ID in hash and holdi | Medium — CVSS 4.2 | — | 78 | [j0r1an](https://hackerone.com/j0r1an) | 2024-12-17 |
+| 15 | [2649615](../reports/2649615.md) | Forced OAuth authorization using button ID in hash and holdi | Medium — CVSS 4.2 | — | 78 | [j0r1an](https://hackerone.com/j0r1an) | 2024-12-17 |
+| 16 | [1734639](../reports/1734639.md) | IDOR to make someone attend or leave an event | Medium — CVSS 6.5 | — | 78 | [safehacker_2715](https://hackerone.com/safehacker_2715) | 2026-03-06 |
 | 17 | [2299571](../reports/2299571.md) | Employee-only Area Bypass | Medium — CVSS 5.3 | — | 74 | [m0ntriz](https://hackerone.com/m0ntriz) | 2024-02-19 |
 | 18 | [3604288](../reports/3604288.md) | Access to Deactivated LinkedIn Company Pages via Competitor  | Medium — CVSS 5.3 | — | 66 | [riadalrashed](https://hackerone.com/riadalrashed) | 2026-03-24 |
 | 19 | [1892888](../reports/1892888.md) | Users can access exams in course without having to subscribe | Medium — CVSS 5.3 | — | 63 | [find_me_here](https://hackerone.com/find_me_here) | 2024-01-10 |
