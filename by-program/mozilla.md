@@ -16,8 +16,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 10 | [1984060](../reports/1984060.md) | After the upload of an private file, using transformations,  | Medium — CVSS 6.5 | $1,000 | 61 | [limusec](https://hackerone.com/limusec) | 2023-10-20 |
 | 11 | [2197244](../reports/2197244.md) | Account deletion using the /v1/account/destroy API endpoint  | Medium | $1,000 | 51 | [erdy](https://hackerone.com/erdy) | 2024-06-17 |
 | 12 | [2109320](../reports/2109320.md) | Potential Spoofing Risk through Firefox Private Relay Servic | Medium | $1,000 | 42 | [nicholas_cw](https://hackerone.com/nicholas_cw) | 2023-10-13 |
-| 13 | [1880896](../reports/1880896.md) | HTML Injection / Reflected Cross-Site Scripting with CSP on  | Medium — CVSS 5.0 | $1,000 | 18 | [celesian](https://hackerone.com/celesian) | 2023-04-04 |
-| 14 | [1880929](../reports/1880929.md) | Email  user account in indexacao waybackurl | Medium | $1,000 | 18 | [kauenavarro](https://hackerone.com/kauenavarro) | 2023-04-05 |
+| 13 | [1880929](../reports/1880929.md) | Email  user account in indexacao waybackurl | Medium | $1,000 | 18 | [kauenavarro](https://hackerone.com/kauenavarro) | 2023-04-05 |
+| 14 | [1880896](../reports/1880896.md) | HTML Injection / Reflected Cross-Site Scripting with CSP on  | Medium — CVSS 5.0 | $1,000 | 18 | [celesian](https://hackerone.com/celesian) | 2023-04-04 |
 | 15 | [2899858](../reports/2899858.md) | Subdomain takeover on a subdomain under firefox.com | Medium — CVSS 6.5 | $500 | 75 | [martinvw](https://hackerone.com/martinvw) | 2025-07-03 |
 | 16 | [2706358](../reports/2706358.md) | [ addons-preview-cdn.mozilla.net ] A subdomain takeover is a | Medium | $500 | 66 | [haveaniceday](https://hackerone.com/haveaniceday) | 2024-12-06 |
 | 17 | [3279441](../reports/3279441.md) | Bypass of Restricted Keyword "Mozilla" in Display Name Field | Low | $500 | 63 | [icecream_23](https://hackerone.com/icecream_23) | 2026-04-27 |
