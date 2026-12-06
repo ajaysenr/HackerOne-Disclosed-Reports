@@ -12252,6 +12252,7 @@ https://hackerone.com/reports/3752567 | curl GnuTLS backend accepts a clientAuth
 https://hackerone.com/reports/3752888 | CVE-2026-9545: exposing HTTP/3 early data
 https://hackerone.com/reports/3754343 | CVE-2026-9546: sending old referer
 https://hackerone.com/reports/3756699 | lib/ldap.c follows attacker-controlled LDAP referrals and binds to a second server; WinLDAP builds leak current logon credentials (confirmed on Window
+https://hackerone.com/reports/3757841 | POST /v1/hooks (api.v0.dev) — SSRF protection bypass via DNS rebinding allows outbound requests to cloud IMDS (GCP/AWS)
 https://hackerone.com/reports/3760016 | Node.js WebCrypto AES Integer Overflow Leads to Remote Process Abort (DoS)
 https://hackerone.com/reports/3761342 | Permission Model: --allow-fs-read/--allow-fs-write radix-tree prefix-boundary over-grant
 https://hackerone.com/reports/3761455 | Stord HTML Injection in Contact Form

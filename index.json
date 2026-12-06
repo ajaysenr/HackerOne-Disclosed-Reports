@@ -239432,6 +239432,25 @@
     "votes": 3
   },
   {
+    "id": 3757841,
+    "url": "https://hackerone.com/reports/3757841",
+    "title": "POST /v1/hooks (api.v0.dev) \u2014 SSRF protection bypass via DNS rebinding allows outbound requests to cloud IMDS (GCP/AWS)",
+    "visibility": "full",
+    "program": "Vercel",
+    "program_handle": "vercel",
+    "reporter": "toski04",
+    "severity": "critical",
+    "cvss": 9.3,
+    "weakness": "Server-Side Request Forgery (SSRF)",
+    "bounty": 4100.0,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "URL",
+    "reported_at": "2026-05-24",
+    "disclosed_at": "2026-12-06T14:03:40.653Z",
+    "votes": 30
+  },
+  {
     "id": 3760016,
     "url": "https://hackerone.com/reports/3760016",
     "title": "Node.js WebCrypto AES Integer Overflow Leads to Remote Process Abort (DoS)",
