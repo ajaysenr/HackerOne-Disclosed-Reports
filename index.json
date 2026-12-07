@@ -248346,6 +248346,25 @@
     "votes": 0
   },
   {
+    "id": 4205414,
+    "url": "https://hackerone.com/reports/4205414",
+    "title": "customers PII leak on \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588.com from sequential IDOR",
+    "visibility": "full",
+    "program": "Essity",
+    "program_handle": "essity",
+    "reporter": "eizaaa",
+    "severity": "high",
+    "cvss": 7.1,
+    "weakness": "Insecure Direct Object Reference (IDOR)",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "URL",
+    "reported_at": "2026-11-15",
+    "disclosed_at": "2026-12-07T06:47:33.952Z",
+    "votes": 4
+  },
+  {
     "id": 4206093,
     "url": "https://hackerone.com/reports/4206093",
     "title": "Cross-agency advertiser and website name disclosure in XLS reports",

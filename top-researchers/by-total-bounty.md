@@ -2228,7 +2228,7 @@
 | 2224 | [hunterr0x01](https://hackerone.com/hunterr0x01) | 1 | $0 | 23 |
 | 2225 | [harrymg](https://hackerone.com/harrymg) | 7 | $0 | 35 |
 | 2226 | [wakefield](https://hackerone.com/wakefield) | 1 | $0 | 6 |
-| 2227 | [eizaaa](https://hackerone.com/eizaaa) | 1 | $0 | 16 |
+| 2227 | [eizaaa](https://hackerone.com/eizaaa) | 2 | $0 | 20 |
 | 2228 | [sh4d0byss](https://hackerone.com/sh4d0byss) | 1 | $0 | 1 |
 | 2229 | [0xd0m7](https://hackerone.com/0xd0m7) | 4 | $0 | 210 |
 | 2230 | [silentkiller_](https://hackerone.com/silentkiller_) | 1 | $0 | 20 |

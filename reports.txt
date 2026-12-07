@@ -12701,6 +12701,7 @@ https://hackerone.com/reports/4193662 | Formula injection via entity names in XL
 https://hackerone.com/reports/4195061 | Reflected XSS through delivery macro re-injection
 https://hackerone.com/reports/4199917 | SFTP connection reuse skips the host-key pin of a later transfer
 https://hackerone.com/reports/4204516 | Cross-agency campaign and banner name disclosure in zone linking
+https://hackerone.com/reports/4205414 | customers PII leak on ████████.com from sequential IDOR
 https://hackerone.com/reports/4206093 | Cross-agency advertiser and website name disclosure in XLS reports
 https://hackerone.com/reports/4207136 | Entity deletion can leave agency, advertiser, and publisher accounts active
 https://hackerone.com/reports/4209444 | VAST XML injection can replace video playback tracking
