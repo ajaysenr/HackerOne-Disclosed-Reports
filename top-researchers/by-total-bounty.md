@@ -3814,7 +3814,7 @@
 | 3810 | [hackerontwowheels](https://hackerone.com/hackerontwowheels) | 3 | $0 | 272 |
 | 3811 | [alyanwarr](https://hackerone.com/alyanwarr) | 2 | $0 | 9 |
 | 3812 | [hackipy](https://hackerone.com/hackipy) | 1 | $0 | 8 |
-| 3813 | [4upasta](https://hackerone.com/4upasta) | 2 | $0 | 2 |
+| 3813 | [4upasta](https://hackerone.com/4upasta) | 3 | $0 | 3 |
 | 3814 | [jagat-singh](https://hackerone.com/jagat-singh) | 1 | $0 | 46 |
 | 3815 | [nobcoder](https://hackerone.com/nobcoder) | 1 | $0 | 30 |
 | 3816 | [yash24](https://hackerone.com/yash24) | 1 | $0 | 85 |

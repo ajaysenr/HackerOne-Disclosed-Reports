@@ -248034,6 +248034,25 @@
     "votes": 3
   },
   {
+    "id": 4162522,
+    "url": "https://hackerone.com/reports/4162522",
+    "title": "Restricted Component Repository Configuration Disclosed Through Linked Component API",
+    "visibility": "full",
+    "program": "Weblate",
+    "program_handle": "weblate",
+    "reporter": "4upasta",
+    "severity": "medium",
+    "cvss": null,
+    "weakness": "Improper Access Control - Generic",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-10-31",
+    "disclosed_at": "2026-12-07T03:18:46.842Z",
+    "votes": 1
+  },
+  {
     "id": 4162843,
     "url": "https://hackerone.com/reports/4162843",
     "title": "Inconsistent Authorization Allows Glossary Terminology Flag Updates Without `\"glossary.edit\"`",
