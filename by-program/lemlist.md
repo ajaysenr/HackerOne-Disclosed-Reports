@@ -1,4 +1,4 @@
-# lemlist — Disclosed Reports (14 total)
+# lemlist — Disclosed Reports (15 total)
 
 Sorted by bounty amount, then severity, then votes. Reports with no bounty shown at the bottom.
 
@@ -14,7 +14,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 8 | [783392](../reports/783392.md) | SSRF in img.lemlist.com that leads to Localhost Port Scannin | Medium | — | 23 | [arsene_lupin](https://hackerone.com/arsene_lupin) | 2020-05-28 |
 | 9 | [722919](../reports/722919.md) | Unrestricted File Upload on https://app.lemlist.com | Medium | — | 23 | [ctulhu](https://hackerone.com/ctulhu) | 2020-04-01 |
 | 10 | [923679](../reports/923679.md) | stored xss via Campaign Name. | Medium | — | 11 | [omarelfarsaoui](https://hackerone.com/omarelfarsaoui) | 2020-07-21 |
-| 11 | [932557](../reports/932557.md) | Stored XSS at [ █████ ] in " LINKEDIN URL" Field. | Low | — | 18 | [xploiterr](https://hackerone.com/xploiterr) | 2020-07-24 |
-| 12 | [938683](../reports/938683.md) | CVE-2019-19935 - DOM based XSS in the froala editor | Low | — | 10 | [chackal](https://hackerone.com/chackal) | 2020-07-24 |
-| 13 | [928816](../reports/928816.md) | Stored XSS in app.lemlist.com | Low | — | 3 | [solov9ev](https://hackerone.com/solov9ev) | 2020-07-23 |
-| 14 | [937921](../reports/937921.md) | app.lemlist.com : Admin Panel Access | None | — | 5 | [omarelfarsaoui](https://hackerone.com/omarelfarsaoui) | 2020-07-23 |
+| 11 | [4246282](../reports/4246282.md) | Removed lemlist team member retains API read/write access vi | Medium — CVSS 6.4 | — | 8 | [audion](https://hackerone.com/audion) | 2026-12-08 |
+| 12 | [932557](../reports/932557.md) | Stored XSS at [ █████ ] in " LINKEDIN URL" Field. | Low | — | 18 | [xploiterr](https://hackerone.com/xploiterr) | 2020-07-24 |
+| 13 | [938683](../reports/938683.md) | CVE-2019-19935 - DOM based XSS in the froala editor | Low | — | 10 | [chackal](https://hackerone.com/chackal) | 2020-07-24 |
+| 14 | [928816](../reports/928816.md) | Stored XSS in app.lemlist.com | Low | — | 3 | [solov9ev](https://hackerone.com/solov9ev) | 2020-07-23 |
+| 15 | [937921](../reports/937921.md) | app.lemlist.com : Admin Panel Access | None | — | 5 | [omarelfarsaoui](https://hackerone.com/omarelfarsaoui) | 2020-07-23 |

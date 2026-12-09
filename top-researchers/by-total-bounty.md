@@ -1207,7 +1207,7 @@
 | 1203 | [nobcoderr](https://hackerone.com/nobcoderr) | 1 | $0 | 15 |
 | 1204 | [panther](https://hackerone.com/panther) | 1 | $0 | 7 |
 | 1205 | [atasec](https://hackerone.com/atasec) | 1 | $0 | 64 |
-| 1206 | [audion](https://hackerone.com/audion) | 2 | $0 | 8 |
+| 1206 | [audion](https://hackerone.com/audion) | 3 | $0 | 16 |
 | 1207 | [sumit7](https://hackerone.com/sumit7) | 6 | $0 | 53 |
 | 1208 | [samueloph](https://hackerone.com/samueloph) | 3 | $0 | 1 |
 | 1209 | [muzammilabbaskayani](https://hackerone.com/muzammilabbaskayani) | 1 | $0 | 3 |

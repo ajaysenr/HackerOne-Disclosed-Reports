@@ -1,4 +1,4 @@
-# Weakness: Insufficient Session Expiration (36 reports)
+# Weakness: Insufficient Session Expiration (37 reports)
 
 *Sorted by bounty amount, then severity, then votes.*
 
@@ -26,17 +26,18 @@
 | 20 | [1069392](../reports/1069392.md) | Old Session Does Not Expires After Password Change | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | Medium | — | 16 |
 | 21 | [996122](../reports/996122.md) | Insufficient Session Expiration on Adobe Connect | https://██████ | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | Medium | — | 13 |
 | 22 | [1319892](../reports/1319892.md) | Possible to invite any team member without being logged in. [ Ses | [Courier](../by-program/trycourier.md) | Medium — CVSS 6.1 | — | 12 |
-| 23 | [293363](../reports/293363.md) | The Microsoft Store Uber App Does Not Implement Server-side Token | [Uber](../by-program/uber.md) | Medium | — | 3 |
-| 24 | [1172205](../reports/1172205.md) | Insufficient session expiration in the **com.shopify.ping** andro | [Shopify](../by-program/shopify.md) | Low — CVSS 2.3 | — | 63 |
-| 25 | [3073507](../reports/3073507.md) | Apache Airflow Fab Provider: Application does not invalidate sess | [Internet Bug Bounty](../by-program/ibb.md) | Low | — | 57 |
-| 26 | [250688](../reports/250688.md) | The Federalsit session cookie (federalist.sid) is not properly in | [GSA Bounty](../by-program/gsa_bbp.md) | Low | — | 16 |
-| 27 | [1006677](../reports/1006677.md) | [www.drive2.ru] Insufficient Session Expiration - Previously issu | [DRIVE.NET, Inc.](../by-program/drive_net_inc.md) | Low | — | 11 |
-| 28 | [1108662](../reports/1108662.md) | The POS app doesn't revoke the Xauth token  | [Shopify](../by-program/shopify.md) | Low — CVSS 2.3 | — | 11 |
-| 29 | [1295187](../reports/1295187.md) | Failed to validate Session after Password Change | [UPchieve](../by-program/upchieve.md) | Low | — | 9 |
-| 30 | [659957](../reports/659957.md) | Session misconfiguration on forget password feature at https://or | [Ping Identity](../by-program/pingidentity.md) | Low | — | 8 |
-| 31 | [223327](../reports/223327.md) | No expiration of session ID after Password change | [Weblate](../by-program/weblate.md) | Low | — | 4 |
-| 32 | [1241483](../reports/1241483.md) | Insufficient Session Expiration | [Urban Company](../by-program/urbancompany.md) | Low | — | 4 |
-| 33 | [4207136](../reports/4207136.md) | Entity deletion can leave agency, advertiser, and publisher accou | [Revive Adserver](../by-program/revive_adserver.md) | Low — CVSS 3.1 | — | 2 |
-| 34 | [3269777](../reports/3269777.md) | Replayable Password Change Request Across Sessions. | [Malwarebytes](../by-program/malwarebytes.md) | None | — | 28 |
-| 35 | [273881](../reports/273881.md) | Invalidate session after password reset on https://polldaddy.com | [Automattic](../by-program/automattic.md) | None | — | 12 |
-| 36 | [952035](../reports/952035.md) | Admin web sessions remain active after logout of Shopify ID | [Shopify](../by-program/shopify.md) | None | — | 7 |
+| 23 | [4246282](../reports/4246282.md) | Removed lemlist team member retains API read/write access via JWT | [lemlist](../by-program/lemlist.md) | Medium — CVSS 6.4 | — | 8 |
+| 24 | [293363](../reports/293363.md) | The Microsoft Store Uber App Does Not Implement Server-side Token | [Uber](../by-program/uber.md) | Medium | — | 3 |
+| 25 | [1172205](../reports/1172205.md) | Insufficient session expiration in the **com.shopify.ping** andro | [Shopify](../by-program/shopify.md) | Low — CVSS 2.3 | — | 63 |
+| 26 | [3073507](../reports/3073507.md) | Apache Airflow Fab Provider: Application does not invalidate sess | [Internet Bug Bounty](../by-program/ibb.md) | Low | — | 57 |
+| 27 | [250688](../reports/250688.md) | The Federalsit session cookie (federalist.sid) is not properly in | [GSA Bounty](../by-program/gsa_bbp.md) | Low | — | 16 |
+| 28 | [1006677](../reports/1006677.md) | [www.drive2.ru] Insufficient Session Expiration - Previously issu | [DRIVE.NET, Inc.](../by-program/drive_net_inc.md) | Low | — | 11 |
+| 29 | [1108662](../reports/1108662.md) | The POS app doesn't revoke the Xauth token  | [Shopify](../by-program/shopify.md) | Low — CVSS 2.3 | — | 11 |
+| 30 | [1295187](../reports/1295187.md) | Failed to validate Session after Password Change | [UPchieve](../by-program/upchieve.md) | Low | — | 9 |
+| 31 | [659957](../reports/659957.md) | Session misconfiguration on forget password feature at https://or | [Ping Identity](../by-program/pingidentity.md) | Low | — | 8 |
+| 32 | [223327](../reports/223327.md) | No expiration of session ID after Password change | [Weblate](../by-program/weblate.md) | Low | — | 4 |
+| 33 | [1241483](../reports/1241483.md) | Insufficient Session Expiration | [Urban Company](../by-program/urbancompany.md) | Low | — | 4 |
+| 34 | [4207136](../reports/4207136.md) | Entity deletion can leave agency, advertiser, and publisher accou | [Revive Adserver](../by-program/revive_adserver.md) | Low — CVSS 3.1 | — | 2 |
+| 35 | [3269777](../reports/3269777.md) | Replayable Password Change Request Across Sessions. | [Malwarebytes](../by-program/malwarebytes.md) | None | — | 28 |
+| 36 | [273881](../reports/273881.md) | Invalidate session after password reset on https://polldaddy.com | [Automattic](../by-program/automattic.md) | None | — | 12 |
+| 37 | [952035](../reports/952035.md) | Admin web sessions remain active after logout of Shopify ID | [Shopify](../by-program/shopify.md) | None | — | 7 |

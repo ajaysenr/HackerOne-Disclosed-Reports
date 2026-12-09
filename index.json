@@ -248613,6 +248613,25 @@
     "votes": 6
   },
   {
+    "id": 4246282,
+    "url": "https://hackerone.com/reports/4246282",
+    "title": "Removed lemlist team member retains API read/write access via JWTs issued before removal",
+    "visibility": "no-content",
+    "program": "lemlist",
+    "program_handle": "lemlist",
+    "reporter": "audion",
+    "severity": "medium",
+    "cvss": 6.4,
+    "weakness": "Insufficient Session Expiration",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "URL",
+    "reported_at": "2026-11-27",
+    "disclosed_at": "2026-12-08T15:39:26.059Z",
+    "votes": 8
+  },
+  {
     "id": 4247943,
     "url": "https://hackerone.com/reports/4247943",
     "title": "Schannel: CURLSSLOPT_AUTO_CLIENT_CERT authenticates after cross-origin redirect via session cache",
