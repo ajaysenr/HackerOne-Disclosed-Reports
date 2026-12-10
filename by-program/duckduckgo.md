@@ -1,4 +1,4 @@
-# DuckDuckGo — Disclosed Reports (16 total)
+# DuckDuckGo — Disclosed Reports (17 total)
 
 Sorted by bounty amount, then severity, then votes. Reports with no bounty shown at the bottom.
 
@@ -20,3 +20,4 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 14 | [910427](../reports/910427.md) | XSS on Videos IA | Medium — CVSS 6.4 | — | 67 | [benzetaa](https://hackerone.com/benzetaa) | 2020-07-31 |
 | 15 | [921635](../reports/921635.md) | DOM XSS on duckduckgo.com search | Medium | — | 30 | [sijisu](https://hackerone.com/sijisu) | 2020-08-20 |
 | 16 | [1074613](../reports/1074613.md) | com.duckduckgo.mobile.android - Cache corruption | Medium | — | 17 | [webklex](https://hackerone.com/webklex) | 2021-09-26 |
+| 17 | [3949474](../reports/3949474.md) | Poisoned Pipeline Execution via Explicit 'write-all' Permiss | Low | — | 9 | [rathoreratog](https://hackerone.com/rathoreratog) | 2026-12-09 |

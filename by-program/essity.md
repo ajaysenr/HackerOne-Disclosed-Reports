@@ -22,7 +22,7 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 16 | [3761455](../reports/3761455.md) | Stord HTML Injection in Contact Form | Medium | — | 4 | [oxel2rsh](https://hackerone.com/oxel2rsh) | 2026-11-30 |
 | 17 | [3966705](../reports/3966705.md) | Default OAuth2 Credentials on SAP Commerce Cloud — Admin Tok | Medium | — | 3 | [c5z5](https://hackerone.com/c5z5) | 2026-11-24 |
 | 18 | [3839889](../reports/3839889.md) | 29 Premium Plugin Packages with License Keys Publicly Access | Medium — CVSS 6.9 | — | 3 | [matty69v](https://hackerone.com/matty69v) | 2026-07-06 |
-| 19 | [4071064](../reports/4071064.md) | Unauthenticated self-registration on ████████ grants full ac | Medium | — | 3 | [ousski](https://hackerone.com/ousski) | 2026-10-14 |
-| 20 | [3839914](../reports/3839914.md) | Unauthenticated Plugin Settings Modification on Three Crocob | Medium | — | 3 | [matty69v](https://hackerone.com/matty69v) | 2026-07-06 |
+| 19 | [3839914](../reports/3839914.md) | Unauthenticated Plugin Settings Modification on Three Crocob | Medium | — | 3 | [matty69v](https://hackerone.com/matty69v) | 2026-07-06 |
+| 20 | [4071064](../reports/4071064.md) | Unauthenticated self-registration on ████████ grants full ac | Medium | — | 3 | [ousski](https://hackerone.com/ousski) | 2026-10-14 |
 | 21 | [3986667](../reports/3986667.md) | Stored XSS in TYPO3 femanager backend via unsanitized regist | Medium | — | 2 | [tenzai](https://hackerone.com/tenzai) | 2026-12-03 |
 | 22 | [3986567](../reports/3986567.md) | Authentication Bypass via CVE-2023-45023 in TYPO3 femanager  | Medium | — | 1 | [tenzai](https://hackerone.com/tenzai) | 2026-12-03 |

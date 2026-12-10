@@ -243479,6 +243479,25 @@
     "votes": 2
   },
   {
+    "id": 3949474,
+    "url": "https://hackerone.com/reports/3949474",
+    "title": "Poisoned Pipeline Execution via Explicit 'write-all' Permission in Dependabot Workflow (build-branch.yml)",
+    "visibility": "full",
+    "program": "DuckDuckGo",
+    "program_handle": "duckduckgo",
+    "reporter": "rathoreratog",
+    "severity": "low",
+    "cvss": null,
+    "weakness": "ASI04: Agentic Supply Chain Vulnerabilities",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-08-18",
+    "disclosed_at": "2026-12-09T14:12:11.370Z",
+    "votes": 9
+  },
+  {
     "id": 3952619,
     "url": "https://hackerone.com/reports/3952619",
     "title": "Domainless COOKIEFILE cookie leaks to unrelated IP-literal hosts",
@@ -248089,6 +248108,25 @@
     "reported_at": "2026-11-02",
     "disclosed_at": "2026-11-03T13:06:55.971Z",
     "votes": 0
+  },
+  {
+    "id": 4172573,
+    "url": "https://hackerone.com/reports/4172573",
+    "title": "In-Game Overlay UI Displays Spoofed Names in Received Game Invites",
+    "visibility": "no-content",
+    "program": "Rockstar Games",
+    "program_handle": "rockstargames",
+    "reporter": "floorball",
+    "severity": "medium",
+    "cvss": null,
+    "weakness": "Insecure Direct Object Reference (IDOR)",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "DOWNLOADABLE_EXECUTABLES",
+    "reported_at": "2026-11-04",
+    "disclosed_at": "2026-12-09T15:42:20.321Z",
+    "votes": 10
   },
   {
     "id": 4172841,
