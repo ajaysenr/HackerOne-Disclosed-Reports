@@ -241512,6 +241512,27 @@
     "votes": 10
   },
   {
+    "id": 3838598,
+    "url": "https://hackerone.com/reports/3838598",
+    "title": "Permission Model Bypass: `v8.setHeapSnapshotNearHeapLimit()` Writes Heap Snapshots Outside `--allow-fs-write`",
+    "visibility": "no-content",
+    "program": "Node.js",
+    "program_handle": "nodejs",
+    "reporter": "0xoroot",
+    "severity": "low",
+    "cvss": 3.3,
+    "weakness": "Improper Access Control - Generic",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-123873"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-07-02",
+    "disclosed_at": "2026-12-10T08:10:40.388Z",
+    "votes": 9
+  },
+  {
     "id": 3838601,
     "url": "https://hackerone.com/reports/3838601",
     "title": "Permission Model Bypass: `trace_events.createTracing().enable()` Writes Trace Logs Outside `--allow-fs-write`",
@@ -247013,6 +247034,25 @@
     "votes": 1
   },
   {
+    "id": 4118800,
+    "url": "https://hackerone.com/reports/4118800",
+    "title": "CampTix \"require login\" bypass on WordCamp sites: anonymous visitors can complete ticket checkout by overriding `tix_action` in the POST body",
+    "visibility": "full",
+    "program": "WordPress",
+    "program_handle": "wordpress",
+    "reporter": "hackwithrijul",
+    "severity": "medium",
+    "cvss": null,
+    "weakness": "Improper Authentication - Generic",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "WILDCARD",
+    "reported_at": "2026-10-16",
+    "disclosed_at": "2026-12-10T14:36:53.474Z",
+    "votes": 7
+  },
+  {
     "id": 4119675,
     "url": "https://hackerone.com/reports/4119675",
     "title": "Project-scoped language_aliases reaches LanguageManager.auto_create() unvalidated, creating site-wide Language rows without language.add",
@@ -247631,6 +247671,25 @@
     "reported_at": "2026-10-19",
     "disclosed_at": "2026-10-26T08:02:00.083Z",
     "votes": 0
+  },
+  {
+    "id": 4127368,
+    "url": "https://hackerone.com/reports/4127368",
+    "title": "CampTix partial refunds (#2185) can be raced: parallel refund requests for one ticket refund the whole order while the other tickets stay valid",
+    "visibility": "full",
+    "program": "WordPress",
+    "program_handle": "wordpress",
+    "reporter": "hackwithrijul",
+    "severity": "low",
+    "cvss": null,
+    "weakness": "Business Logic Errors",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "WILDCARD",
+    "reported_at": "2026-10-19",
+    "disclosed_at": "2026-12-10T14:37:10.899Z",
+    "votes": 9
   },
   {
     "id": 4127399,

@@ -17,15 +17,15 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 11 | [2954547](../reports/2954547.md) | Weak credentials found in Jenkins endpoint | Critical | — | 40 | [roswell-47](https://hackerone.com/roswell-47) | 2025-02-05 |
 | 12 | [1567516](../reports/1567516.md) | sql injection via https://setup.p2p.ihost.com/ | Critical — CVSS 9.8 | — | 40 | [exploitmsf](https://hackerone.com/exploitmsf) | 2022-06-17 |
 | 13 | [1527284](../reports/1527284.md) | SQL injection in URL path processing on www.ibm.com | Critical — CVSS 9.3 | — | 35 | [asterite](https://hackerone.com/asterite) | 2022-05-06 |
-| 14 | [1994227](../reports/1994227.md) | response manipulation leads to bypass in register at employe | Critical | — | 30 | [ro0od](https://hackerone.com/ro0od) | 2023-06-21 |
-| 15 | [1670586](../reports/1670586.md) | Cleartext storage of sensitive information at https://stagin | Critical — CVSS 9.3 | — | 30 | [zere](https://hackerone.com/zere) | 2022-09-09 |
+| 14 | [1670586](../reports/1670586.md) | Cleartext storage of sensitive information at https://stagin | Critical — CVSS 9.3 | — | 30 | [zere](https://hackerone.com/zere) | 2022-09-09 |
+| 15 | [1994227](../reports/1994227.md) | response manipulation leads to bypass in register at employe | Critical | — | 30 | [ro0od](https://hackerone.com/ro0od) | 2023-06-21 |
 | 16 | [1954364](../reports/1954364.md) | Subdomain Takeover Affecting at  vex.weather.com | Critical | — | 25 | [gdattacker](https://hackerone.com/gdattacker) | 2023-05-10 |
 | 17 | [1492447](../reports/1492447.md) | Public Jenkins instance with /script enabled | Critical | — | 15 | [thesanjok](https://hackerone.com/thesanjok) | 2022-03-11 |
 | 18 | [1089583](../reports/1089583.md) | Insecure Object Permissions for Guest User leads to access t | Critical — CVSS 9.3 | — | 14 | [mocr7](https://hackerone.com/mocr7) | 2022-07-15 |
 | 19 | [1317236](../reports/1317236.md) | Unauthorized Kubernetes to RCE (root) and found TEAMTNT Cryp | Critical | — | 12 | [un_kn0wn](https://hackerone.com/un_kn0wn) | 2021-10-18 |
 | 20 | [3883762](../reports/3883762.md) | DNS rebinding vulnerability allows browser-based control of  | Critical — CVSS 9.6 | — | 8 | [avishaigonen](https://hackerone.com/avishaigonen) | 2026-12-01 |
-| 21 | [3883702](../reports/3883702.md) | DNS Rebinding Enables Unauthorized MCP Tool Access | Critical — CVSS 9.6 | — | 6 | [avishaigonen](https://hackerone.com/avishaigonen) | 2026-11-24 |
-| 22 | [3662095](../reports/3662095.md) | SQL Injection found on ibm.com subdomain | Critical — CVSS 9.8 | — | 6 | [xetnus](https://hackerone.com/xetnus) | 2026-10-12 |
+| 21 | [3662095](../reports/3662095.md) | SQL Injection found on ibm.com subdomain | Critical — CVSS 9.8 | — | 6 | [xetnus](https://hackerone.com/xetnus) | 2026-10-12 |
+| 22 | [3883702](../reports/3883702.md) | DNS Rebinding Enables Unauthorized MCP Tool Access | Critical — CVSS 9.6 | — | 6 | [avishaigonen](https://hackerone.com/avishaigonen) | 2026-11-24 |
 | 23 | [4180378](../reports/4180378.md) | Bulk Entitlement Management Vulnerability | Critical | — | 6 | [4c1dr3aper](https://hackerone.com/4c1dr3aper) | 2026-12-03 |
 | 24 | [4152726](../reports/4152726.md) | Blind SQL Injection — IBM Training Course Search API | Critical | — | 3 | [4c1dr3aper](https://hackerone.com/4c1dr3aper) | 2026-11-10 |
 | 25 | [4180338](../reports/4180338.md) | Unauthenticated API Writes  to Full IBM Software Access | Critical | — | 1 | [4c1dr3aper](https://hackerone.com/4c1dr3aper) | 2026-11-23 |
@@ -48,10 +48,10 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 42 | [2308491](../reports/2308491.md) | XSS in Aspera documentation website | Medium — CVSS 6.4 | — | 52 | [aviv_keller](https://hackerone.com/aviv_keller) | 2024-05-06 |
 | 43 | [2501986](../reports/2501986.md) | IBM OpenPages vulnerable to exposure of sensitive informatio | Medium | — | 49 | [0xhassan](https://hackerone.com/0xhassan) | 2024-10-01 |
 | 44 | [2899380](../reports/2899380.md) | POST based Cross-Site Scripting on IBM research endpoint | Medium — CVSS 5.6 | — | 44 | [youssifs7](https://hackerone.com/youssifs7) | 2025-01-23 |
-| 45 | [2343548](../reports/2343548.md) | XSS in IBM InfoCenter | Medium — CVSS 6.4 | — | 39 | [aviv_keller](https://hackerone.com/aviv_keller) | 2024-07-17 |
-| 46 | [2402842](../reports/2402842.md) | Information disclosure identified on IBM endpoint.  | Medium — CVSS 6.7 | — | 39 | [devire](https://hackerone.com/devire) | 2025-07-08 |
-| 47 | [2919623](../reports/2919623.md) | There is a POST based CSRF issue over IBM endpoint leading t | Medium — CVSS 5.0 | — | 37 | [youssifs7](https://hackerone.com/youssifs7) | 2025-02-04 |
-| 48 | [1933304](../reports/1933304.md) | IBM Maximo Asset Management could allow a remote attacker to | Medium | — | 37 | [ibrahimsyam1](https://hackerone.com/ibrahimsyam1) | 2024-02-06 |
+| 45 | [2402842](../reports/2402842.md) | Information disclosure identified on IBM endpoint.  | Medium — CVSS 6.7 | — | 39 | [devire](https://hackerone.com/devire) | 2025-07-08 |
+| 46 | [2343548](../reports/2343548.md) | XSS in IBM InfoCenter | Medium — CVSS 6.4 | — | 39 | [aviv_keller](https://hackerone.com/aviv_keller) | 2024-07-17 |
+| 47 | [1933304](../reports/1933304.md) | IBM Maximo Asset Management could allow a remote attacker to | Medium | — | 37 | [ibrahimsyam1](https://hackerone.com/ibrahimsyam1) | 2024-02-06 |
+| 48 | [2919623](../reports/2919623.md) | There is a POST based CSRF issue over IBM endpoint leading t | Medium — CVSS 5.0 | — | 37 | [youssifs7](https://hackerone.com/youssifs7) | 2025-02-04 |
 | 49 | [2292236](../reports/2292236.md) | Improper Authentication on Alertmanager instance | Medium — CVSS 6.1 | — | 34 | [nhx1](https://hackerone.com/nhx1) | 2024-02-29 |
 | 50 | [1848551](../reports/1848551.md) | Moodle XSS on s-immerscio.comprehend.ibm.com | Medium | — | 11 | [0xpugal](https://hackerone.com/0xpugal) | 2023-05-11 |
 | 51 | [2844797](../reports/2844797.md) | Exposed Logs and Bearer Tokens on Test Endpoint | None | — | 57 | [facades](https://hackerone.com/facades) | 2024-12-12 |
@@ -59,5 +59,5 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 53 | [2398335](../reports/2398335.md) | jazz.net - publicly accessible .svn repositories | None | — | 43 | [cyber_punk](https://hackerone.com/cyber_punk) | 2024-08-16 |
 | 54 | [3943272](../reports/3943272.md) | SSRF via Service Configuration | None | — | 10 | [570rm_](https://hackerone.com/570rm_) | 2026-12-01 |
 | 55 | [3664261](../reports/3664261.md) | Reflected Cross-Site Scripting (XSS) found on IBM.com domain | None | — | 6 | [entrovyx](https://hackerone.com/entrovyx) | 2026-06-15 |
-| 56 | [3909372](../reports/3909372.md) | Unauthorized vertical privilege escalation vulnerability fou | None | — | 2 | [inventor0x01](https://hackerone.com/inventor0x01) | 2026-08-28 |
-| 57 | [3730301](../reports/3730301.md) | SQL Injection vulnerability found on IBM.com subdomain | None | — | 2 | [570rm_](https://hackerone.com/570rm_) | 2026-10-16 |
+| 56 | [3730301](../reports/3730301.md) | SQL Injection vulnerability found on IBM.com subdomain | None | — | 2 | [570rm_](https://hackerone.com/570rm_) | 2026-10-16 |
+| 57 | [3909372](../reports/3909372.md) | Unauthorized vertical privilege escalation vulnerability fou | None | — | 2 | [inventor0x01](https://hackerone.com/inventor0x01) | 2026-08-28 |

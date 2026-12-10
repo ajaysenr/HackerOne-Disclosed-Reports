@@ -12357,6 +12357,7 @@ https://hackerone.com/reports/3833577 | heap-use-after-free in curl_easy_cleanup
 https://hackerone.com/reports/3833629 | Re-entrant `nghttp2_session_mem_send()` during `nghttp2_session_mem_recv()` causes heap-use-after-free in Node.js HTTP/2
 https://hackerone.com/reports/3836021 | Missing FILE-privilege enforcement in CONNECT file UDFs allows server-side file read and write
 https://hackerone.com/reports/3837634 | JaaS SIP Gateway Authorization Bypass
+https://hackerone.com/reports/3838598 | Permission Model Bypass: `v8.setHeapSnapshotNearHeapLimit()` Writes Heap Snapshots Outside `--allow-fs-write`
 https://hackerone.com/reports/3838601 | Permission Model Bypass: `trace_events.createTracing().enable()` Writes Trace Logs Outside `--allow-fs-write`
 https://hackerone.com/reports/3838675 | Permission Model bypass with fs.realpathSync
 https://hackerone.com/reports/3839889 | 29 Premium Plugin Packages with License Keys Publicly Accessible in Uploads Directory
@@ -12635,6 +12636,7 @@ https://hackerone.com/reports/4117330 | Anonymous Translation Suggestion IP Addr
 https://hackerone.com/reports/4118610 | CVE-2026-111484: OpenSSL with SecTrust accepts bad OCSP staples
 https://hackerone.com/reports/4118627 | weblate.org: a removed customer owner regains ownership with one GET to /fosdem/donate/, even after token rotation, and can lock out the other owners
 https://hackerone.com/reports/4118643 | OpenSSL provider OSSL_LIB_CTX used after free via the connection shutdown list (CVE-2026-80229 fix incomplete)
+https://hackerone.com/reports/4118800 | CampTix "require login" bypass on WordCamp sites: anonymous visitors can complete ticket checkout by overriding `tix_action` in the POST body
 https://hackerone.com/reports/4119675 | Project-scoped language_aliases reaches LanguageManager.auto_create() unvalidated, creating site-wide Language rows without language.add
 https://hackerone.com/reports/4121675 | CRLF injection in the RTSP request-line and Transport header via `CURLOPT_RTSP_STREAM_URI` and `CURLOPT_RTSP_TRANSPORT`
 https://hackerone.com/reports/4121685 | curl RTSP connection reuse routes response headers to the RTP callback (rtsp_conn state machine not reset between sessions)
@@ -12665,6 +12667,7 @@ https://hackerone.com/reports/4125257 | Symlink-following truncation of arbitrar
 https://hackerone.com/reports/4125601 | OpenSSL `--cert-status` accepts indefinitely stale GOOD OCSP staples
 https://hackerone.com/reports/4126768 | SSH host-key policy is missing from the connection-reuse tuple: strict pins and knownhosts are silently skipped on reused SFTP/SCP connections
 https://hackerone.com/reports/4127231 | Derived cookie Path aborts cookie jar loading in curl 8.23.0
+https://hackerone.com/reports/4127368 | CampTix partial refunds (#2185) can be raced: parallel refund requests for one ticket refund the whole order while the other tickets stay valid
 https://hackerone.com/reports/4127399 | wolfSSL Backend Silently Ignores --cert-status (OCSP Stapling Bypass)
 https://hackerone.com/reports/4127756 | urlapi: CURLUPART_HOST accepts text after an IPv6 zone ip and URL round trip changes the host
 https://hackerone.com/reports/4128428 | CVE-2026-115528: wolfSSL TLS connect without cert
