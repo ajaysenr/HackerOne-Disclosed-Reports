@@ -1,4 +1,4 @@
-# HackerOne — Disclosed Reports (615 total)
+# HackerOne — Disclosed Reports (616 total)
 
 Sorted by bounty amount, then severity, then votes. Reports with no bounty shown at the bottom.
 
@@ -291,331 +291,332 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 285 | [447488](../reports/447488.md) | Corrupted Authorization header can cause logs not to be inge | Medium — CVSS 6.1 | — | 19 | [jobert](https://hackerone.com/jobert) | 2019-04-04 |
 | 286 | [823915](../reports/823915.md) | Attacker may be able to bounce enough emails which suspend H | Medium — CVSS 5.0 | — | 18 | [iamr0000t](https://hackerone.com/iamr0000t) | 2020-06-12 |
 | 287 | [306733](../reports/306733.md) | Submitted reports state logs leakage | Medium | — | 16 | [666reda](https://hackerone.com/666reda) | 2018-01-19 |
-| 288 | [2575079](../reports/2575079.md) | Hackers can Invite Collaborators Without 2FA on Programs Req | Medium — CVSS 5.3 | — | 10 | [anish-kosaraju](https://hackerone.com/anish-kosaraju) | 2024-07-11 |
-| 289 | [303299](../reports/303299.md) | Missing Password Confirmation at a Critical Function (Payout | Medium — CVSS 6.8 | — | 10 | [hk755a](https://hackerone.com/hk755a) | 2018-01-10 |
-| 290 | [284143](../reports/284143.md) | Reverse Tabnabbing Vulnerability in Outgoing Links | Medium | — | 3 | [what94](https://hackerone.com/what94) | 2017-11-21 |
-| 291 | [999789](../reports/999789.md) | Getting New Invitations without Leaving Programs | Low — CVSS 3.8 | — | 321 | [ali](https://hackerone.com/ali) | 2020-10-15 |
-| 292 | [792998](../reports/792998.md) | 404-response contains debug-information with all headers | Low | — | 170 | [p4fg](https://hackerone.com/p4fg) | 2020-05-16 |
-| 293 | [536853](../reports/536853.md) | Unreleased CTF Levels are Revealed on /group/user/ID1?user=U | Low — CVSS 2.4 | — | 160 | [spaceraccoon](https://hackerone.com/spaceraccoon) | 2019-04-23 |
-| 294 | [159156](../reports/159156.md) | Hacker.One Subdomain Takeover | Low — CVSS 3.5 | — | 154 | [geekboy](https://hackerone.com/geekboy) | 2016-09-20 |
-| 295 | [381356](../reports/381356.md) | Client-Side Race Condition using Marketo, allows sending use | Low — CVSS 3.1 | — | 152 | [fransrosen](https://hackerone.com/fransrosen) | 2019-04-05 |
-| 296 | [604534](../reports/604534.md) | Race Condition leads to undeletable group member | Low — CVSS 2.4 | — | 150 | [yashrs](https://hackerone.com/yashrs) | 2020-03-20 |
-| 297 | [2530242](../reports/2530242.md) | [ Spot Check ] Team members can edit a user's write-up | Low — CVSS 2.7 | — | 147 | [youstin](https://hackerone.com/youstin) | 2024-06-06 |
-| 298 | [202767](../reports/202767.md) | Subdomain takeover at info.hacker.one | Low — CVSS 3.5 | — | 134 | [ak1t4](https://hackerone.com/ak1t4) | 2017-03-27 |
-| 299 | [549364](../reports/549364.md) | Account recovery text message is sending a wrong domain to u | Low — CVSS 3.8 | — | 117 | [zeesek](https://hackerone.com/zeesek) | 2019-05-31 |
-| 300 | [3378540](../reports/3378540.md) | Lack of Validation in Reward Redemption Allows Unlimited Bur | Low — CVSS 2.1 | — | 113 | [theokeen](https://hackerone.com/theokeen) | 2026-03-18 |
-| 301 | [269230](../reports/269230.md) | Emails of invited collaborators are disclosed in full in pay | Low — CVSS 3.4 | — | 111 | [flashdisk](https://hackerone.com/flashdisk) | 2019-04-09 |
-| 302 | [961841](../reports/961841.md) | Recently added 'Country' field doesn't send email notificati | Low | — | 107 | [bugra](https://hackerone.com/bugra) | 2020-08-25 |
-| 303 | [499030](../reports/499030.md) | DOM Based XSS in www.hackerone.com via PostMessage (bypass o | Low — CVSS 3.1 | — | 105 | [honoki](https://hackerone.com/honoki) | 2019-05-04 |
-| 304 | [861170](../reports/861170.md) | Attacker with an Old account might still be able to DoS ctf. | Low | — | 96 | [iamr0000t](https://hackerone.com/iamr0000t) | 2020-05-25 |
-| 305 | [587910](../reports/587910.md) | Password not checked when disabling 2FA on HackerOne | Low — CVSS 3.4 | — | 92 | [tester1231233](https://hackerone.com/tester1231233) | 2019-06-07 |
-| 306 | [454949](../reports/454949.md) | Race Condition in Flag Submission | Low | — | 91 | [dropper](https://hackerone.com/dropper) | 2019-07-22 |
-| 307 | [2476149](../reports/2476149.md) | Confirmed #2118458: Intentional redirect from www.hackerone. | Low — CVSS 3.0 | — | 90 | [sarthakbhingare015](https://hackerone.com/sarthakbhingare015) | 2024-05-09 |
-| 308 | [1581499](../reports/1581499.md) | HTML Injection in email via Name field | Low — CVSS 3.1 | — | 84 | [hacker1_agent](https://hackerone.com/hacker1_agent) | 2022-09-18 |
-| 309 | [1043372](../reports/1043372.md) | Denial Of Service (Out Of Memory) on Updating Bounty Table [ | Low | — | 83 | [ahmd_halabi](https://hackerone.com/ahmd_halabi) | 2021-02-02 |
-| 310 | [2106708](../reports/2106708.md) | Bypass of #2035332 RXSS at image.hackerone.live via the `url | Low — CVSS 3.9 | — | 80 | [sudi](https://hackerone.com/sudi) | 2023-08-22 |
-| 311 | [2553026](../reports/2553026.md) | Domain highlighting on External link warning is not working  | Low — CVSS 3.5 | — | 80 | [sarthakbhingare015](https://hackerone.com/sarthakbhingare015) | 2025-03-13 |
-| 312 | [724944](../reports/724944.md) | latest_activity_id and latest_activity_at may disclose infor | Low — CVSS 3.4 | — | 79 | [egrep](https://hackerone.com/egrep) | 2019-11-10 |
-| 313 | [2323303](../reports/2323303.md) | Program admins could add verified domains to an organization | Low — CVSS 3.4 | — | 79 | [hillybott](https://hackerone.com/hillybott) | 2024-03-07 |
-| 314 | [209004](../reports/209004.md) | Subdomain takeover #2  at info.hacker.one | Low — CVSS 3.5 | — | 78 | [ak1t4](https://hackerone.com/ak1t4) | 2017-04-28 |
-| 315 | [1918362](../reports/1918362.md) | Any one can view collaborater email address via  path /repor | Low — CVSS 3.8 | — | 78 | [aloneh1_breecher](https://hackerone.com/aloneh1_breecher) | 2023-06-01 |
-| 316 | [262661](../reports/262661.md) | IDOR on HackerOne Feedback Review | Low — CVSS 3.4 | — | 76 | [japz](https://hackerone.com/japz) | 2017-09-02 |
-| 317 | [2632876](../reports/2632876.md) | Access to limited confidential information of private progra | Low — CVSS 3.1 | — | 74 | [sarthakbhingare015](https://hackerone.com/sarthakbhingare015) | 2024-12-24 |
-| 318 | [220445](../reports/220445.md) | Race condition leads to duplicate payouts | Low — CVSS 3.1 | — | 72 | [jigarthakkar39](https://hackerone.com/jigarthakkar39) | 2017-05-23 |
-| 319 | [929361](../reports/929361.md) | Making program preference -> program visibilty feature usles | Low — CVSS 3.8 | — | 70 | [spongebhav](https://hackerone.com/spongebhav) | 2020-10-02 |
-| 320 | [510759](../reports/510759.md) | IDOR in Report CSV export discloses the IDs of Custom Field  | Low — CVSS 3.8 | — | 65 | [jobert](https://hackerone.com/jobert) | 2019-09-06 |
-| 321 | [1129649](../reports/1129649.md) | Hackers can find out the ID of private programs | Low — CVSS 2.6 | — | 64 | [haxta4ok00](https://hackerone.com/haxta4ok00) | 2021-08-24 |
-| 322 | [1039821](../reports/1039821.md) | Second-order SOQL injection through email and campaign name  | Low — CVSS 2.7 | — | 64 | [jobert](https://hackerone.com/jobert) | 2021-06-18 |
-| 323 | [2430179](../reports/2430179.md) | Minor security issue with Hackerone Invitations from sandbox | Low — CVSS 3.8 | — | 63 | [iam_srpk](https://hackerone.com/iam_srpk) | 2024-07-22 |
-| 324 | [2709660](../reports/2709660.md) | Takeover of hackerone.engineering via Medium  | Low — CVSS 3.7 | — | 60 | [raditz](https://hackerone.com/raditz) | 2024-11-14 |
-| 325 | [389600](../reports/389600.md) | TeamProfile exposes partially sensitive information through  | Low — CVSS 3.8 | — | 60 | [0619](https://hackerone.com/0619) | 2018-08-08 |
-| 326 | [1392511](../reports/1392511.md) | HackerOne Staging uses Production data for testing | Low | — | 58 | [tk0](https://hackerone.com/tk0) | 2021-11-05 |
-| 327 | [2228413](../reports/2228413.md) | Private program name disclosure in the invitation mail for a | Low — CVSS 3.8 | — | 58 | [byq](https://hackerone.com/byq) | 2023-12-08 |
-| 328 | [217358](../reports/217358.md) | Subdomain takeover #3 at info.hacker.one | Low — CVSS 3.5 | — | 58 | [ak1t4](https://hackerone.com/ak1t4) | 2017-06-21 |
-| 329 | [278095](../reports/278095.md) | Invalid Host detection at https://hackerone.com/redirect | Low | — | 57 | [shailesh4594](https://hackerone.com/shailesh4594) | 2017-12-03 |
-| 330 | [2000000](../reports/2000000.md) | 2M Reports on HackerOne Celebration! - Ability to bulk-submi | Low — CVSS 3.4 | — | 54 | [nagli](https://hackerone.com/nagli) | 2023-07-11 |
-| 331 | [488985](../reports/488985.md) | Race condition in claiming program credentials  | Low — CVSS 3.4 | — | 52 | [flashdisk](https://hackerone.com/flashdisk) | 2019-05-19 |
-| 332 | [1664920](../reports/1664920.md) | Program managers can see draft reports using Export Reports  | Low — CVSS 3.4 | — | 50 | [alp](https://hackerone.com/alp) | 2023-05-18 |
-| 333 | [1159398](../reports/1159398.md) | New link opening method makes hackerone vulnerable to tabnab | Low | — | 50 | [recon_ninja](https://hackerone.com/recon_ninja) | 2021-07-07 |
-| 334 | [640488](../reports/640488.md) | Total bounties paid amount is disclosed because of redesign  | Low | — | 50 | [asad0x01_](https://hackerone.com/asad0x01_) | 2019-08-02 |
-| 335 | [220002](../reports/220002.md) | Subdomain takeover #4 at info.hacker.one | Low — CVSS 3.5 | — | 50 | [ak1t4](https://hackerone.com/ak1t4) | 2017-06-21 |
-| 336 | [1869613](../reports/1869613.md) | Attachment in published HackerOne report exposure private pr | Low — CVSS 3.8 | — | 48 | [mateuszek](https://hackerone.com/mateuszek) | 2023-06-07 |
-| 337 | [565736](../reports/565736.md) | View HackerOne challenge scope before challenge begins | Low — CVSS 2.7 | — | 48 | [neema](https://hackerone.com/neema) | 2019-07-11 |
-| 338 | [1886143](../reports/1886143.md) | information disclosure of another company bug on video. | Low — CVSS 3.8 | — | 47 | [mundre_07](https://hackerone.com/mundre_07) | 2023-03-12 |
-| 339 | [299403](../reports/299403.md) | Domain spoofing in redirect page using RTLO | Low | — | 47 | [ashish_r_padelkar](https://hackerone.com/ashish_r_padelkar) | 2018-01-30 |
-| 340 | [1103812](../reports/1103812.md) | "Bounty splitting enabled" can discloses if public VDPs are  | Low — CVSS 3.4 | — | 46 | [hundredpercent](https://hackerone.com/hundredpercent) | 2021-03-18 |
-| 341 | [1242680](../reports/1242680.md) | Report Duplicate Detector can match deleted and draft report | Low — CVSS 3.4 | — | 46 | [jobert](https://hackerone.com/jobert) | 2021-06-24 |
-| 342 | [250729](../reports/250729.md) | Content Security Policy not applied to error pages at multip | Low | — | 45 | [brad07](https://hackerone.com/brad07) | 2017-12-12 |
-| 343 | [1088966](../reports/1088966.md) | Ability to invite a new member on Sandbox Program | Low | — | 44 | [ex1st3nc3_](https://hackerone.com/ex1st3nc3_) | 2021-04-05 |
-| 344 | [199779](../reports/199779.md) | Google Analytics could be used as CSP bypass for data exfilt | Low — CVSS 3.7 | — | 44 | [aaron_costello](https://hackerone.com/aaron_costello) | 2017-03-26 |
-| 345 | [220774](../reports/220774.md) | API Last Request Date/Time Not Updating | Low | — | 44 | [yaworsk](https://hackerone.com/yaworsk) | 2019-05-19 |
-| 346 | [171398](../reports/171398.md) | (HackerOne SSO-SAML) Login CSRF, Open Redirect, and Self-XSS | Low | — | 43 | [whhackersbr](https://hackerone.com/whhackersbr) | 2016-10-27 |
-| 347 | [410451](../reports/410451.md) | User login page doesn't implement any form of rate limiting | Low — CVSS 3.0 | — | 42 | [0xspade](https://hackerone.com/0xspade) | 2019-01-04 |
-| 348 | [1138668](../reports/1138668.md) | The possibility of disrupting the normal operation of fronte | Low — CVSS 3.1 | — | 41 | [haxta4ok00](https://hackerone.com/haxta4ok00) | 2021-08-24 |
-| 349 | [397031](../reports/397031.md) | Disclosure of top 10 vulnerability types for programs that h | Low | — | 40 | [tolo7010](https://hackerone.com/tolo7010) | 2018-11-07 |
-| 350 | [1374017](../reports/1374017.md) | HTML injection in email at https://www.hackerone.com/ | Low — CVSS 3.8 | — | 40 | [iamr0000t](https://hackerone.com/iamr0000t) | 2023-05-12 |
-| 351 | [669776](../reports/669776.md) | Disclosure of Program email Title Report when being removed  | Low — CVSS 3.4 | — | 39 | [hisokamorou](https://hackerone.com/hisokamorou) | 2019-09-06 |
-| 352 | [301526](../reports/301526.md) | Invitation token leaks to https://bat.bing.com | Low — CVSS 2.7 | — | 36 | [zuriel](https://hackerone.com/zuriel) | 2018-01-11 |
-| 353 | [1131306](../reports/1131306.md) | User's who are banned from program can still be invited to t | Low — CVSS 3.1 | — | 36 | [muon4](https://hackerone.com/muon4) | 2021-09-22 |
-| 354 | [645264](../reports/645264.md) | Program Email Nofication settings ignored when being added a | Low — CVSS 3.4 | — | 33 | [archangel](https://hackerone.com/archangel) | 2019-08-07 |
-| 355 | [348168](../reports/348168.md) | Timing attack towards endpoints on the web without CSRF  | Low — CVSS 2.9 | — | 33 | [b258ea62bf297b02afa9854](https://hackerone.com/b258ea62bf297b02afa9854) | 2018-12-27 |
-| 356 | [1128701](../reports/1128701.md) | Lack warning label when receiving a letter | Low — CVSS 3.1 | — | 33 | [haxta4ok00](https://hackerone.com/haxta4ok00) | 2021-05-13 |
-| 357 | [663431](../reports/663431.md) | IDOR in Bugs overview enables attacker to determine the date | Low — CVSS 3.8 | — | 33 | [jobert](https://hackerone.com/jobert) | 2019-12-13 |
-| 358 | [237262](../reports/237262.md) | Invitation tokens leak to Google Analytics | Low — CVSS 3.1 | — | 32 | [h33tjev](https://hackerone.com/h33tjev) | 2017-07-16 |
-| 359 | [1130235](../reports/1130235.md) | Hackers can reveal the names of private programs that have a | Low — CVSS 2.6 | — | 32 | [haxta4ok00](https://hackerone.com/haxta4ok00) | 2021-08-24 |
-| 360 | [395518](../reports/395518.md) | Internal usage of AdBlockPlus may expose PoC URLs to unknown | Low — CVSS 3.5 | — | 32 | [dudez](https://hackerone.com/dudez) | 2018-08-17 |
-| 361 | [2569993](../reports/2569993.md) | Reports submitted by a non 2fa setupped user account can be  | Low — CVSS 2.7 | — | 31 | [aloneh1](https://hackerone.com/aloneh1) | 2024-07-11 |
-| 362 | [498845](../reports/498845.md) | A small set of users were assigned someone else's payout pre | Low — CVSS 2.7 | — | 30 | [jobert](https://hackerone.com/jobert) | 2019-02-20 |
-| 363 | [816143](../reports/816143.md) | A team member of the program with Report rights can ban the  | Low | — | 30 | [haxta4ok00](https://hackerone.com/haxta4ok00) | 2020-05-15 |
-| 364 | [818848](../reports/818848.md) | Read-only team members can read all properties of webhooks | Low | — | 30 | [bencode](https://hackerone.com/bencode) | 2020-04-29 |
-| 365 | [1264725](../reports/1264725.md) | Information disclosure - Feedback is accessible on Public pr | Low | — | 30 | [brdoors3](https://hackerone.com/brdoors3) | 2021-08-03 |
-| 366 | [334253](../reports/334253.md) | CSRF at [Apply to this program] that lead to submit your req | Low — CVSS 3.4 | — | 30 | [modam3r5](https://hackerone.com/modam3r5) | 2018-07-05 |
-| 367 | [981036](../reports/981036.md) | Hacker can bypass minimum bounty amount restrictions in "inv | Low | — | 29 | [frozensolid](https://hackerone.com/frozensolid) | 2021-09-20 |
-| 368 | [1139528](../reports/1139528.md) | Editing Pentest Summary Report Answers After Submitting Them | Low — CVSS 3.1 | — | 29 | [whhackersbr](https://hackerone.com/whhackersbr) | 2021-05-06 |
-| 369 | [1386277](../reports/1386277.md) | Attachment references in markdown don't warn before download | Low | — | 29 | [iamr0000t](https://hackerone.com/iamr0000t) | 2022-02-25 |
-| 370 | [207266](../reports/207266.md) | Information leakage via CSV when content is valid JavaScript | Low | — | 29 | [mikkocarreon](https://hackerone.com/mikkocarreon) | 2017-05-23 |
-| 371 | [488643](../reports/488643.md) | Disclosure of h1 challenges name through the calendar | Low — CVSS 3.8 | — | 29 | [rijalrojan](https://hackerone.com/rijalrojan) | 2019-01-30 |
-| 372 | [196358](../reports/196358.md) | Report redaction doesn't apply to report title update activi | Low | — | 27 | [b21cbe5e1e1a9be6a2b9da3](https://hackerone.com/b21cbe5e1e1a9be6a2b9da3) | 2017-02-25 |
-| 373 | [448078](../reports/448078.md) | A user can request a report to be retested even though the p | Low — CVSS 3.8 | — | 27 | [0xelement](https://hackerone.com/0xelement) | 2018-12-27 |
-| 374 | [888930](../reports/888930.md) | SAML Response Reuse on hackerone.com/users/saml/auth | Low | — | 25 | [samtink](https://hackerone.com/samtink) | 2020-07-24 |
-| 375 | [270993](../reports/270993.md) | resolved bugs in a program are public despite the program se | Low | — | 25 | [flashdisk](https://hackerone.com/flashdisk) | 2017-10-13 |
-| 376 | [493484](../reports/493484.md) | report id is exposed for undisclosed reports in Hacktivity | Low | — | 24 | [0619](https://hackerone.com/0619) | 2019-02-16 |
-| 377 | [608656](../reports/608656.md) | Disabled account can still use GraphQL endpoint | Low — CVSS 2.9 | — | 24 | [tolo7010](https://hackerone.com/tolo7010) | 2020-03-12 |
-| 378 | [406587](../reports/406587.md) | Self DOM-Based XSS in www.hackerone.com | Low | — | 23 | [adac95](https://hackerone.com/adac95) | 2018-11-08 |
-| 379 | [826176](../reports/826176.md) | program_analytics_benchmarks query shows information not vis | Low | — | 22 | [0619](https://hackerone.com/0619) | 2020-03-27 |
-| 380 | [808975](../reports/808975.md) | Rounding errors on rewarding a bounty leads to bypassing the | Low — CVSS 3.5 | — | 22 | [haxta4ok00](https://hackerone.com/haxta4ok00) | 2020-05-15 |
-| 381 | [1874260](../reports/1874260.md) | HTML injection that may lead to XSS on HackerOne.com through | Low — CVSS 3.7 | — | 21 | [jobert](https://hackerone.com/jobert) | 2023-02-14 |
-| 382 | [955286](../reports/955286.md) | Graphql: Sorting the reports by jira_status field resulted t | Low — CVSS 3.8 | — | 20 | [0619](https://hackerone.com/0619) | 2020-08-27 |
-| 383 | [143975](../reports/143975.md) | Homograph attack in escalate report | Low — CVSS 3.5 | — | 20 | [user_name2023](https://hackerone.com/user_name2023) | 2019-04-19 |
-| 384 | [1131473](../reports/1131473.md) | CSRF allows to test email forwarding | Low — CVSS 3.1 | — | 19 | [muon4](https://hackerone.com/muon4) | 2021-05-13 |
-| 385 | [178345](../reports/178345.md) | Limited Open redirection using SSO-SAML | Low | — | 18 | [shailesh4594](https://hackerone.com/shailesh4594) | 2017-03-26 |
-| 386 | [1132171](../reports/1132171.md) | Race condition allows to send multiple times feedback for th | Low — CVSS 2.7 | — | 17 | [muon4](https://hackerone.com/muon4) | 2021-09-22 |
-| 387 | [129773](../reports/129773.md) | Previous attachments can be referenced when creating a new r | Low — CVSS 3.1 | — | 17 | [kusl](https://hackerone.com/kusl) | 2019-04-12 |
-| 388 | [1127455](../reports/1127455.md) | Hackers can reveal the names of private programs that have a | Low — CVSS 2.6 | — | 16 | [haxta4ok00](https://hackerone.com/haxta4ok00) | 2021-08-24 |
-| 389 | [1139541](../reports/1139541.md) | Enumerating HackerOne Pentests | Low — CVSS 3.7 | — | 16 | [whhackersbr](https://hackerone.com/whhackersbr) | 2021-08-25 |
-| 390 | [1256371](../reports/1256371.md) | PII data Leakage through hackerone reports  | Low — CVSS 2.7 | — | 16 | [iamr0000t](https://hackerone.com/iamr0000t) | 2021-08-09 |
-| 391 | [511779](../reports/511779.md) | Moving a report to a different program doesn't reassign the  | Low — CVSS 3.4 | — | 15 | [jobert](https://hackerone.com/jobert) | 2019-04-25 |
-| 392 | [118582](../reports/118582.md) | CSV Injection at the CSV export feature | Low — CVSS 2.0 | — | 14 | [niemand_sec](https://hackerone.com/niemand_sec) | 2019-04-08 |
-| 393 | [174449](../reports/174449.md) | Researcher gets email updates on a private program after he/ | Low — CVSS 3.5 | — | 14 | [sasi2103](https://hackerone.com/sasi2103) | 2016-11-21 |
-| 394 | [813300](../reports/813300.md) | Changes to data in a CVE request after draft via GraphQL que | Low — CVSS 2.6 | — | 14 | [haxta4ok00](https://hackerone.com/haxta4ok00) | 2020-05-15 |
-| 395 | [1139520](../reports/1139520.md) | Bypassing the External Link Warning | Low — CVSS 3.1 | — | 14 | [whhackersbr](https://hackerone.com/whhackersbr) | 2021-05-07 |
-| 396 | [209917](../reports/209917.md) | javascript: and mailto: links are allowed in JIRA integratio | Low — CVSS 3.5 | — | 12 | [jamesclyde](https://hackerone.com/jamesclyde) | 2017-04-10 |
-| 397 | [1133536](../reports/1133536.md) | Temporary banned user (from platform) is able to make submis | Low — CVSS 3.1 | — | 12 | [muon4](https://hackerone.com/muon4) | 2021-09-22 |
-| 398 | [174470](../reports/174470.md) | Possible CSRF during external programs | Low | — | 12 | [malcolmx](https://hackerone.com/malcolmx) | 2016-10-18 |
-| 399 | [307424](../reports/307424.md) | While adding a payment method - Notification email not sent  | Low | — | 10 | [us111](https://hackerone.com/us111) | 2018-01-23 |
-| 400 | [177484](../reports/177484.md) | Information disclosure via policy update notifications after | Low — CVSS 3.5 | — | 9 | [staytuned](https://hackerone.com/staytuned) | 2016-10-29 |
-| 401 | [350432](../reports/350432.md) | Information disclosure | Low — CVSS 2.9 | — | 8 | [b258ea62bf297b02afa9854](https://hackerone.com/b258ea62bf297b02afa9854) | 2018-12-27 |
-| 402 | [325594](../reports/325594.md) | Leakage badges on disabled user | Low | — | 8 | [e333jsjs7se](https://hackerone.com/e333jsjs7se) | 2018-03-15 |
-| 403 | [296706](../reports/296706.md) | Open redirect deceive in hackerone.com via another open redi | Low | — | 7 | [abidbaseer](https://hackerone.com/abidbaseer) | 2017-12-13 |
-| 404 | [808755](../reports/808755.md) | Mismatch between frontend and backend validation via `ban_re | Low — CVSS 3.5 | — | 7 | [haxta4ok00](https://hackerone.com/haxta4ok00) | 2020-05-15 |
-| 405 | [313075](../reports/313075.md) | Information Disclosure which violate program privacy | Low | — | 5 | [eqbang](https://hackerone.com/eqbang) | 2018-02-20 |
-| 406 | [311449](../reports/311449.md) | Reputation gain split by company can be used to track the ex | Low | — | 4 | [aidantwoods](https://hackerone.com/aidantwoods) | 2018-02-02 |
-| 407 | [279914](../reports/279914.md) | Issue with password change in Disabled Account | Low | — | 4 | [0xm1racle](https://hackerone.com/0xm1racle) | 2017-11-16 |
-| 408 | [228648](../reports/228648.md) | WannaCrypt “Killswitch” | None | — | 808 | [malwaretech](https://hackerone.com/malwaretech) | 2017-05-13 |
-| 409 | [762510](../reports/762510.md) | How the Bug stole hacking | None | — | 470 | [archangel](https://hackerone.com/archangel) | 2019-12-20 |
-| 410 | [1220747](../reports/1220747.md) | HackerOne making payments in USDC (Coinbase stable coin) | None | — | 201 | [arl_rose](https://hackerone.com/arl_rose) | 2021-06-17 |
-| 411 | [1007689](../reports/1007689.md) | 2020-10-09 Credential Stuffing Attack | None | — | 195 | [jobert](https://hackerone.com/jobert) | 2020-10-13 |
-| 412 | [127844](../reports/127844.md) | Web Authentication Endpoint Credentials Brute-Force Vulnerab | None | — | 160 | [arneswinnen](https://hackerone.com/arneswinnen) | 2016-06-23 |
-| 413 | [207042](../reports/207042.md) | Stealing contact form data on www.hackerone.com using Market | None | — | 152 | [fransrosen](https://hackerone.com/fransrosen) | 2017-08-29 |
-| 414 | [271506](../reports/271506.md) | Banned researcher gets email updates on a private program. | None | — | 139 | [fixit](https://hackerone.com/fixit) | 2019-05-18 |
-| 415 | [146845](../reports/146845.md) | Race Conditions in Popular reports feature. | None | — | 124 | [shmoo](https://hackerone.com/shmoo) | 2016-08-03 |
-| 416 | [2285198](../reports/2285198.md) | How the Arch Angel stole Live Events | None | — | 97 | [archangel](https://hackerone.com/archangel) | 2023-12-15 |
-| 417 | [2263294](../reports/2263294.md) | Cloud Computer Hackerone Triager can be Accessible for every | None | — | 91 | [lu3ky-13](https://hackerone.com/lu3ky-13) | 2024-05-10 |
-| 418 | [995995](../reports/995995.md) | Blind Stored XSS in HackerOne's Sal 4.1.4.2149 (sal.████.com | None | — | 84 | [nahamsec](https://hackerone.com/nahamsec) | 2020-11-09 |
-| 419 | [170310](../reports/170310.md) | Bypass rate limiting on /users/password (possibly site-wide  | None | — | 75 | [zseano](https://hackerone.com/zseano) | 2016-12-08 |
-| 420 | [298265](../reports/298265.md) | HTTP Parameter Pollution using semicolons in iframe element  | None | — | 65 | [kapytein](https://hackerone.com/kapytein) | 2018-03-13 |
-| 421 | [2370955](../reports/2370955.md) | LLM03: Training Data Poisoning via ASCII decoding  | None | — | 62 | [hacktus](https://hackerone.com/hacktus) | 2024-05-28 |
-| 422 | [378122](../reports/378122.md) | HackerOne customer submitted sensitive link to VirusTotal, e | None | — | 60 | [user_name2023](https://hackerone.com/user_name2023) | 2018-07-26 |
-| 423 | [1028332](../reports/1028332.md) | Stored XSS on https://events.hackerone.com | None | — | 58 | [nagli](https://hackerone.com/nagli) | 2021-03-26 |
-| 424 | [2082680](../reports/2082680.md) | Register & create a ticket as somebody else on HackerOne Sup | None | — | 56 | [slothzap](https://hackerone.com/slothzap) | 2023-07-31 |
-| 425 | [1028345](../reports/1028345.md) | Open Redirect on http://events.hackerone.com/redirect?url=ht | None | — | 54 | [nagli](https://hackerone.com/nagli) | 2021-03-26 |
-| 426 | [320376](../reports/320376.md) | Open Redirection in index.php page | None | — | 53 | [prashantkumar96](https://hackerone.com/prashantkumar96) | 2018-03-07 |
-| 427 | [120](../reports/120.md) | Missing SPF for hackerone.com | None | — | 48 | [defensis](https://hackerone.com/defensis) | 2014-01-09 |
-| 428 | [280](../reports/280.md) | Real impersonation | None | — | 48 | [janpaul123](https://hackerone.com/janpaul123) | 2013-11-30 |
-| 429 | [2134874](../reports/2134874.md) | Hackers two email disclosed on  submission at hackerone hact | None | — | 43 | [inscryption](https://hackerone.com/inscryption) | 2023-10-18 |
-| 430 | [713](../reports/713.md) | Upload profile photo from URL | None | — | 43 | [zurke](https://hackerone.com/zurke) | 2014-02-15 |
-| 431 | [128088](../reports/128088.md) | AWS S3 bucket writeable for authenticated aws users | None | — | 41 | [yaworsk](https://hackerone.com/yaworsk) | 2016-04-05 |
-| 432 | [347937](../reports/347937.md) | Team object in GraphQL that have a published external progra | None | — | 39 | [nismo](https://hackerone.com/nismo) | 2018-07-04 |
-| 433 | [439075](../reports/439075.md) | Open redirect vulnerability in index.php | None | — | 39 | [yoyobabaji](https://hackerone.com/yoyobabaji) | 2019-02-03 |
-| 434 | [301862](../reports/301862.md) | Path traversal leading to limited CSRF on GET requests on tw | None | — | 39 | [kapytein](https://hackerone.com/kapytein) | 2019-04-05 |
-| 435 | [321](../reports/321.md) | CSP not consistently applied | None | — | 34 | [janpaul123](https://hackerone.com/janpaul123) | 2013-11-30 |
-| 436 | [284](../reports/284.md) | Broken Authentication and session management OWASP A2 | None | — | 34 | [anandpingsafe](https://hackerone.com/anandpingsafe) | 2014-01-09 |
-| 437 | [562417](../reports/562417.md) | Open Redirection in [https://www.hackerone.com/index.php] | None | — | 33 | [something_new](https://hackerone.com/something_new) | 2019-05-08 |
-| 438 | [1028396](../reports/1028396.md) | Reflected XSS and possible SSRF/XXE on https://events.hacker | None | — | 32 | [nagli](https://hackerone.com/nagli) | 2021-03-26 |
-| 439 | [135072](../reports/135072.md) | RCE in profile picture upload | None | — | 32 | [c666a323be94d57](https://hackerone.com/c666a323be94d57) | 2016-06-08 |
-| 440 | [287245](../reports/287245.md) | Blind SSRF in "Integrations" by abusing a bug in Ruby's nati | None | — | 30 | [edoverflow](https://hackerone.com/edoverflow) | 2017-11-09 |
-| 441 | [158186](../reports/158186.md) | Non-secure requests are not automatically upgraded to HTTPS | None | — | 30 | [koenrh](https://hackerone.com/koenrh) | 2016-08-19 |
-| 442 | [2001913](../reports/2001913.md) | Create miscellaneous support ticket on anyone's account thro | None | — | 29 | [sayaanalam](https://hackerone.com/sayaanalam) | 2023-08-11 |
-| 443 | [575](../reports/575.md) | Email spoofing  | None | — | 27 | [introvertmac](https://hackerone.com/introvertmac) | 2015-05-28 |
-| 444 | [2543342](../reports/2543342.md) | Bypassing Two-Factor Authentication via Account Deactivation | None | — | 27 | [011alsanosi](https://hackerone.com/011alsanosi) | 2024-07-11 |
-| 445 | [111968](../reports/111968.md) | Interstitial redirect bypass / open redirect in https://hack | None | — | 26 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2016-02-24 |
-| 446 | [350964](../reports/350964.md) | User object in GraphQL exposes number of trial reports for E | None | — | 24 | [ashish_r_padelkar](https://hackerone.com/ashish_r_padelkar) | 2018-06-27 |
-| 447 | [2463069](../reports/2463069.md) | 2fa can't be activated on app.pullrequest.com | None | — | 24 | [iam_srpk](https://hackerone.com/iam_srpk) | 2024-07-11 |
-| 448 | [547](../reports/547.md) | CSRF login | None | — | 24 | [andrisatteka](https://hackerone.com/andrisatteka) | 2014-01-13 |
-| 449 | [2429](../reports/2429.md) | Hackerone Email Addresses Enumeration | None | — | 24 | [cliantech](https://hackerone.com/cliantech) | 2016-06-17 |
-| 450 | [167828](../reports/167828.md) | Ability to enumerate private programs using SAML | None | — | 24 | [ayoubfathi_](https://hackerone.com/ayoubfathi_) | 2016-09-14 |
-| 451 | [108056](../reports/108056.md) | HackerOne is still prone to Internet Explorer UXSS | None | — | 23 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2017-04-19 |
-| 452 | [148050](../reports/148050.md) | Know undisclosed Bounty Amount when Bounty Statistics are en | None | — | 23 | [vijay_kumar](https://hackerone.com/vijay_kumar) | 2016-09-02 |
-| 453 | [291531](../reports/291531.md) | Introspection query leaks sensitive graphql system informati | None | — | 22 | [zuriel](https://hackerone.com/zuriel) | 2017-11-22 |
-| 454 | [110](../reports/110.md) | Login page password-guessing attack | None | — | 22 | [gazly](https://hackerone.com/gazly) | 2014-01-16 |
-| 455 | [1128358](../reports/1128358.md) | Used email confirmation link reveals the email address which | None | — | 21 | [muon4](https://hackerone.com/muon4) | 2021-09-22 |
-| 456 | [2528919](../reports/2528919.md) | 2FA requirement bypass when claiming bounty  | None | — | 21 | [raymatp](https://hackerone.com/raymatp) | 2024-07-11 |
-| 457 | [217058](../reports/217058.md) | CRLF injection in info.hacker.one | None | — | 21 | [thalaivarsubu](https://hackerone.com/thalaivarsubu) | 2017-05-03 |
-| 458 | [163381](../reports/163381.md) | Session  hijacking attack | None | — | 20 | [haxta4ok00](https://hackerone.com/haxta4ok00) | 2019-12-06 |
-| 459 | [761](../reports/761.md) | Enumeration of users | None | — | 20 | [dawidczagan](https://hackerone.com/dawidczagan) | 2014-10-03 |
-| 460 | [208407](../reports/208407.md) | Able to create basic user account via Google login on Hacker | None | — | 20 | [ishahriyar](https://hackerone.com/ishahriyar) | 2017-04-25 |
-| 461 | [288950](../reports/288950.md) | Additional bypass allows SSRF for internal netblocks | None | — | 20 | [edoverflow](https://hackerone.com/edoverflow) | 2017-11-16 |
-| 462 | [2068830](../reports/2068830.md) | HackerOne Support System Doesn't Require Any Authentication  | None | — | 20 | [rafsanzami](https://hackerone.com/rafsanzami) | 2023-08-11 |
-| 463 | [129992](../reports/129992.md) | Missing Certificate Authority Authorization rule | None | — | 20 | [ericlaw](https://hackerone.com/ericlaw) | 2017-08-17 |
-| 464 | [1509](../reports/1509.md) | DNS Misconfiguration | None | — | 19 | [defensis](https://hackerone.com/defensis) | 2014-02-15 |
-| 465 | [225754](../reports/225754.md) | Insecure SHA1withRSA in b5s.hackerone-ext-content.com and a4 | None | — | 19 | [evanricafort](https://hackerone.com/evanricafort) | 2017-06-21 |
-| 466 | [148517](../reports/148517.md) | Possible CSRF during joining report as participant  | None | — | 18 | [eh0x01](https://hackerone.com/eh0x01) | 2016-07-12 |
-| 467 | [2109382](../reports/2109382.md) | Support Tickets can be created on behalf of other users usin | None | — | 18 | [as_patro](https://hackerone.com/as_patro) | 2023-09-08 |
-| 468 | [357576](../reports/357576.md) | Exposing hackerone users personally identifiable information | None | — | 18 | [japz](https://hackerone.com/japz) | 2018-06-07 |
-| 469 | [161947](../reports/161947.md) | Lack of length validation on user address attribute | None | — | 18 | [rohitdua](https://hackerone.com/rohitdua) | 2019-04-11 |
-| 470 | [112935](../reports/112935.md) | Unintended HTML inclusion as a result of https://hackerone.c | None | — | 18 | [yaworsk](https://hackerone.com/yaworsk) | 2016-02-24 |
-| 471 | [97292](../reports/97292.md) | HTTP header injection in info.hackerone.com allows setting c | None | — | 18 | [harisec](https://hackerone.com/harisec) | 2015-12-02 |
-| 472 | [105887](../reports/105887.md) | Know whether private program for company exist or not | None | — | 18 | [ashish_r_padelkar](https://hackerone.com/ashish_r_padelkar) | 2016-01-15 |
-| 473 | [225833](../reports/225833.md) | www.hackerone.com website CSP "script-src" includes "unsafe- | None | — | 17 | [rootkid](https://hackerone.com/rootkid) | 2017-05-23 |
-| 474 | [33935](../reports/33935.md) | File Name Enumeration  | None | — | 17 | [nahamsec](https://hackerone.com/nahamsec) | 2014-11-17 |
-| 475 | [283361](../reports/283361.md) | Private partial disclosure of h1 infrastructure  | None | — | 17 | [exadmin](https://hackerone.com/exadmin) | 2017-11-03 |
-| 476 | [59375](../reports/59375.md) | Homograph attack | None | — | 17 | [filedescriptor](https://hackerone.com/filedescriptor) | 2015-05-09 |
-| 477 | [218705](../reports/218705.md) | Example HackerOne security@ forward domain is not registered | None | — | 17 | [intidc](https://hackerone.com/intidc) | 2017-04-10 |
-| 478 | [410245](../reports/410245.md) | Missing Certificate Authority Authorization rule | None | — | 17 | [theendisnear](https://hackerone.com/theendisnear) | 2019-04-11 |
-| 479 | [163131](../reports/163131.md) | Users contents on AWS  is cacheable  | None | — | 16 | [abdullah](https://hackerone.com/abdullah) | 2016-09-06 |
-| 480 | [17512](../reports/17512.md) | Account takeover | None | — | 16 | [coolboss](https://hackerone.com/coolboss) | 2014-07-17 |
-| 481 | [144129](../reports/144129.md) | Old titles are not hidden in reports with limited disclosure | None | — | 16 | [jthetechguy](https://hackerone.com/jthetechguy) | 2016-06-21 |
-| 482 | [159890](../reports/159890.md) | Ability to monitor reports' submission in real time | None | — | 16 | [saeedhashem](https://hackerone.com/saeedhashem) | 2016-08-17 |
-| 483 | [350739](../reports/350739.md) | Lack of cross-origin request blocking allows leaking of sens | None | — | 15 | [herrera](https://hackerone.com/herrera) | 2018-06-07 |
-| 484 | [141629](../reports/141629.md) | Able to remove the admin access of my program | None | — | 15 | [pardeepbattu02](https://hackerone.com/pardeepbattu02) | 2016-07-06 |
-| 485 | [546](../reports/546.md) | Logical issues with account settings | None | — | 15 | [introvertmac](https://hackerone.com/introvertmac) | 2015-05-28 |
-| 486 | [111868](../reports/111868.md) | Report title and issue information prepopulated  | None | — | 15 | [yaworsk](https://hackerone.com/yaworsk) | 2016-07-15 |
-| 487 | [275](../reports/275.md) | Flawed account creation process allows registration of usern | None | — | 15 | [robots-txt](https://hackerone.com/robots-txt) | 2015-06-08 |
-| 488 | [35237](../reports/35237.md) | Gain reputation by creating a duplicate of an existing repor | None | — | 14 | [huzaifa_jawaid](https://hackerone.com/huzaifa_jawaid) | 2015-08-14 |
-| 489 | [288](../reports/288.md) | Session Management | None | — | 14 | [javidhussain21](https://hackerone.com/javidhussain21) | 2014-04-19 |
-| 490 | [15785](../reports/15785.md) | Session not invalidated after password reset | None | — | 14 | [guido](https://hackerone.com/guido) | 2014-06-10 |
-| 491 | [3227](../reports/3227.md) | Control Characters Not Stripped From Username on Signup | None | — | 14 | [wkcaj](https://hackerone.com/wkcaj) | 2014-03-11 |
-| 492 | [119354](../reports/119354.md) | Race Conditions Exist When Accepting Invitations | None | — | 14 | [yaworsk](https://hackerone.com/yaworsk) | 2016-04-26 |
-| 493 | [137503](../reports/137503.md) | Inadequate access controls in "Vote" functionality??? | None | — | 14 | [apok](https://hackerone.com/apok) | 2016-05-12 |
-| 494 | [17383](../reports/17383.md) | Category- Broken Authentication and Session Management (lead | None | — | 14 | [anandpingsafe](https://hackerone.com/anandpingsafe) | 2014-07-26 |
-| 495 | [173175](../reports/173175.md) | Obtain the username & the uid of the one doing the S3 sync o | None | — | 14 | [rbcafe](https://hackerone.com/rbcafe) | 2016-10-03 |
-| 496 | [157750](../reports/157750.md) | Missing rate limit on critical user actions e.g. reset passw | None | — | 14 | [rohitdua](https://hackerone.com/rohitdua) | 2019-04-11 |
-| 497 | [72785](../reports/72785.md) | CSV Injection with the CVS export feature | None | — | 13 | [appsec3](https://hackerone.com/appsec3) | 2015-09-21 |
-| 498 | [159512](../reports/159512.md) | Requesting Mediation possible on reports that are too old fo | None | — | 13 | [troubleshooter](https://hackerone.com/troubleshooter) | 2016-08-17 |
-| 499 | [2221](../reports/2221.md) | CSS leaks SCSS debug info | None | — | 13 | [guido](https://hackerone.com/guido) | 2014-02-28 |
-| 500 | [459634](../reports/459634.md) | GitHub users outside of HackerOne organization can create an | None | — | 12 | [mik317](https://hackerone.com/mik317) | 2018-12-12 |
-| 501 | [106305](../reports/106305.md) | Improve signals in reputation | None | — | 12 | [ashish_r_padelkar](https://hackerone.com/ashish_r_padelkar) | 2016-01-07 |
-| 502 | [133322](../reports/133322.md) | Manipulate report timeline activity by using null byte. | None | — | 12 | [siddiki](https://hackerone.com/siddiki) | 2016-07-01 |
-| 503 | [123572](../reports/123572.md) | Unauthorized Team members viewing | None | — | 12 | [temmyscript](https://hackerone.com/temmyscript) | 2016-07-02 |
-| 504 | [345](../reports/345.md) | Privilege escalation..., or not?! | None | — | 11 | [tomvg](https://hackerone.com/tomvg) | 2015-06-08 |
-| 505 | [298](../reports/298.md) | RTL override symbol not stripped from file names | None | — | 11 | [mathias](https://hackerone.com/mathias) | 2015-05-28 |
-| 506 | [439174](../reports/439174.md) | Verbose PHP error messages exposed on a blog article | None | — | 11 | [corb3nik](https://hackerone.com/corb3nik) | 2019-04-10 |
-| 507 | [39658](../reports/39658.md) | Reflected File Download | None | — | 10 | [0xbastion](https://hackerone.com/0xbastion) | 2016-04-25 |
-| 508 | [1093](../reports/1093.md) | LinkedIN URL should be HTTPS | None | — | 10 | [teo](https://hackerone.com/teo) | 2016-05-18 |
-| 509 | [19640](../reports/19640.md) | Session Hijacking attack (Different Scenario) | None | — | 10 | [shahmeer-amir](https://hackerone.com/shahmeer-amir) | 2014-07-17 |
-| 510 | [111192](../reports/111192.md) | CSV Injection via the CSV export feature | None | — | 10 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2016-02-16 |
-| 511 | [149435](../reports/149435.md) | Reward Money Leakage | None | — | 10 | [xsserboiii](https://hackerone.com/xsserboiii) | 2016-08-09 |
-| 512 | [9479](../reports/9479.md) | Anti-MIME-Sniffing header X-Content-Type-Options header has  | None | — | 9 | [uname](https://hackerone.com/uname) | 2015-04-28 |
-| 513 | [283847](../reports/283847.md) | GraphQL sessions aren't immediately invalidated when user pa | None | — | 9 | [bigbug](https://hackerone.com/bigbug) | 2017-11-30 |
-| 514 | [132057](../reports/132057.md) | Reputation Manipulation (Theoretical) | None | — | 9 | [paulos__](https://hackerone.com/paulos__) | 2016-04-19 |
-| 515 | [116029](../reports/116029.md) | Private program activity timeline information disclosure | None | — | 9 | [charfe](https://hackerone.com/charfe) | 2016-03-16 |
-| 516 | [280770](../reports/280770.md) | Search query text, including from potentially undisclosed re | None | — | 9 | [holvonix-advay](https://hackerone.com/holvonix-advay) | 2017-11-01 |
-| 517 | [29185](../reports/29185.md) | "early preview" programs disclosure | None | — | 9 | [d4d1a179c0f3](https://hackerone.com/d4d1a179c0f3) | 2015-01-21 |
-| 518 | [54034](../reports/54034.md) | Reflected Filename Download | None | — | 9 | [dsopas](https://hackerone.com/dsopas) | 2016-04-25 |
-| 519 | [157699](../reports/157699.md) | Disclosure of external users invited to a specific report | None | — | 9 | [kirils](https://hackerone.com/kirils) | 2016-09-01 |
-| 520 | [31383](../reports/31383.md) | Ability to see common response titles of other teams (limite | None | — | 8 | [prakharprasad](https://hackerone.com/prakharprasad) | 2014-10-15 |
-| 521 | [3923](../reports/3923.md) | Adding an user email address to the list before confirming. | None | — | 8 | [siddiki](https://hackerone.com/siddiki) | 2014-06-11 |
-| 522 | [842](../reports/842.md) | Autocomplete enabled in Paypal preferences | None | — | 8 | [xtross1](https://hackerone.com/xtross1) | 2015-05-28 |
-| 523 | [263](../reports/263.md) | Report title autocompletion | None | — | 8 | [janpaul123](https://hackerone.com/janpaul123) | 2015-06-08 |
-| 524 | [36211](../reports/36211.md) | Logic Issue with Reputation: Boost Reputation Points | None | — | 8 | [prakharprasad](https://hackerone.com/prakharprasad) | 2015-04-28 |
-| 525 | [283309](../reports/283309.md) | Private Program all members disclosed  | None | — | 8 | [vulnh0lic](https://hackerone.com/vulnh0lic) | 2017-11-16 |
-| 526 | [48416](../reports/48416.md) | Restrict any user from logging into his account. | None | — | 8 | [siddiki](https://hackerone.com/siddiki) | 2015-03-24 |
-| 527 | [4184](../reports/4184.md) | javascript: and mailto: links are allowed on users' profiles | None | — | 8 | [tectonic](https://hackerone.com/tectonic) | 2015-05-13 |
-| 528 | [80118](../reports/80118.md) | Information leakage - Private reports cached by Google  | None | — | 8 | [tisisire](https://hackerone.com/tisisire) | 2018-07-23 |
-| 529 | [2584](../reports/2584.md) | Weird Bug - Ability to see partial of other user's notificat | None | — | 8 | [wcypierre](https://hackerone.com/wcypierre) | 2014-04-19 |
-| 530 | [116951](../reports/116951.md) | Increase number of bugs by sending duplicate of your own val | None | — | 8 | [ashish_r_padelkar](https://hackerone.com/ashish_r_padelkar) | 2016-04-25 |
-| 531 | [18846](../reports/18846.md) | Email changing | None | — | 8 | [djamel-ghorab](https://hackerone.com/djamel-ghorab) | 2014-08-28 |
-| 532 | [97191](../reports/97191.md) | Send AJAX request to external domain | None | — | 7 | [abze](https://hackerone.com/abze) | 2015-11-14 |
-| 533 | [52532](../reports/52532.md) | "learn more here", reward email - domain expired. | None | — | 7 | [smiegles](https://hackerone.com/smiegles) | 2015-03-23 |
-| 534 | [127914](../reports/127914.md) | Deleted name still present via mouseover functionality for u | None | — | 7 | [meals](https://hackerone.com/meals) | 2016-04-21 |
-| 535 | [124620](../reports/124620.md) | External links should use rel="noopener" or use the redirect | None | — | 7 | [lukasreschke](https://hackerone.com/lukasreschke) | 2016-04-05 |
-| 536 | [378209](../reports/378209.md) | Ajouter le même utilisateur que celui déjà inscrit dans les  | None | — | 7 | [rbcafe](https://hackerone.com/rbcafe) | 2018-07-17 |
-| 537 | [3991](../reports/3991.md) | Accepting Invalid characters on email address | None | — | 7 | [siddiki](https://hackerone.com/siddiki) | 2016-04-25 |
-| 538 | [46312](../reports/46312.md) | In markdown, parsing things like @danlec and #46072 after li | None | — | 7 | [danlec](https://hackerone.com/danlec) | 2015-07-04 |
-| 539 | [60429](../reports/60429.md) | Logical Issue (Boosting Reputation points) | None | — | 6 | [coolboss](https://hackerone.com/coolboss) | 2015-07-21 |
-| 540 | [116032](../reports/116032.md) | Private Program Disclosure in /:handle/reports/draft.json en | None | — | 6 | [charfe](https://hackerone.com/charfe) | 2016-02-16 |
-| 541 | [57163](../reports/57163.md) | Open-redirect on hackerone.com | None | — | 6 | [abze](https://hackerone.com/abze) | 2015-04-23 |
-| 542 | [32990](../reports/32990.md) | Enumeration/Guess of Private (Invited) Programs | None | — | 6 | [prakharprasad](https://hackerone.com/prakharprasad) | 2015-05-09 |
-| 543 | [127235](../reports/127235.md) | New hacktivity view discloses report IDs of non-public repor | None | — | 6 | [ayoubfathi_](https://hackerone.com/ayoubfathi_) | 2016-04-26 |
-| 544 | [118663](../reports/118663.md) | Denial of Service any Report | None | — | 6 | [cyberunit](https://hackerone.com/cyberunit) | 2016-03-09 |
-| 545 | [2193](../reports/2193.md) | harvesting attack on user registration | None | — | 6 | [niks](https://hackerone.com/niks) | 2014-05-19 |
-| 546 | [107336](../reports/107336.md) | Team Member(s) associated with a  Group have Read-only permi | None | — | 6 | [dz_samir](https://hackerone.com/dz_samir) | 2016-01-27 |
-| 547 | [99687](../reports/99687.md) | profile cover can also load external URL's  | None | — | 6 | [smiegles](https://hackerone.com/smiegles) | 2015-12-02 |
-| 548 | [127827](../reports/127827.md) | DOS Report  FILE html inside <code> in markdown | None | — | 6 | [pisarenko](https://hackerone.com/pisarenko) | 2016-05-21 |
-| 549 | [66151](../reports/66151.md) | Invitation is not properly cancelled while inviting to bug r | None | — | 6 | [boredengineer21](https://hackerone.com/boredengineer21) | 2015-07-10 |
-| 550 | [10109](../reports/10109.md) | Flooding mailbox of user | None | — | 6 | [dawidczagan](https://hackerone.com/dawidczagan) | 2014-04-30 |
-| 551 | [56742](../reports/56742.md) | SPF whitelist of mandrill leads to email forgery | None | — | 6 | [mikebrooks](https://hackerone.com/mikebrooks) | 2015-06-08 |
-| 552 | [302620](../reports/302620.md) | Partial disclosure of undisclosed programs through <meta> ta | None | — | 6 | [bigbug](https://hackerone.com/bigbug) | 2018-01-11 |
-| 553 | [97948](../reports/97948.md) | Cross-domain AJAX request | None | — | 6 | [bohdansec](https://hackerone.com/bohdansec) | 2015-11-14 |
-| 554 | [108928](../reports/108928.md) | Signals get affected once reports closed as self  | None | — | 6 | [kpr](https://hackerone.com/kpr) | 2016-04-25 |
-| 555 | [49566](../reports/49566.md) | Auto Approval of Invitation to join Team as a Team member | None | — | 6 | [h122-](https://hackerone.com/h122-) | 2015-03-11 |
-| 556 | [6350](../reports/6350.md) | creating titleless and non-closable bugs  | None | — | 6 | [leander](https://hackerone.com/leander) | 2014-04-17 |
-| 557 | [59659](../reports/59659.md) | Reopen Disable Accounts/ Hidden Access After Disable | None | — | 6 | [antrax](https://hackerone.com/antrax) | 2015-06-08 |
-| 558 | [59369](../reports/59369.md) | Making any Report Failed to load | None | — | 6 | [atom](https://hackerone.com/atom) | 2015-05-09 |
-| 559 | [1131887](../reports/1131887.md) | CSV injection in the credentials export | None | — | 6 | [muon4](https://hackerone.com/muon4) | 2021-09-22 |
-| 560 | [46952](../reports/46952.md) | Markdown code block sequence makes report unreadable | None | — | 6 | [danlec](https://hackerone.com/danlec) | 2015-06-29 |
-| 561 | [124889](../reports/124889.md) | Websites opened from reports can change url of report page | None | — | 6 | [cablej](https://hackerone.com/cablej) | 2016-04-21 |
-| 562 | [116189](../reports/116189.md) | Null byte injection  | None | — | 6 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2016-02-23 |
-| 563 | [43280](../reports/43280.md) | HTTPS is not enforced for objects stored by HackerOne on Ama | None | — | 5 | [ank1ta](https://hackerone.com/ank1ta) | 2015-03-08 |
-| 564 | [94336](../reports/94336.md) | Minimum bounty of a private program is visible for users tha | None | — | 5 | [coolboss](https://hackerone.com/coolboss) | 2015-10-21 |
-| 565 | [49357](../reports/49357.md) | Substantially weakened authenticity verification when using  | None | — | 5 | [guido](https://hackerone.com/guido) | 2015-03-12 |
-| 566 | [127175](../reports/127175.md) | HackerOne Important Emails Notification are sent in clear-te | None | — | 5 | [ala_arfaoui](https://hackerone.com/ala_arfaoui) | 2016-05-19 |
-| 567 | [58612](../reports/58612.md) | Homograph attack | None | — | 5 | [abze](https://hackerone.com/abze) | 2015-05-02 |
-| 568 | [44888](../reports/44888.md) | Improper way of validating a program | None | — | 5 | [atom](https://hackerone.com/atom) | 2015-02-04 |
-| 569 | [90367](../reports/90367.md) | Minor Bug: Public un-compiled CSS with original sass, versio | None | — | 5 | [ericr](https://hackerone.com/ericr) | 2015-09-25 |
-| 570 | [66262](../reports/66262.md) | mailto: link injection on https://hackerone.com/directory | None | — | 5 | [ashesh](https://hackerone.com/ashesh) | 2015-06-10 |
-| 571 | [20122](../reports/20122.md) | No option to logout concurrent sessions | None | — | 5 | [ashesh](https://hackerone.com/ashesh) | 2014-07-17 |
-| 572 | [57736](../reports/57736.md) | Missing spf flags for hackerone.com | None | — | 5 | [d1pakda5](https://hackerone.com/d1pakda5) | 2015-04-23 |
-| 573 | [12782](../reports/12782.md) | Spamming any user from Reset Password Function | None | — | 5 | [coolboss](https://hackerone.com/coolboss) | 2016-05-03 |
-| 574 | [63865](../reports/63865.md) | Potential denial of service in hackerone.com/<program>/rewar | None | — | 5 | [ashesh](https://hackerone.com/ashesh) | 2015-06-10 |
-| 575 | [44359](../reports/44359.md) | Add text to the title of the page "Thanks" | None | — | 5 | [bohdansec](https://hackerone.com/bohdansec) | 2016-04-25 |
-| 576 | [111676](../reports/111676.md) | attack in not an authorized user | None | — | 5 | [pisarenko](https://hackerone.com/pisarenko) | 2016-02-16 |
-| 577 | [59372](../reports/59372.md) | Homograph Attack | None | — | 5 | [atom](https://hackerone.com/atom) | 2015-05-09 |
-| 578 | [123278](../reports/123278.md) | Possible XSS | None | — | 5 | [paulos__](https://hackerone.com/paulos__) | 2016-04-21 |
-| 579 | [39139](../reports/39139.md) | URL Crashing browser. {Tested on firefox, Chrome and Safari} | None | — | 5 | [avicoder_](https://hackerone.com/avicoder_) | 2016-05-25 |
-| 580 | [12815](../reports/12815.md) | Improper filtering of classes used in codeblocks in Markdown | None | — | 5 | [markijbema](https://hackerone.com/markijbema) | 2014-07-08 |
-| 581 | [116798](../reports/116798.md) | Private Program Disclosure in /:handle/settings/allow_report | None | — | 5 | [charfee](https://hackerone.com/charfee) | 2016-02-24 |
-| 582 | [62827](../reports/62827.md) | Email Notification should be get while changing Paypal Email | None | — | 5 | [mvcdabra](https://hackerone.com/mvcdabra) | 2015-06-19 |
-| 583 | [6547](../reports/6547.md) | (lack of) smtp transport layer security | None | — | 4 | [leander](https://hackerone.com/leander) | 2015-05-05 |
-| 584 | [118965](../reports/118965.md) | Distinguish EP+Private vs Private programs in HackerOne | None | — | 4 | [nismo](https://hackerone.com/nismo) | 2016-04-25 |
-| 585 | [115205](../reports/115205.md) | Putting link inside link in markdown | None | — | 4 | [pikachu](https://hackerone.com/pikachu) | 2016-04-02 |
-| 586 | [32137](../reports/32137.md) | Content Spoofing via reports | None | — | 4 | [testoid](https://hackerone.com/testoid) | 2016-05-25 |
-| 587 | [124611](../reports/124611.md) | Disclosure of private programs that have an "external" page  | None | — | 4 | [saeedhashem](https://hackerone.com/saeedhashem) | 2016-04-01 |
-| 588 | [3709](../reports/3709.md) | Criptographic Issue: Strisct Transport Security with not goo | None | — | 4 | [simon90](https://hackerone.com/simon90) | 2014-04-22 |
-| 589 | [38232](../reports/38232.md) | Breaking Bugs as team member | None | — | 4 | [melvin](https://hackerone.com/melvin) | 2014-12-09 |
-| 590 | [123170](../reports/123170.md) | Email Address Leak | None | — | 4 | [mikkz](https://hackerone.com/mikkz) | 2016-03-31 |
-| 591 | [27987](../reports/27987.md) | Window Opener Property Bug | None | — | 4 | [prakharprasad](https://hackerone.com/prakharprasad) | 2014-10-28 |
-| 592 | [92607](../reports/92607.md) | Content spoofing on invitations page  | None | — | 4 | [rohan_pagey](https://hackerone.com/rohan_pagey) | 2015-10-21 |
-| 593 | [123743](../reports/123743.md) | Sending emails (via HackerOne) impersonating other users | None | — | 4 | [anshuman_bh](https://hackerone.com/anshuman_bh) | 2016-03-18 |
-| 594 | [50658](../reports/50658.md) | Reflected File Download attack allows attacker to 'upload' e | None | — | 4 | [rickypaipie](https://hackerone.com/rickypaipie) | 2015-04-16 |
-| 595 | [21083](../reports/21083.md) | Account Hijacking (Only rare case scenario) | None | — | 4 | [xtross1](https://hackerone.com/xtross1) | 2014-08-23 |
-| 596 | [17105](../reports/17105.md) | Cache leads to Privacy leaks | None | — | 4 | [ashesh](https://hackerone.com/ashesh) | 2014-07-17 |
-| 597 | [80597](../reports/80597.md) | Number of invited researchers disclosed as part of JSON sear | None | — | 4 | [jessescitech](https://hackerone.com/jessescitech) | 2015-08-05 |
-| 598 | [5946](../reports/5946.md) | Marking notifications as read CSRF bug | None | — | 4 | [redkan](https://hackerone.com/redkan) | 2015-04-28 |
-| 599 | [7929](../reports/7929.md) | Arbitrary file uploads to Amazon WS. | None | — | 4 | [leander](https://hackerone.com/leander) | 2014-04-26 |
-| 600 | [92716](../reports/92716.md) | HackerOne Private Programs users disclosure and de-anonymous | None | — | 4 | [symbiansymoh](https://hackerone.com/symbiansymoh) | 2015-12-08 |
-| 601 | [60402](../reports/60402.md) | Content Spoofing - External Link Warning Page | None | — | 4 | [thsa](https://hackerone.com/thsa) | 2015-05-11 |
-| 602 | [13748](../reports/13748.md) | Potential denial of service in hackerone.com/teams/new | None | — | 3 | [idps](https://hackerone.com/idps) | 2014-06-20 |
-| 603 | [123615](../reports/123615.md) | SECURITY: Referencing  previous Reports attachment_IDs on ne | None | — | 3 | [nismo](https://hackerone.com/nismo) | 2016-04-30 |
-| 604 | [124223](../reports/124223.md) | CSV Injection via the CSV export feature | None | — | 3 | [stewie](https://hackerone.com/stewie) | 2016-04-25 |
-| 605 | [59469](../reports/59469.md) | Fake URL + Additional vectors for homograph attack | None | — | 3 | [abze](https://hackerone.com/abze) | 2015-05-09 |
-| 606 | [97377](../reports/97377.md) | Hackerone impersonation | None | — | 3 | [abhisheksingh](https://hackerone.com/abhisheksingh) | 2015-12-02 |
-| 607 | [67929](../reports/67929.md) | Redirection Page throwing error instead of redirecting to si | None | — | 3 | [mafia](https://hackerone.com/mafia) | 2016-05-25 |
-| 608 | [86067](../reports/86067.md) | Weak HSTS age in support hackerone site | None | — | 3 | [codequick](https://hackerone.com/codequick) | 2015-09-18 |
-| 609 | [63158](../reports/63158.md) | External URL page bypass | None | — | 3 | [danielchatfield](https://hackerone.com/danielchatfield) | 2015-05-28 |
-| 610 | [118684](../reports/118684.md) | Abusing HOF rankings in limited circumstances | None | — | 3 | [ashish_r_padelkar](https://hackerone.com/ashish_r_padelkar) | 2016-04-21 |
-| 611 | [109420](../reports/109420.md) | Requesting unknown file type returns Ruby object w/ address | None | — | 2 | [run](https://hackerone.com/run) | 2016-02-19 |
-| 612 | [118731](../reports/118731.md) | User with Read-Only permissions can edit the SwagAwarded Act | None | — | 2 | [techguynoob](https://hackerone.com/techguynoob) | 2016-04-01 |
-| 613 | [26395](../reports/26395.md) | Notification of previous signed out user leakage. | None | — | 2 | [siddiki](https://hackerone.com/siddiki) | 2014-09-01 |
-| 614 | [275293](../reports/275293.md) | Pending member invitations are not revoked on program name c | None | — | 2 | [ashish_r_padelkar](https://hackerone.com/ashish_r_padelkar) | 2017-11-18 |
-| 615 | [140720](../reports/140720.md) | Denial of service in report view. | None | — | 2 | [apok](https://hackerone.com/apok) | 2016-05-27 |
+| 288 | [3989292](../reports/3989292.md) | Apollo Upload Server Misconfiguration: CVE-2021-39880 Single | Medium | — | 12 | [key8ice](https://hackerone.com/key8ice) | 2026-12-11 |
+| 289 | [2575079](../reports/2575079.md) | Hackers can Invite Collaborators Without 2FA on Programs Req | Medium — CVSS 5.3 | — | 10 | [anish-kosaraju](https://hackerone.com/anish-kosaraju) | 2024-07-11 |
+| 290 | [303299](../reports/303299.md) | Missing Password Confirmation at a Critical Function (Payout | Medium — CVSS 6.8 | — | 10 | [hk755a](https://hackerone.com/hk755a) | 2018-01-10 |
+| 291 | [284143](../reports/284143.md) | Reverse Tabnabbing Vulnerability in Outgoing Links | Medium | — | 3 | [what94](https://hackerone.com/what94) | 2017-11-21 |
+| 292 | [999789](../reports/999789.md) | Getting New Invitations without Leaving Programs | Low — CVSS 3.8 | — | 321 | [ali](https://hackerone.com/ali) | 2020-10-15 |
+| 293 | [792998](../reports/792998.md) | 404-response contains debug-information with all headers | Low | — | 170 | [p4fg](https://hackerone.com/p4fg) | 2020-05-16 |
+| 294 | [536853](../reports/536853.md) | Unreleased CTF Levels are Revealed on /group/user/ID1?user=U | Low — CVSS 2.4 | — | 160 | [spaceraccoon](https://hackerone.com/spaceraccoon) | 2019-04-23 |
+| 295 | [159156](../reports/159156.md) | Hacker.One Subdomain Takeover | Low — CVSS 3.5 | — | 154 | [geekboy](https://hackerone.com/geekboy) | 2016-09-20 |
+| 296 | [381356](../reports/381356.md) | Client-Side Race Condition using Marketo, allows sending use | Low — CVSS 3.1 | — | 152 | [fransrosen](https://hackerone.com/fransrosen) | 2019-04-05 |
+| 297 | [604534](../reports/604534.md) | Race Condition leads to undeletable group member | Low — CVSS 2.4 | — | 150 | [yashrs](https://hackerone.com/yashrs) | 2020-03-20 |
+| 298 | [2530242](../reports/2530242.md) | [ Spot Check ] Team members can edit a user's write-up | Low — CVSS 2.7 | — | 147 | [youstin](https://hackerone.com/youstin) | 2024-06-06 |
+| 299 | [202767](../reports/202767.md) | Subdomain takeover at info.hacker.one | Low — CVSS 3.5 | — | 134 | [ak1t4](https://hackerone.com/ak1t4) | 2017-03-27 |
+| 300 | [549364](../reports/549364.md) | Account recovery text message is sending a wrong domain to u | Low — CVSS 3.8 | — | 117 | [zeesek](https://hackerone.com/zeesek) | 2019-05-31 |
+| 301 | [3378540](../reports/3378540.md) | Lack of Validation in Reward Redemption Allows Unlimited Bur | Low — CVSS 2.1 | — | 113 | [theokeen](https://hackerone.com/theokeen) | 2026-03-18 |
+| 302 | [269230](../reports/269230.md) | Emails of invited collaborators are disclosed in full in pay | Low — CVSS 3.4 | — | 111 | [flashdisk](https://hackerone.com/flashdisk) | 2019-04-09 |
+| 303 | [961841](../reports/961841.md) | Recently added 'Country' field doesn't send email notificati | Low | — | 107 | [bugra](https://hackerone.com/bugra) | 2020-08-25 |
+| 304 | [499030](../reports/499030.md) | DOM Based XSS in www.hackerone.com via PostMessage (bypass o | Low — CVSS 3.1 | — | 105 | [honoki](https://hackerone.com/honoki) | 2019-05-04 |
+| 305 | [861170](../reports/861170.md) | Attacker with an Old account might still be able to DoS ctf. | Low | — | 96 | [iamr0000t](https://hackerone.com/iamr0000t) | 2020-05-25 |
+| 306 | [587910](../reports/587910.md) | Password not checked when disabling 2FA on HackerOne | Low — CVSS 3.4 | — | 92 | [tester1231233](https://hackerone.com/tester1231233) | 2019-06-07 |
+| 307 | [454949](../reports/454949.md) | Race Condition in Flag Submission | Low | — | 91 | [dropper](https://hackerone.com/dropper) | 2019-07-22 |
+| 308 | [2476149](../reports/2476149.md) | Confirmed #2118458: Intentional redirect from www.hackerone. | Low — CVSS 3.0 | — | 90 | [sarthakbhingare015](https://hackerone.com/sarthakbhingare015) | 2024-05-09 |
+| 309 | [1581499](../reports/1581499.md) | HTML Injection in email via Name field | Low — CVSS 3.1 | — | 84 | [hacker1_agent](https://hackerone.com/hacker1_agent) | 2022-09-18 |
+| 310 | [1043372](../reports/1043372.md) | Denial Of Service (Out Of Memory) on Updating Bounty Table [ | Low | — | 83 | [ahmd_halabi](https://hackerone.com/ahmd_halabi) | 2021-02-02 |
+| 311 | [2106708](../reports/2106708.md) | Bypass of #2035332 RXSS at image.hackerone.live via the `url | Low — CVSS 3.9 | — | 80 | [sudi](https://hackerone.com/sudi) | 2023-08-22 |
+| 312 | [2553026](../reports/2553026.md) | Domain highlighting on External link warning is not working  | Low — CVSS 3.5 | — | 80 | [sarthakbhingare015](https://hackerone.com/sarthakbhingare015) | 2025-03-13 |
+| 313 | [724944](../reports/724944.md) | latest_activity_id and latest_activity_at may disclose infor | Low — CVSS 3.4 | — | 79 | [egrep](https://hackerone.com/egrep) | 2019-11-10 |
+| 314 | [2323303](../reports/2323303.md) | Program admins could add verified domains to an organization | Low — CVSS 3.4 | — | 79 | [hillybott](https://hackerone.com/hillybott) | 2024-03-07 |
+| 315 | [209004](../reports/209004.md) | Subdomain takeover #2  at info.hacker.one | Low — CVSS 3.5 | — | 78 | [ak1t4](https://hackerone.com/ak1t4) | 2017-04-28 |
+| 316 | [1918362](../reports/1918362.md) | Any one can view collaborater email address via  path /repor | Low — CVSS 3.8 | — | 78 | [aloneh1_breecher](https://hackerone.com/aloneh1_breecher) | 2023-06-01 |
+| 317 | [262661](../reports/262661.md) | IDOR on HackerOne Feedback Review | Low — CVSS 3.4 | — | 76 | [japz](https://hackerone.com/japz) | 2017-09-02 |
+| 318 | [2632876](../reports/2632876.md) | Access to limited confidential information of private progra | Low — CVSS 3.1 | — | 74 | [sarthakbhingare015](https://hackerone.com/sarthakbhingare015) | 2024-12-24 |
+| 319 | [220445](../reports/220445.md) | Race condition leads to duplicate payouts | Low — CVSS 3.1 | — | 72 | [jigarthakkar39](https://hackerone.com/jigarthakkar39) | 2017-05-23 |
+| 320 | [929361](../reports/929361.md) | Making program preference -> program visibilty feature usles | Low — CVSS 3.8 | — | 70 | [spongebhav](https://hackerone.com/spongebhav) | 2020-10-02 |
+| 321 | [510759](../reports/510759.md) | IDOR in Report CSV export discloses the IDs of Custom Field  | Low — CVSS 3.8 | — | 65 | [jobert](https://hackerone.com/jobert) | 2019-09-06 |
+| 322 | [1129649](../reports/1129649.md) | Hackers can find out the ID of private programs | Low — CVSS 2.6 | — | 64 | [haxta4ok00](https://hackerone.com/haxta4ok00) | 2021-08-24 |
+| 323 | [1039821](../reports/1039821.md) | Second-order SOQL injection through email and campaign name  | Low — CVSS 2.7 | — | 64 | [jobert](https://hackerone.com/jobert) | 2021-06-18 |
+| 324 | [2430179](../reports/2430179.md) | Minor security issue with Hackerone Invitations from sandbox | Low — CVSS 3.8 | — | 63 | [iam_srpk](https://hackerone.com/iam_srpk) | 2024-07-22 |
+| 325 | [2709660](../reports/2709660.md) | Takeover of hackerone.engineering via Medium  | Low — CVSS 3.7 | — | 60 | [raditz](https://hackerone.com/raditz) | 2024-11-14 |
+| 326 | [389600](../reports/389600.md) | TeamProfile exposes partially sensitive information through  | Low — CVSS 3.8 | — | 60 | [0619](https://hackerone.com/0619) | 2018-08-08 |
+| 327 | [1392511](../reports/1392511.md) | HackerOne Staging uses Production data for testing | Low | — | 58 | [tk0](https://hackerone.com/tk0) | 2021-11-05 |
+| 328 | [2228413](../reports/2228413.md) | Private program name disclosure in the invitation mail for a | Low — CVSS 3.8 | — | 58 | [byq](https://hackerone.com/byq) | 2023-12-08 |
+| 329 | [217358](../reports/217358.md) | Subdomain takeover #3 at info.hacker.one | Low — CVSS 3.5 | — | 58 | [ak1t4](https://hackerone.com/ak1t4) | 2017-06-21 |
+| 330 | [278095](../reports/278095.md) | Invalid Host detection at https://hackerone.com/redirect | Low | — | 57 | [shailesh4594](https://hackerone.com/shailesh4594) | 2017-12-03 |
+| 331 | [2000000](../reports/2000000.md) | 2M Reports on HackerOne Celebration! - Ability to bulk-submi | Low — CVSS 3.4 | — | 54 | [nagli](https://hackerone.com/nagli) | 2023-07-11 |
+| 332 | [488985](../reports/488985.md) | Race condition in claiming program credentials  | Low — CVSS 3.4 | — | 52 | [flashdisk](https://hackerone.com/flashdisk) | 2019-05-19 |
+| 333 | [1664920](../reports/1664920.md) | Program managers can see draft reports using Export Reports  | Low — CVSS 3.4 | — | 50 | [alp](https://hackerone.com/alp) | 2023-05-18 |
+| 334 | [1159398](../reports/1159398.md) | New link opening method makes hackerone vulnerable to tabnab | Low | — | 50 | [recon_ninja](https://hackerone.com/recon_ninja) | 2021-07-07 |
+| 335 | [640488](../reports/640488.md) | Total bounties paid amount is disclosed because of redesign  | Low | — | 50 | [asad0x01_](https://hackerone.com/asad0x01_) | 2019-08-02 |
+| 336 | [220002](../reports/220002.md) | Subdomain takeover #4 at info.hacker.one | Low — CVSS 3.5 | — | 50 | [ak1t4](https://hackerone.com/ak1t4) | 2017-06-21 |
+| 337 | [1869613](../reports/1869613.md) | Attachment in published HackerOne report exposure private pr | Low — CVSS 3.8 | — | 48 | [mateuszek](https://hackerone.com/mateuszek) | 2023-06-07 |
+| 338 | [565736](../reports/565736.md) | View HackerOne challenge scope before challenge begins | Low — CVSS 2.7 | — | 48 | [neema](https://hackerone.com/neema) | 2019-07-11 |
+| 339 | [1886143](../reports/1886143.md) | information disclosure of another company bug on video. | Low — CVSS 3.8 | — | 47 | [mundre_07](https://hackerone.com/mundre_07) | 2023-03-12 |
+| 340 | [299403](../reports/299403.md) | Domain spoofing in redirect page using RTLO | Low | — | 47 | [ashish_r_padelkar](https://hackerone.com/ashish_r_padelkar) | 2018-01-30 |
+| 341 | [1103812](../reports/1103812.md) | "Bounty splitting enabled" can discloses if public VDPs are  | Low — CVSS 3.4 | — | 46 | [hundredpercent](https://hackerone.com/hundredpercent) | 2021-03-18 |
+| 342 | [1242680](../reports/1242680.md) | Report Duplicate Detector can match deleted and draft report | Low — CVSS 3.4 | — | 46 | [jobert](https://hackerone.com/jobert) | 2021-06-24 |
+| 343 | [250729](../reports/250729.md) | Content Security Policy not applied to error pages at multip | Low | — | 45 | [brad07](https://hackerone.com/brad07) | 2017-12-12 |
+| 344 | [1088966](../reports/1088966.md) | Ability to invite a new member on Sandbox Program | Low | — | 44 | [ex1st3nc3_](https://hackerone.com/ex1st3nc3_) | 2021-04-05 |
+| 345 | [199779](../reports/199779.md) | Google Analytics could be used as CSP bypass for data exfilt | Low — CVSS 3.7 | — | 44 | [aaron_costello](https://hackerone.com/aaron_costello) | 2017-03-26 |
+| 346 | [220774](../reports/220774.md) | API Last Request Date/Time Not Updating | Low | — | 44 | [yaworsk](https://hackerone.com/yaworsk) | 2019-05-19 |
+| 347 | [171398](../reports/171398.md) | (HackerOne SSO-SAML) Login CSRF, Open Redirect, and Self-XSS | Low | — | 43 | [whhackersbr](https://hackerone.com/whhackersbr) | 2016-10-27 |
+| 348 | [410451](../reports/410451.md) | User login page doesn't implement any form of rate limiting | Low — CVSS 3.0 | — | 42 | [0xspade](https://hackerone.com/0xspade) | 2019-01-04 |
+| 349 | [1138668](../reports/1138668.md) | The possibility of disrupting the normal operation of fronte | Low — CVSS 3.1 | — | 41 | [haxta4ok00](https://hackerone.com/haxta4ok00) | 2021-08-24 |
+| 350 | [397031](../reports/397031.md) | Disclosure of top 10 vulnerability types for programs that h | Low | — | 40 | [tolo7010](https://hackerone.com/tolo7010) | 2018-11-07 |
+| 351 | [1374017](../reports/1374017.md) | HTML injection in email at https://www.hackerone.com/ | Low — CVSS 3.8 | — | 40 | [iamr0000t](https://hackerone.com/iamr0000t) | 2023-05-12 |
+| 352 | [669776](../reports/669776.md) | Disclosure of Program email Title Report when being removed  | Low — CVSS 3.4 | — | 39 | [hisokamorou](https://hackerone.com/hisokamorou) | 2019-09-06 |
+| 353 | [301526](../reports/301526.md) | Invitation token leaks to https://bat.bing.com | Low — CVSS 2.7 | — | 36 | [zuriel](https://hackerone.com/zuriel) | 2018-01-11 |
+| 354 | [1131306](../reports/1131306.md) | User's who are banned from program can still be invited to t | Low — CVSS 3.1 | — | 36 | [muon4](https://hackerone.com/muon4) | 2021-09-22 |
+| 355 | [645264](../reports/645264.md) | Program Email Nofication settings ignored when being added a | Low — CVSS 3.4 | — | 33 | [archangel](https://hackerone.com/archangel) | 2019-08-07 |
+| 356 | [348168](../reports/348168.md) | Timing attack towards endpoints on the web without CSRF  | Low — CVSS 2.9 | — | 33 | [b258ea62bf297b02afa9854](https://hackerone.com/b258ea62bf297b02afa9854) | 2018-12-27 |
+| 357 | [1128701](../reports/1128701.md) | Lack warning label when receiving a letter | Low — CVSS 3.1 | — | 33 | [haxta4ok00](https://hackerone.com/haxta4ok00) | 2021-05-13 |
+| 358 | [663431](../reports/663431.md) | IDOR in Bugs overview enables attacker to determine the date | Low — CVSS 3.8 | — | 33 | [jobert](https://hackerone.com/jobert) | 2019-12-13 |
+| 359 | [237262](../reports/237262.md) | Invitation tokens leak to Google Analytics | Low — CVSS 3.1 | — | 32 | [h33tjev](https://hackerone.com/h33tjev) | 2017-07-16 |
+| 360 | [1130235](../reports/1130235.md) | Hackers can reveal the names of private programs that have a | Low — CVSS 2.6 | — | 32 | [haxta4ok00](https://hackerone.com/haxta4ok00) | 2021-08-24 |
+| 361 | [395518](../reports/395518.md) | Internal usage of AdBlockPlus may expose PoC URLs to unknown | Low — CVSS 3.5 | — | 32 | [dudez](https://hackerone.com/dudez) | 2018-08-17 |
+| 362 | [2569993](../reports/2569993.md) | Reports submitted by a non 2fa setupped user account can be  | Low — CVSS 2.7 | — | 31 | [aloneh1](https://hackerone.com/aloneh1) | 2024-07-11 |
+| 363 | [498845](../reports/498845.md) | A small set of users were assigned someone else's payout pre | Low — CVSS 2.7 | — | 30 | [jobert](https://hackerone.com/jobert) | 2019-02-20 |
+| 364 | [816143](../reports/816143.md) | A team member of the program with Report rights can ban the  | Low | — | 30 | [haxta4ok00](https://hackerone.com/haxta4ok00) | 2020-05-15 |
+| 365 | [818848](../reports/818848.md) | Read-only team members can read all properties of webhooks | Low | — | 30 | [bencode](https://hackerone.com/bencode) | 2020-04-29 |
+| 366 | [1264725](../reports/1264725.md) | Information disclosure - Feedback is accessible on Public pr | Low | — | 30 | [brdoors3](https://hackerone.com/brdoors3) | 2021-08-03 |
+| 367 | [334253](../reports/334253.md) | CSRF at [Apply to this program] that lead to submit your req | Low — CVSS 3.4 | — | 30 | [modam3r5](https://hackerone.com/modam3r5) | 2018-07-05 |
+| 368 | [981036](../reports/981036.md) | Hacker can bypass minimum bounty amount restrictions in "inv | Low | — | 29 | [frozensolid](https://hackerone.com/frozensolid) | 2021-09-20 |
+| 369 | [1139528](../reports/1139528.md) | Editing Pentest Summary Report Answers After Submitting Them | Low — CVSS 3.1 | — | 29 | [whhackersbr](https://hackerone.com/whhackersbr) | 2021-05-06 |
+| 370 | [1386277](../reports/1386277.md) | Attachment references in markdown don't warn before download | Low | — | 29 | [iamr0000t](https://hackerone.com/iamr0000t) | 2022-02-25 |
+| 371 | [207266](../reports/207266.md) | Information leakage via CSV when content is valid JavaScript | Low | — | 29 | [mikkocarreon](https://hackerone.com/mikkocarreon) | 2017-05-23 |
+| 372 | [488643](../reports/488643.md) | Disclosure of h1 challenges name through the calendar | Low — CVSS 3.8 | — | 29 | [rijalrojan](https://hackerone.com/rijalrojan) | 2019-01-30 |
+| 373 | [196358](../reports/196358.md) | Report redaction doesn't apply to report title update activi | Low | — | 27 | [b21cbe5e1e1a9be6a2b9da3](https://hackerone.com/b21cbe5e1e1a9be6a2b9da3) | 2017-02-25 |
+| 374 | [448078](../reports/448078.md) | A user can request a report to be retested even though the p | Low — CVSS 3.8 | — | 27 | [0xelement](https://hackerone.com/0xelement) | 2018-12-27 |
+| 375 | [888930](../reports/888930.md) | SAML Response Reuse on hackerone.com/users/saml/auth | Low | — | 25 | [samtink](https://hackerone.com/samtink) | 2020-07-24 |
+| 376 | [270993](../reports/270993.md) | resolved bugs in a program are public despite the program se | Low | — | 25 | [flashdisk](https://hackerone.com/flashdisk) | 2017-10-13 |
+| 377 | [493484](../reports/493484.md) | report id is exposed for undisclosed reports in Hacktivity | Low | — | 24 | [0619](https://hackerone.com/0619) | 2019-02-16 |
+| 378 | [608656](../reports/608656.md) | Disabled account can still use GraphQL endpoint | Low — CVSS 2.9 | — | 24 | [tolo7010](https://hackerone.com/tolo7010) | 2020-03-12 |
+| 379 | [406587](../reports/406587.md) | Self DOM-Based XSS in www.hackerone.com | Low | — | 23 | [adac95](https://hackerone.com/adac95) | 2018-11-08 |
+| 380 | [826176](../reports/826176.md) | program_analytics_benchmarks query shows information not vis | Low | — | 22 | [0619](https://hackerone.com/0619) | 2020-03-27 |
+| 381 | [808975](../reports/808975.md) | Rounding errors on rewarding a bounty leads to bypassing the | Low — CVSS 3.5 | — | 22 | [haxta4ok00](https://hackerone.com/haxta4ok00) | 2020-05-15 |
+| 382 | [1874260](../reports/1874260.md) | HTML injection that may lead to XSS on HackerOne.com through | Low — CVSS 3.7 | — | 21 | [jobert](https://hackerone.com/jobert) | 2023-02-14 |
+| 383 | [955286](../reports/955286.md) | Graphql: Sorting the reports by jira_status field resulted t | Low — CVSS 3.8 | — | 20 | [0619](https://hackerone.com/0619) | 2020-08-27 |
+| 384 | [143975](../reports/143975.md) | Homograph attack in escalate report | Low — CVSS 3.5 | — | 20 | [user_name2023](https://hackerone.com/user_name2023) | 2019-04-19 |
+| 385 | [1131473](../reports/1131473.md) | CSRF allows to test email forwarding | Low — CVSS 3.1 | — | 19 | [muon4](https://hackerone.com/muon4) | 2021-05-13 |
+| 386 | [178345](../reports/178345.md) | Limited Open redirection using SSO-SAML | Low | — | 18 | [shailesh4594](https://hackerone.com/shailesh4594) | 2017-03-26 |
+| 387 | [1132171](../reports/1132171.md) | Race condition allows to send multiple times feedback for th | Low — CVSS 2.7 | — | 17 | [muon4](https://hackerone.com/muon4) | 2021-09-22 |
+| 388 | [129773](../reports/129773.md) | Previous attachments can be referenced when creating a new r | Low — CVSS 3.1 | — | 17 | [kusl](https://hackerone.com/kusl) | 2019-04-12 |
+| 389 | [1127455](../reports/1127455.md) | Hackers can reveal the names of private programs that have a | Low — CVSS 2.6 | — | 16 | [haxta4ok00](https://hackerone.com/haxta4ok00) | 2021-08-24 |
+| 390 | [1139541](../reports/1139541.md) | Enumerating HackerOne Pentests | Low — CVSS 3.7 | — | 16 | [whhackersbr](https://hackerone.com/whhackersbr) | 2021-08-25 |
+| 391 | [1256371](../reports/1256371.md) | PII data Leakage through hackerone reports  | Low — CVSS 2.7 | — | 16 | [iamr0000t](https://hackerone.com/iamr0000t) | 2021-08-09 |
+| 392 | [511779](../reports/511779.md) | Moving a report to a different program doesn't reassign the  | Low — CVSS 3.4 | — | 15 | [jobert](https://hackerone.com/jobert) | 2019-04-25 |
+| 393 | [118582](../reports/118582.md) | CSV Injection at the CSV export feature | Low — CVSS 2.0 | — | 14 | [niemand_sec](https://hackerone.com/niemand_sec) | 2019-04-08 |
+| 394 | [174449](../reports/174449.md) | Researcher gets email updates on a private program after he/ | Low — CVSS 3.5 | — | 14 | [sasi2103](https://hackerone.com/sasi2103) | 2016-11-21 |
+| 395 | [813300](../reports/813300.md) | Changes to data in a CVE request after draft via GraphQL que | Low — CVSS 2.6 | — | 14 | [haxta4ok00](https://hackerone.com/haxta4ok00) | 2020-05-15 |
+| 396 | [1139520](../reports/1139520.md) | Bypassing the External Link Warning | Low — CVSS 3.1 | — | 14 | [whhackersbr](https://hackerone.com/whhackersbr) | 2021-05-07 |
+| 397 | [209917](../reports/209917.md) | javascript: and mailto: links are allowed in JIRA integratio | Low — CVSS 3.5 | — | 12 | [jamesclyde](https://hackerone.com/jamesclyde) | 2017-04-10 |
+| 398 | [1133536](../reports/1133536.md) | Temporary banned user (from platform) is able to make submis | Low — CVSS 3.1 | — | 12 | [muon4](https://hackerone.com/muon4) | 2021-09-22 |
+| 399 | [174470](../reports/174470.md) | Possible CSRF during external programs | Low | — | 12 | [malcolmx](https://hackerone.com/malcolmx) | 2016-10-18 |
+| 400 | [307424](../reports/307424.md) | While adding a payment method - Notification email not sent  | Low | — | 10 | [us111](https://hackerone.com/us111) | 2018-01-23 |
+| 401 | [177484](../reports/177484.md) | Information disclosure via policy update notifications after | Low — CVSS 3.5 | — | 9 | [staytuned](https://hackerone.com/staytuned) | 2016-10-29 |
+| 402 | [350432](../reports/350432.md) | Information disclosure | Low — CVSS 2.9 | — | 8 | [b258ea62bf297b02afa9854](https://hackerone.com/b258ea62bf297b02afa9854) | 2018-12-27 |
+| 403 | [325594](../reports/325594.md) | Leakage badges on disabled user | Low | — | 8 | [e333jsjs7se](https://hackerone.com/e333jsjs7se) | 2018-03-15 |
+| 404 | [296706](../reports/296706.md) | Open redirect deceive in hackerone.com via another open redi | Low | — | 7 | [abidbaseer](https://hackerone.com/abidbaseer) | 2017-12-13 |
+| 405 | [808755](../reports/808755.md) | Mismatch between frontend and backend validation via `ban_re | Low — CVSS 3.5 | — | 7 | [haxta4ok00](https://hackerone.com/haxta4ok00) | 2020-05-15 |
+| 406 | [313075](../reports/313075.md) | Information Disclosure which violate program privacy | Low | — | 5 | [eqbang](https://hackerone.com/eqbang) | 2018-02-20 |
+| 407 | [311449](../reports/311449.md) | Reputation gain split by company can be used to track the ex | Low | — | 4 | [aidantwoods](https://hackerone.com/aidantwoods) | 2018-02-02 |
+| 408 | [279914](../reports/279914.md) | Issue with password change in Disabled Account | Low | — | 4 | [0xm1racle](https://hackerone.com/0xm1racle) | 2017-11-16 |
+| 409 | [228648](../reports/228648.md) | WannaCrypt “Killswitch” | None | — | 808 | [malwaretech](https://hackerone.com/malwaretech) | 2017-05-13 |
+| 410 | [762510](../reports/762510.md) | How the Bug stole hacking | None | — | 470 | [archangel](https://hackerone.com/archangel) | 2019-12-20 |
+| 411 | [1220747](../reports/1220747.md) | HackerOne making payments in USDC (Coinbase stable coin) | None | — | 201 | [arl_rose](https://hackerone.com/arl_rose) | 2021-06-17 |
+| 412 | [1007689](../reports/1007689.md) | 2020-10-09 Credential Stuffing Attack | None | — | 195 | [jobert](https://hackerone.com/jobert) | 2020-10-13 |
+| 413 | [127844](../reports/127844.md) | Web Authentication Endpoint Credentials Brute-Force Vulnerab | None | — | 160 | [arneswinnen](https://hackerone.com/arneswinnen) | 2016-06-23 |
+| 414 | [207042](../reports/207042.md) | Stealing contact form data on www.hackerone.com using Market | None | — | 152 | [fransrosen](https://hackerone.com/fransrosen) | 2017-08-29 |
+| 415 | [271506](../reports/271506.md) | Banned researcher gets email updates on a private program. | None | — | 139 | [fixit](https://hackerone.com/fixit) | 2019-05-18 |
+| 416 | [146845](../reports/146845.md) | Race Conditions in Popular reports feature. | None | — | 124 | [shmoo](https://hackerone.com/shmoo) | 2016-08-03 |
+| 417 | [2285198](../reports/2285198.md) | How the Arch Angel stole Live Events | None | — | 97 | [archangel](https://hackerone.com/archangel) | 2023-12-15 |
+| 418 | [2263294](../reports/2263294.md) | Cloud Computer Hackerone Triager can be Accessible for every | None | — | 91 | [lu3ky-13](https://hackerone.com/lu3ky-13) | 2024-05-10 |
+| 419 | [995995](../reports/995995.md) | Blind Stored XSS in HackerOne's Sal 4.1.4.2149 (sal.████.com | None | — | 84 | [nahamsec](https://hackerone.com/nahamsec) | 2020-11-09 |
+| 420 | [170310](../reports/170310.md) | Bypass rate limiting on /users/password (possibly site-wide  | None | — | 75 | [zseano](https://hackerone.com/zseano) | 2016-12-08 |
+| 421 | [298265](../reports/298265.md) | HTTP Parameter Pollution using semicolons in iframe element  | None | — | 65 | [kapytein](https://hackerone.com/kapytein) | 2018-03-13 |
+| 422 | [2370955](../reports/2370955.md) | LLM03: Training Data Poisoning via ASCII decoding  | None | — | 62 | [hacktus](https://hackerone.com/hacktus) | 2024-05-28 |
+| 423 | [378122](../reports/378122.md) | HackerOne customer submitted sensitive link to VirusTotal, e | None | — | 60 | [user_name2023](https://hackerone.com/user_name2023) | 2018-07-26 |
+| 424 | [1028332](../reports/1028332.md) | Stored XSS on https://events.hackerone.com | None | — | 58 | [nagli](https://hackerone.com/nagli) | 2021-03-26 |
+| 425 | [2082680](../reports/2082680.md) | Register & create a ticket as somebody else on HackerOne Sup | None | — | 56 | [slothzap](https://hackerone.com/slothzap) | 2023-07-31 |
+| 426 | [1028345](../reports/1028345.md) | Open Redirect on http://events.hackerone.com/redirect?url=ht | None | — | 54 | [nagli](https://hackerone.com/nagli) | 2021-03-26 |
+| 427 | [320376](../reports/320376.md) | Open Redirection in index.php page | None | — | 53 | [prashantkumar96](https://hackerone.com/prashantkumar96) | 2018-03-07 |
+| 428 | [120](../reports/120.md) | Missing SPF for hackerone.com | None | — | 48 | [defensis](https://hackerone.com/defensis) | 2014-01-09 |
+| 429 | [280](../reports/280.md) | Real impersonation | None | — | 48 | [janpaul123](https://hackerone.com/janpaul123) | 2013-11-30 |
+| 430 | [2134874](../reports/2134874.md) | Hackers two email disclosed on  submission at hackerone hact | None | — | 43 | [inscryption](https://hackerone.com/inscryption) | 2023-10-18 |
+| 431 | [713](../reports/713.md) | Upload profile photo from URL | None | — | 43 | [zurke](https://hackerone.com/zurke) | 2014-02-15 |
+| 432 | [128088](../reports/128088.md) | AWS S3 bucket writeable for authenticated aws users | None | — | 41 | [yaworsk](https://hackerone.com/yaworsk) | 2016-04-05 |
+| 433 | [347937](../reports/347937.md) | Team object in GraphQL that have a published external progra | None | — | 39 | [nismo](https://hackerone.com/nismo) | 2018-07-04 |
+| 434 | [439075](../reports/439075.md) | Open redirect vulnerability in index.php | None | — | 39 | [yoyobabaji](https://hackerone.com/yoyobabaji) | 2019-02-03 |
+| 435 | [301862](../reports/301862.md) | Path traversal leading to limited CSRF on GET requests on tw | None | — | 39 | [kapytein](https://hackerone.com/kapytein) | 2019-04-05 |
+| 436 | [321](../reports/321.md) | CSP not consistently applied | None | — | 34 | [janpaul123](https://hackerone.com/janpaul123) | 2013-11-30 |
+| 437 | [284](../reports/284.md) | Broken Authentication and session management OWASP A2 | None | — | 34 | [anandpingsafe](https://hackerone.com/anandpingsafe) | 2014-01-09 |
+| 438 | [562417](../reports/562417.md) | Open Redirection in [https://www.hackerone.com/index.php] | None | — | 33 | [something_new](https://hackerone.com/something_new) | 2019-05-08 |
+| 439 | [1028396](../reports/1028396.md) | Reflected XSS and possible SSRF/XXE on https://events.hacker | None | — | 32 | [nagli](https://hackerone.com/nagli) | 2021-03-26 |
+| 440 | [135072](../reports/135072.md) | RCE in profile picture upload | None | — | 32 | [c666a323be94d57](https://hackerone.com/c666a323be94d57) | 2016-06-08 |
+| 441 | [287245](../reports/287245.md) | Blind SSRF in "Integrations" by abusing a bug in Ruby's nati | None | — | 30 | [edoverflow](https://hackerone.com/edoverflow) | 2017-11-09 |
+| 442 | [158186](../reports/158186.md) | Non-secure requests are not automatically upgraded to HTTPS | None | — | 30 | [koenrh](https://hackerone.com/koenrh) | 2016-08-19 |
+| 443 | [2001913](../reports/2001913.md) | Create miscellaneous support ticket on anyone's account thro | None | — | 29 | [sayaanalam](https://hackerone.com/sayaanalam) | 2023-08-11 |
+| 444 | [575](../reports/575.md) | Email spoofing  | None | — | 27 | [introvertmac](https://hackerone.com/introvertmac) | 2015-05-28 |
+| 445 | [2543342](../reports/2543342.md) | Bypassing Two-Factor Authentication via Account Deactivation | None | — | 27 | [011alsanosi](https://hackerone.com/011alsanosi) | 2024-07-11 |
+| 446 | [111968](../reports/111968.md) | Interstitial redirect bypass / open redirect in https://hack | None | — | 26 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2016-02-24 |
+| 447 | [350964](../reports/350964.md) | User object in GraphQL exposes number of trial reports for E | None | — | 24 | [ashish_r_padelkar](https://hackerone.com/ashish_r_padelkar) | 2018-06-27 |
+| 448 | [2463069](../reports/2463069.md) | 2fa can't be activated on app.pullrequest.com | None | — | 24 | [iam_srpk](https://hackerone.com/iam_srpk) | 2024-07-11 |
+| 449 | [547](../reports/547.md) | CSRF login | None | — | 24 | [andrisatteka](https://hackerone.com/andrisatteka) | 2014-01-13 |
+| 450 | [2429](../reports/2429.md) | Hackerone Email Addresses Enumeration | None | — | 24 | [cliantech](https://hackerone.com/cliantech) | 2016-06-17 |
+| 451 | [167828](../reports/167828.md) | Ability to enumerate private programs using SAML | None | — | 24 | [ayoubfathi_](https://hackerone.com/ayoubfathi_) | 2016-09-14 |
+| 452 | [108056](../reports/108056.md) | HackerOne is still prone to Internet Explorer UXSS | None | — | 23 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2017-04-19 |
+| 453 | [148050](../reports/148050.md) | Know undisclosed Bounty Amount when Bounty Statistics are en | None | — | 23 | [vijay_kumar](https://hackerone.com/vijay_kumar) | 2016-09-02 |
+| 454 | [291531](../reports/291531.md) | Introspection query leaks sensitive graphql system informati | None | — | 22 | [zuriel](https://hackerone.com/zuriel) | 2017-11-22 |
+| 455 | [110](../reports/110.md) | Login page password-guessing attack | None | — | 22 | [gazly](https://hackerone.com/gazly) | 2014-01-16 |
+| 456 | [1128358](../reports/1128358.md) | Used email confirmation link reveals the email address which | None | — | 21 | [muon4](https://hackerone.com/muon4) | 2021-09-22 |
+| 457 | [2528919](../reports/2528919.md) | 2FA requirement bypass when claiming bounty  | None | — | 21 | [raymatp](https://hackerone.com/raymatp) | 2024-07-11 |
+| 458 | [217058](../reports/217058.md) | CRLF injection in info.hacker.one | None | — | 21 | [thalaivarsubu](https://hackerone.com/thalaivarsubu) | 2017-05-03 |
+| 459 | [163381](../reports/163381.md) | Session  hijacking attack | None | — | 20 | [haxta4ok00](https://hackerone.com/haxta4ok00) | 2019-12-06 |
+| 460 | [761](../reports/761.md) | Enumeration of users | None | — | 20 | [dawidczagan](https://hackerone.com/dawidczagan) | 2014-10-03 |
+| 461 | [208407](../reports/208407.md) | Able to create basic user account via Google login on Hacker | None | — | 20 | [ishahriyar](https://hackerone.com/ishahriyar) | 2017-04-25 |
+| 462 | [288950](../reports/288950.md) | Additional bypass allows SSRF for internal netblocks | None | — | 20 | [edoverflow](https://hackerone.com/edoverflow) | 2017-11-16 |
+| 463 | [2068830](../reports/2068830.md) | HackerOne Support System Doesn't Require Any Authentication  | None | — | 20 | [rafsanzami](https://hackerone.com/rafsanzami) | 2023-08-11 |
+| 464 | [129992](../reports/129992.md) | Missing Certificate Authority Authorization rule | None | — | 20 | [ericlaw](https://hackerone.com/ericlaw) | 2017-08-17 |
+| 465 | [1509](../reports/1509.md) | DNS Misconfiguration | None | — | 19 | [defensis](https://hackerone.com/defensis) | 2014-02-15 |
+| 466 | [225754](../reports/225754.md) | Insecure SHA1withRSA in b5s.hackerone-ext-content.com and a4 | None | — | 19 | [evanricafort](https://hackerone.com/evanricafort) | 2017-06-21 |
+| 467 | [148517](../reports/148517.md) | Possible CSRF during joining report as participant  | None | — | 18 | [eh0x01](https://hackerone.com/eh0x01) | 2016-07-12 |
+| 468 | [2109382](../reports/2109382.md) | Support Tickets can be created on behalf of other users usin | None | — | 18 | [as_patro](https://hackerone.com/as_patro) | 2023-09-08 |
+| 469 | [357576](../reports/357576.md) | Exposing hackerone users personally identifiable information | None | — | 18 | [japz](https://hackerone.com/japz) | 2018-06-07 |
+| 470 | [161947](../reports/161947.md) | Lack of length validation on user address attribute | None | — | 18 | [rohitdua](https://hackerone.com/rohitdua) | 2019-04-11 |
+| 471 | [112935](../reports/112935.md) | Unintended HTML inclusion as a result of https://hackerone.c | None | — | 18 | [yaworsk](https://hackerone.com/yaworsk) | 2016-02-24 |
+| 472 | [97292](../reports/97292.md) | HTTP header injection in info.hackerone.com allows setting c | None | — | 18 | [harisec](https://hackerone.com/harisec) | 2015-12-02 |
+| 473 | [105887](../reports/105887.md) | Know whether private program for company exist or not | None | — | 18 | [ashish_r_padelkar](https://hackerone.com/ashish_r_padelkar) | 2016-01-15 |
+| 474 | [225833](../reports/225833.md) | www.hackerone.com website CSP "script-src" includes "unsafe- | None | — | 17 | [rootkid](https://hackerone.com/rootkid) | 2017-05-23 |
+| 475 | [33935](../reports/33935.md) | File Name Enumeration  | None | — | 17 | [nahamsec](https://hackerone.com/nahamsec) | 2014-11-17 |
+| 476 | [283361](../reports/283361.md) | Private partial disclosure of h1 infrastructure  | None | — | 17 | [exadmin](https://hackerone.com/exadmin) | 2017-11-03 |
+| 477 | [59375](../reports/59375.md) | Homograph attack | None | — | 17 | [filedescriptor](https://hackerone.com/filedescriptor) | 2015-05-09 |
+| 478 | [218705](../reports/218705.md) | Example HackerOne security@ forward domain is not registered | None | — | 17 | [intidc](https://hackerone.com/intidc) | 2017-04-10 |
+| 479 | [410245](../reports/410245.md) | Missing Certificate Authority Authorization rule | None | — | 17 | [theendisnear](https://hackerone.com/theendisnear) | 2019-04-11 |
+| 480 | [163131](../reports/163131.md) | Users contents on AWS  is cacheable  | None | — | 16 | [abdullah](https://hackerone.com/abdullah) | 2016-09-06 |
+| 481 | [17512](../reports/17512.md) | Account takeover | None | — | 16 | [coolboss](https://hackerone.com/coolboss) | 2014-07-17 |
+| 482 | [144129](../reports/144129.md) | Old titles are not hidden in reports with limited disclosure | None | — | 16 | [jthetechguy](https://hackerone.com/jthetechguy) | 2016-06-21 |
+| 483 | [159890](../reports/159890.md) | Ability to monitor reports' submission in real time | None | — | 16 | [saeedhashem](https://hackerone.com/saeedhashem) | 2016-08-17 |
+| 484 | [350739](../reports/350739.md) | Lack of cross-origin request blocking allows leaking of sens | None | — | 15 | [herrera](https://hackerone.com/herrera) | 2018-06-07 |
+| 485 | [141629](../reports/141629.md) | Able to remove the admin access of my program | None | — | 15 | [pardeepbattu02](https://hackerone.com/pardeepbattu02) | 2016-07-06 |
+| 486 | [546](../reports/546.md) | Logical issues with account settings | None | — | 15 | [introvertmac](https://hackerone.com/introvertmac) | 2015-05-28 |
+| 487 | [111868](../reports/111868.md) | Report title and issue information prepopulated  | None | — | 15 | [yaworsk](https://hackerone.com/yaworsk) | 2016-07-15 |
+| 488 | [275](../reports/275.md) | Flawed account creation process allows registration of usern | None | — | 15 | [robots-txt](https://hackerone.com/robots-txt) | 2015-06-08 |
+| 489 | [35237](../reports/35237.md) | Gain reputation by creating a duplicate of an existing repor | None | — | 14 | [huzaifa_jawaid](https://hackerone.com/huzaifa_jawaid) | 2015-08-14 |
+| 490 | [288](../reports/288.md) | Session Management | None | — | 14 | [javidhussain21](https://hackerone.com/javidhussain21) | 2014-04-19 |
+| 491 | [15785](../reports/15785.md) | Session not invalidated after password reset | None | — | 14 | [guido](https://hackerone.com/guido) | 2014-06-10 |
+| 492 | [3227](../reports/3227.md) | Control Characters Not Stripped From Username on Signup | None | — | 14 | [wkcaj](https://hackerone.com/wkcaj) | 2014-03-11 |
+| 493 | [119354](../reports/119354.md) | Race Conditions Exist When Accepting Invitations | None | — | 14 | [yaworsk](https://hackerone.com/yaworsk) | 2016-04-26 |
+| 494 | [137503](../reports/137503.md) | Inadequate access controls in "Vote" functionality??? | None | — | 14 | [apok](https://hackerone.com/apok) | 2016-05-12 |
+| 495 | [17383](../reports/17383.md) | Category- Broken Authentication and Session Management (lead | None | — | 14 | [anandpingsafe](https://hackerone.com/anandpingsafe) | 2014-07-26 |
+| 496 | [173175](../reports/173175.md) | Obtain the username & the uid of the one doing the S3 sync o | None | — | 14 | [rbcafe](https://hackerone.com/rbcafe) | 2016-10-03 |
+| 497 | [157750](../reports/157750.md) | Missing rate limit on critical user actions e.g. reset passw | None | — | 14 | [rohitdua](https://hackerone.com/rohitdua) | 2019-04-11 |
+| 498 | [72785](../reports/72785.md) | CSV Injection with the CVS export feature | None | — | 13 | [appsec3](https://hackerone.com/appsec3) | 2015-09-21 |
+| 499 | [159512](../reports/159512.md) | Requesting Mediation possible on reports that are too old fo | None | — | 13 | [troubleshooter](https://hackerone.com/troubleshooter) | 2016-08-17 |
+| 500 | [2221](../reports/2221.md) | CSS leaks SCSS debug info | None | — | 13 | [guido](https://hackerone.com/guido) | 2014-02-28 |
+| 501 | [459634](../reports/459634.md) | GitHub users outside of HackerOne organization can create an | None | — | 12 | [mik317](https://hackerone.com/mik317) | 2018-12-12 |
+| 502 | [106305](../reports/106305.md) | Improve signals in reputation | None | — | 12 | [ashish_r_padelkar](https://hackerone.com/ashish_r_padelkar) | 2016-01-07 |
+| 503 | [133322](../reports/133322.md) | Manipulate report timeline activity by using null byte. | None | — | 12 | [siddiki](https://hackerone.com/siddiki) | 2016-07-01 |
+| 504 | [123572](../reports/123572.md) | Unauthorized Team members viewing | None | — | 12 | [temmyscript](https://hackerone.com/temmyscript) | 2016-07-02 |
+| 505 | [345](../reports/345.md) | Privilege escalation..., or not?! | None | — | 11 | [tomvg](https://hackerone.com/tomvg) | 2015-06-08 |
+| 506 | [298](../reports/298.md) | RTL override symbol not stripped from file names | None | — | 11 | [mathias](https://hackerone.com/mathias) | 2015-05-28 |
+| 507 | [439174](../reports/439174.md) | Verbose PHP error messages exposed on a blog article | None | — | 11 | [corb3nik](https://hackerone.com/corb3nik) | 2019-04-10 |
+| 508 | [39658](../reports/39658.md) | Reflected File Download | None | — | 10 | [0xbastion](https://hackerone.com/0xbastion) | 2016-04-25 |
+| 509 | [1093](../reports/1093.md) | LinkedIN URL should be HTTPS | None | — | 10 | [teo](https://hackerone.com/teo) | 2016-05-18 |
+| 510 | [19640](../reports/19640.md) | Session Hijacking attack (Different Scenario) | None | — | 10 | [shahmeer-amir](https://hackerone.com/shahmeer-amir) | 2014-07-17 |
+| 511 | [111192](../reports/111192.md) | CSV Injection via the CSV export feature | None | — | 10 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2016-02-16 |
+| 512 | [149435](../reports/149435.md) | Reward Money Leakage | None | — | 10 | [xsserboiii](https://hackerone.com/xsserboiii) | 2016-08-09 |
+| 513 | [9479](../reports/9479.md) | Anti-MIME-Sniffing header X-Content-Type-Options header has  | None | — | 9 | [uname](https://hackerone.com/uname) | 2015-04-28 |
+| 514 | [283847](../reports/283847.md) | GraphQL sessions aren't immediately invalidated when user pa | None | — | 9 | [bigbug](https://hackerone.com/bigbug) | 2017-11-30 |
+| 515 | [132057](../reports/132057.md) | Reputation Manipulation (Theoretical) | None | — | 9 | [paulos__](https://hackerone.com/paulos__) | 2016-04-19 |
+| 516 | [116029](../reports/116029.md) | Private program activity timeline information disclosure | None | — | 9 | [charfe](https://hackerone.com/charfe) | 2016-03-16 |
+| 517 | [280770](../reports/280770.md) | Search query text, including from potentially undisclosed re | None | — | 9 | [holvonix-advay](https://hackerone.com/holvonix-advay) | 2017-11-01 |
+| 518 | [29185](../reports/29185.md) | "early preview" programs disclosure | None | — | 9 | [d4d1a179c0f3](https://hackerone.com/d4d1a179c0f3) | 2015-01-21 |
+| 519 | [54034](../reports/54034.md) | Reflected Filename Download | None | — | 9 | [dsopas](https://hackerone.com/dsopas) | 2016-04-25 |
+| 520 | [157699](../reports/157699.md) | Disclosure of external users invited to a specific report | None | — | 9 | [kirils](https://hackerone.com/kirils) | 2016-09-01 |
+| 521 | [31383](../reports/31383.md) | Ability to see common response titles of other teams (limite | None | — | 8 | [prakharprasad](https://hackerone.com/prakharprasad) | 2014-10-15 |
+| 522 | [3923](../reports/3923.md) | Adding an user email address to the list before confirming. | None | — | 8 | [siddiki](https://hackerone.com/siddiki) | 2014-06-11 |
+| 523 | [842](../reports/842.md) | Autocomplete enabled in Paypal preferences | None | — | 8 | [xtross1](https://hackerone.com/xtross1) | 2015-05-28 |
+| 524 | [263](../reports/263.md) | Report title autocompletion | None | — | 8 | [janpaul123](https://hackerone.com/janpaul123) | 2015-06-08 |
+| 525 | [36211](../reports/36211.md) | Logic Issue with Reputation: Boost Reputation Points | None | — | 8 | [prakharprasad](https://hackerone.com/prakharprasad) | 2015-04-28 |
+| 526 | [283309](../reports/283309.md) | Private Program all members disclosed  | None | — | 8 | [vulnh0lic](https://hackerone.com/vulnh0lic) | 2017-11-16 |
+| 527 | [48416](../reports/48416.md) | Restrict any user from logging into his account. | None | — | 8 | [siddiki](https://hackerone.com/siddiki) | 2015-03-24 |
+| 528 | [4184](../reports/4184.md) | javascript: and mailto: links are allowed on users' profiles | None | — | 8 | [tectonic](https://hackerone.com/tectonic) | 2015-05-13 |
+| 529 | [80118](../reports/80118.md) | Information leakage - Private reports cached by Google  | None | — | 8 | [tisisire](https://hackerone.com/tisisire) | 2018-07-23 |
+| 530 | [2584](../reports/2584.md) | Weird Bug - Ability to see partial of other user's notificat | None | — | 8 | [wcypierre](https://hackerone.com/wcypierre) | 2014-04-19 |
+| 531 | [116951](../reports/116951.md) | Increase number of bugs by sending duplicate of your own val | None | — | 8 | [ashish_r_padelkar](https://hackerone.com/ashish_r_padelkar) | 2016-04-25 |
+| 532 | [18846](../reports/18846.md) | Email changing | None | — | 8 | [djamel-ghorab](https://hackerone.com/djamel-ghorab) | 2014-08-28 |
+| 533 | [97191](../reports/97191.md) | Send AJAX request to external domain | None | — | 7 | [abze](https://hackerone.com/abze) | 2015-11-14 |
+| 534 | [52532](../reports/52532.md) | "learn more here", reward email - domain expired. | None | — | 7 | [smiegles](https://hackerone.com/smiegles) | 2015-03-23 |
+| 535 | [127914](../reports/127914.md) | Deleted name still present via mouseover functionality for u | None | — | 7 | [meals](https://hackerone.com/meals) | 2016-04-21 |
+| 536 | [124620](../reports/124620.md) | External links should use rel="noopener" or use the redirect | None | — | 7 | [lukasreschke](https://hackerone.com/lukasreschke) | 2016-04-05 |
+| 537 | [378209](../reports/378209.md) | Ajouter le même utilisateur que celui déjà inscrit dans les  | None | — | 7 | [rbcafe](https://hackerone.com/rbcafe) | 2018-07-17 |
+| 538 | [3991](../reports/3991.md) | Accepting Invalid characters on email address | None | — | 7 | [siddiki](https://hackerone.com/siddiki) | 2016-04-25 |
+| 539 | [46312](../reports/46312.md) | In markdown, parsing things like @danlec and #46072 after li | None | — | 7 | [danlec](https://hackerone.com/danlec) | 2015-07-04 |
+| 540 | [60429](../reports/60429.md) | Logical Issue (Boosting Reputation points) | None | — | 6 | [coolboss](https://hackerone.com/coolboss) | 2015-07-21 |
+| 541 | [116032](../reports/116032.md) | Private Program Disclosure in /:handle/reports/draft.json en | None | — | 6 | [charfe](https://hackerone.com/charfe) | 2016-02-16 |
+| 542 | [57163](../reports/57163.md) | Open-redirect on hackerone.com | None | — | 6 | [abze](https://hackerone.com/abze) | 2015-04-23 |
+| 543 | [32990](../reports/32990.md) | Enumeration/Guess of Private (Invited) Programs | None | — | 6 | [prakharprasad](https://hackerone.com/prakharprasad) | 2015-05-09 |
+| 544 | [127235](../reports/127235.md) | New hacktivity view discloses report IDs of non-public repor | None | — | 6 | [ayoubfathi_](https://hackerone.com/ayoubfathi_) | 2016-04-26 |
+| 545 | [118663](../reports/118663.md) | Denial of Service any Report | None | — | 6 | [cyberunit](https://hackerone.com/cyberunit) | 2016-03-09 |
+| 546 | [2193](../reports/2193.md) | harvesting attack on user registration | None | — | 6 | [niks](https://hackerone.com/niks) | 2014-05-19 |
+| 547 | [107336](../reports/107336.md) | Team Member(s) associated with a  Group have Read-only permi | None | — | 6 | [dz_samir](https://hackerone.com/dz_samir) | 2016-01-27 |
+| 548 | [99687](../reports/99687.md) | profile cover can also load external URL's  | None | — | 6 | [smiegles](https://hackerone.com/smiegles) | 2015-12-02 |
+| 549 | [127827](../reports/127827.md) | DOS Report  FILE html inside <code> in markdown | None | — | 6 | [pisarenko](https://hackerone.com/pisarenko) | 2016-05-21 |
+| 550 | [66151](../reports/66151.md) | Invitation is not properly cancelled while inviting to bug r | None | — | 6 | [boredengineer21](https://hackerone.com/boredengineer21) | 2015-07-10 |
+| 551 | [10109](../reports/10109.md) | Flooding mailbox of user | None | — | 6 | [dawidczagan](https://hackerone.com/dawidczagan) | 2014-04-30 |
+| 552 | [56742](../reports/56742.md) | SPF whitelist of mandrill leads to email forgery | None | — | 6 | [mikebrooks](https://hackerone.com/mikebrooks) | 2015-06-08 |
+| 553 | [302620](../reports/302620.md) | Partial disclosure of undisclosed programs through <meta> ta | None | — | 6 | [bigbug](https://hackerone.com/bigbug) | 2018-01-11 |
+| 554 | [97948](../reports/97948.md) | Cross-domain AJAX request | None | — | 6 | [bohdansec](https://hackerone.com/bohdansec) | 2015-11-14 |
+| 555 | [108928](../reports/108928.md) | Signals get affected once reports closed as self  | None | — | 6 | [kpr](https://hackerone.com/kpr) | 2016-04-25 |
+| 556 | [49566](../reports/49566.md) | Auto Approval of Invitation to join Team as a Team member | None | — | 6 | [h122-](https://hackerone.com/h122-) | 2015-03-11 |
+| 557 | [6350](../reports/6350.md) | creating titleless and non-closable bugs  | None | — | 6 | [leander](https://hackerone.com/leander) | 2014-04-17 |
+| 558 | [59659](../reports/59659.md) | Reopen Disable Accounts/ Hidden Access After Disable | None | — | 6 | [antrax](https://hackerone.com/antrax) | 2015-06-08 |
+| 559 | [59369](../reports/59369.md) | Making any Report Failed to load | None | — | 6 | [atom](https://hackerone.com/atom) | 2015-05-09 |
+| 560 | [1131887](../reports/1131887.md) | CSV injection in the credentials export | None | — | 6 | [muon4](https://hackerone.com/muon4) | 2021-09-22 |
+| 561 | [46952](../reports/46952.md) | Markdown code block sequence makes report unreadable | None | — | 6 | [danlec](https://hackerone.com/danlec) | 2015-06-29 |
+| 562 | [124889](../reports/124889.md) | Websites opened from reports can change url of report page | None | — | 6 | [cablej](https://hackerone.com/cablej) | 2016-04-21 |
+| 563 | [116189](../reports/116189.md) | Null byte injection  | None | — | 6 | [zombiehelp54](https://hackerone.com/zombiehelp54) | 2016-02-23 |
+| 564 | [43280](../reports/43280.md) | HTTPS is not enforced for objects stored by HackerOne on Ama | None | — | 5 | [ank1ta](https://hackerone.com/ank1ta) | 2015-03-08 |
+| 565 | [94336](../reports/94336.md) | Minimum bounty of a private program is visible for users tha | None | — | 5 | [coolboss](https://hackerone.com/coolboss) | 2015-10-21 |
+| 566 | [49357](../reports/49357.md) | Substantially weakened authenticity verification when using  | None | — | 5 | [guido](https://hackerone.com/guido) | 2015-03-12 |
+| 567 | [127175](../reports/127175.md) | HackerOne Important Emails Notification are sent in clear-te | None | — | 5 | [ala_arfaoui](https://hackerone.com/ala_arfaoui) | 2016-05-19 |
+| 568 | [58612](../reports/58612.md) | Homograph attack | None | — | 5 | [abze](https://hackerone.com/abze) | 2015-05-02 |
+| 569 | [44888](../reports/44888.md) | Improper way of validating a program | None | — | 5 | [atom](https://hackerone.com/atom) | 2015-02-04 |
+| 570 | [90367](../reports/90367.md) | Minor Bug: Public un-compiled CSS with original sass, versio | None | — | 5 | [ericr](https://hackerone.com/ericr) | 2015-09-25 |
+| 571 | [66262](../reports/66262.md) | mailto: link injection on https://hackerone.com/directory | None | — | 5 | [ashesh](https://hackerone.com/ashesh) | 2015-06-10 |
+| 572 | [20122](../reports/20122.md) | No option to logout concurrent sessions | None | — | 5 | [ashesh](https://hackerone.com/ashesh) | 2014-07-17 |
+| 573 | [57736](../reports/57736.md) | Missing spf flags for hackerone.com | None | — | 5 | [d1pakda5](https://hackerone.com/d1pakda5) | 2015-04-23 |
+| 574 | [12782](../reports/12782.md) | Spamming any user from Reset Password Function | None | — | 5 | [coolboss](https://hackerone.com/coolboss) | 2016-05-03 |
+| 575 | [63865](../reports/63865.md) | Potential denial of service in hackerone.com/<program>/rewar | None | — | 5 | [ashesh](https://hackerone.com/ashesh) | 2015-06-10 |
+| 576 | [44359](../reports/44359.md) | Add text to the title of the page "Thanks" | None | — | 5 | [bohdansec](https://hackerone.com/bohdansec) | 2016-04-25 |
+| 577 | [111676](../reports/111676.md) | attack in not an authorized user | None | — | 5 | [pisarenko](https://hackerone.com/pisarenko) | 2016-02-16 |
+| 578 | [59372](../reports/59372.md) | Homograph Attack | None | — | 5 | [atom](https://hackerone.com/atom) | 2015-05-09 |
+| 579 | [123278](../reports/123278.md) | Possible XSS | None | — | 5 | [paulos__](https://hackerone.com/paulos__) | 2016-04-21 |
+| 580 | [39139](../reports/39139.md) | URL Crashing browser. {Tested on firefox, Chrome and Safari} | None | — | 5 | [avicoder_](https://hackerone.com/avicoder_) | 2016-05-25 |
+| 581 | [12815](../reports/12815.md) | Improper filtering of classes used in codeblocks in Markdown | None | — | 5 | [markijbema](https://hackerone.com/markijbema) | 2014-07-08 |
+| 582 | [116798](../reports/116798.md) | Private Program Disclosure in /:handle/settings/allow_report | None | — | 5 | [charfee](https://hackerone.com/charfee) | 2016-02-24 |
+| 583 | [62827](../reports/62827.md) | Email Notification should be get while changing Paypal Email | None | — | 5 | [mvcdabra](https://hackerone.com/mvcdabra) | 2015-06-19 |
+| 584 | [6547](../reports/6547.md) | (lack of) smtp transport layer security | None | — | 4 | [leander](https://hackerone.com/leander) | 2015-05-05 |
+| 585 | [118965](../reports/118965.md) | Distinguish EP+Private vs Private programs in HackerOne | None | — | 4 | [nismo](https://hackerone.com/nismo) | 2016-04-25 |
+| 586 | [115205](../reports/115205.md) | Putting link inside link in markdown | None | — | 4 | [pikachu](https://hackerone.com/pikachu) | 2016-04-02 |
+| 587 | [32137](../reports/32137.md) | Content Spoofing via reports | None | — | 4 | [testoid](https://hackerone.com/testoid) | 2016-05-25 |
+| 588 | [124611](../reports/124611.md) | Disclosure of private programs that have an "external" page  | None | — | 4 | [saeedhashem](https://hackerone.com/saeedhashem) | 2016-04-01 |
+| 589 | [3709](../reports/3709.md) | Criptographic Issue: Strisct Transport Security with not goo | None | — | 4 | [simon90](https://hackerone.com/simon90) | 2014-04-22 |
+| 590 | [38232](../reports/38232.md) | Breaking Bugs as team member | None | — | 4 | [melvin](https://hackerone.com/melvin) | 2014-12-09 |
+| 591 | [123170](../reports/123170.md) | Email Address Leak | None | — | 4 | [mikkz](https://hackerone.com/mikkz) | 2016-03-31 |
+| 592 | [27987](../reports/27987.md) | Window Opener Property Bug | None | — | 4 | [prakharprasad](https://hackerone.com/prakharprasad) | 2014-10-28 |
+| 593 | [92607](../reports/92607.md) | Content spoofing on invitations page  | None | — | 4 | [rohan_pagey](https://hackerone.com/rohan_pagey) | 2015-10-21 |
+| 594 | [123743](../reports/123743.md) | Sending emails (via HackerOne) impersonating other users | None | — | 4 | [anshuman_bh](https://hackerone.com/anshuman_bh) | 2016-03-18 |
+| 595 | [50658](../reports/50658.md) | Reflected File Download attack allows attacker to 'upload' e | None | — | 4 | [rickypaipie](https://hackerone.com/rickypaipie) | 2015-04-16 |
+| 596 | [21083](../reports/21083.md) | Account Hijacking (Only rare case scenario) | None | — | 4 | [xtross1](https://hackerone.com/xtross1) | 2014-08-23 |
+| 597 | [17105](../reports/17105.md) | Cache leads to Privacy leaks | None | — | 4 | [ashesh](https://hackerone.com/ashesh) | 2014-07-17 |
+| 598 | [80597](../reports/80597.md) | Number of invited researchers disclosed as part of JSON sear | None | — | 4 | [jessescitech](https://hackerone.com/jessescitech) | 2015-08-05 |
+| 599 | [5946](../reports/5946.md) | Marking notifications as read CSRF bug | None | — | 4 | [redkan](https://hackerone.com/redkan) | 2015-04-28 |
+| 600 | [7929](../reports/7929.md) | Arbitrary file uploads to Amazon WS. | None | — | 4 | [leander](https://hackerone.com/leander) | 2014-04-26 |
+| 601 | [92716](../reports/92716.md) | HackerOne Private Programs users disclosure and de-anonymous | None | — | 4 | [symbiansymoh](https://hackerone.com/symbiansymoh) | 2015-12-08 |
+| 602 | [60402](../reports/60402.md) | Content Spoofing - External Link Warning Page | None | — | 4 | [thsa](https://hackerone.com/thsa) | 2015-05-11 |
+| 603 | [13748](../reports/13748.md) | Potential denial of service in hackerone.com/teams/new | None | — | 3 | [idps](https://hackerone.com/idps) | 2014-06-20 |
+| 604 | [123615](../reports/123615.md) | SECURITY: Referencing  previous Reports attachment_IDs on ne | None | — | 3 | [nismo](https://hackerone.com/nismo) | 2016-04-30 |
+| 605 | [124223](../reports/124223.md) | CSV Injection via the CSV export feature | None | — | 3 | [stewie](https://hackerone.com/stewie) | 2016-04-25 |
+| 606 | [59469](../reports/59469.md) | Fake URL + Additional vectors for homograph attack | None | — | 3 | [abze](https://hackerone.com/abze) | 2015-05-09 |
+| 607 | [97377](../reports/97377.md) | Hackerone impersonation | None | — | 3 | [abhisheksingh](https://hackerone.com/abhisheksingh) | 2015-12-02 |
+| 608 | [67929](../reports/67929.md) | Redirection Page throwing error instead of redirecting to si | None | — | 3 | [mafia](https://hackerone.com/mafia) | 2016-05-25 |
+| 609 | [86067](../reports/86067.md) | Weak HSTS age in support hackerone site | None | — | 3 | [codequick](https://hackerone.com/codequick) | 2015-09-18 |
+| 610 | [63158](../reports/63158.md) | External URL page bypass | None | — | 3 | [danielchatfield](https://hackerone.com/danielchatfield) | 2015-05-28 |
+| 611 | [118684](../reports/118684.md) | Abusing HOF rankings in limited circumstances | None | — | 3 | [ashish_r_padelkar](https://hackerone.com/ashish_r_padelkar) | 2016-04-21 |
+| 612 | [109420](../reports/109420.md) | Requesting unknown file type returns Ruby object w/ address | None | — | 2 | [run](https://hackerone.com/run) | 2016-02-19 |
+| 613 | [118731](../reports/118731.md) | User with Read-Only permissions can edit the SwagAwarded Act | None | — | 2 | [techguynoob](https://hackerone.com/techguynoob) | 2016-04-01 |
+| 614 | [26395](../reports/26395.md) | Notification of previous signed out user leakage. | None | — | 2 | [siddiki](https://hackerone.com/siddiki) | 2014-09-01 |
+| 615 | [275293](../reports/275293.md) | Pending member invitations are not revoked on program name c | None | — | 2 | [ashish_r_padelkar](https://hackerone.com/ashish_r_padelkar) | 2017-11-18 |
+| 616 | [140720](../reports/140720.md) | Denial of service in report view. | None | — | 2 | [apok](https://hackerone.com/apok) | 2016-05-27 |

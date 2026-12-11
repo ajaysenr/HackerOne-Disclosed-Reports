@@ -12536,6 +12536,7 @@ https://hackerone.com/reports/3986567 | Authentication Bypass via CVE-2023-45023
 https://hackerone.com/reports/3986667 | Stored XSS in TYPO3 femanager backend via unsanitized registration fields on ████████
 https://hackerone.com/reports/3987499 | Client-Side Denial of Service (DoS) via Memory Exhaustion on Password Reset Endpoint
 https://hackerone.com/reports/3988961 | Stored XSS on the public Pontoon dashboards: the latest-activity tooltip re-parses a contributor's account address as HTML
+https://hackerone.com/reports/3989292 | Apollo Upload Server Misconfiguration: CVE-2021-39880 Single-Request DoS via Sparse Array Allocation + Unhandled Exception Crash + Internal Info Leak
 https://hackerone.com/reports/3989514 | CVE-2026-87866: wolfSSL public-key pinning bypass
 https://hackerone.com/reports/3993549 | CVE-2026-86413: Negotiate credentials sent to redirected origin
 https://hackerone.com/reports/3993566 | CVE-2026-86414: leaking host credentials to HTTP proxy

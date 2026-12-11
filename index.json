@@ -245030,6 +245030,27 @@
     "votes": 6
   },
   {
+    "id": 3989292,
+    "url": "https://hackerone.com/reports/3989292",
+    "title": "Apollo Upload Server Misconfiguration: CVE-2021-39880 Single-Request DoS via Sparse Array Allocation + Unhandled Exception Crash + Internal Info Leak",
+    "visibility": "no-content",
+    "program": "HackerOne",
+    "program_handle": "security",
+    "reporter": "key8ice",
+    "severity": "medium",
+    "cvss": null,
+    "weakness": "Uncontrolled Resource Consumption",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2021-39880"
+    ],
+    "substate": "resolved",
+    "asset_type": "URL",
+    "reported_at": "2026-09-02",
+    "disclosed_at": "2026-12-11T05:22:25.333Z",
+    "votes": 12
+  },
+  {
     "id": 3989514,
     "url": "https://hackerone.com/reports/3989514",
     "title": "CVE-2026-87866: wolfSSL public-key pinning bypass",
