@@ -12411,6 +12411,7 @@ https://hackerone.com/reports/3891779 | Connector/ODBC injects unquoted column n
 https://hackerone.com/reports/3892948 | Broken access control: any member can self-assign arbitrary BuddyPress member types via the ungated "types" REST parameter, bypassing the bp_moderate
 https://hackerone.com/reports/3893632 | Unauthenticated disclosure of draft/private/pending post titles & IDs via Secure Custom Fields nopriv AJAX field-query handlers (post_object/relations
 https://hackerone.com/reports/3894647 | Tokenless GET request releases held private messages and applies mailbox rules
+https://hackerone.com/reports/3896425 | TLS 1.2 renegotiation allows clients to change servername unilaterally to bypass client certificate authentication
 https://hackerone.com/reports/3896507 | Server crash (stack-overflow DoS) via unbounded recursion in MariaDB WKB GEOMETRYCOLLECTION parser
 https://hackerone.com/reports/3896617 | Connector/C TLS auth-switch bypass exposes plaintext password on hostname verification failure
 https://hackerone.com/reports/3896671 | Connector/C Out-of-bounds read in `unpack_fields()` from short metadata field
@@ -12473,6 +12474,7 @@ https://hackerone.com/reports/3963725 | wolfSSL backend disables hostname verifi
 https://hackerone.com/reports/3966160 | Unauthenticated remote process termination of Arc RPC nodes via custom JS tracer (Boa engine) leads to sustained node DoS
 https://hackerone.com/reports/3966599 | Unauthenticated go-httpbin servers : Leads to Cookie Tossing on *.aws.dev and Open Redirect
 https://hackerone.com/reports/3966705 | Default OAuth2 Credentials on SAP Commerce Cloud — Admin Token via Published Sample Secret (CVE-2026-44761)
+https://hackerone.com/reports/3966924 | Proxy credentials disclosed in ERR_PROXY_INVALID_CONFIG error messages (incomplete fix for CVE-2026-48615)
 https://hackerone.com/reports/3966955 | TLS session cache case-folds CA paths and bypasses the active trust profile
 https://hackerone.com/reports/3968431 | ARG_CLEAR credential scrubbing wipes only UTF-8 copies on Windows Unicode builds
 https://hackerone.com/reports/3968729 | Unbound cross-peer HTTP Digest challenge state
@@ -12613,6 +12615,7 @@ https://hackerone.com/reports/4084896 | user_saml: the WebDAV entry point primes
 https://hackerone.com/reports/4085412 | Rustls backend discloses out-of-bounds heap data during legal IMAP upload cancellation
 https://hackerone.com/reports/4088592 | CPU-based Denial of Service in translation-finder via O(N²) per-result wildcard mask matching
 https://hackerone.com/reports/4089063 | Dot-segment request canonicalization crosses cache route identity
+https://hackerone.com/reports/4089663 | HTTP/2 inbound DATA queued on an undrained stream is charged to no session budget, so maxSessionMemory neither bounds it nor refuses new streams
 https://hackerone.com/reports/4093443 | Cookie attribute truncation in curl drops Secure/HttpOnly protections
 https://hackerone.com/reports/4094236 | Billion laughs entity expansion in Qt .ts discovery: a crafted ~950 KB file forces ~55 MB of XML expansion per parse, cost scales with crafted file c
 https://hackerone.com/reports/4098761 | HTTP/1.1 connection reuse returns unsolicited server data as the next request's response (regression in 8.22.0)
@@ -12620,6 +12623,7 @@ https://hackerone.com/reports/4099194 | CVE-2026-107928: info leak uploading ove
 https://hackerone.com/reports/4099618 | CVE-2026-107929: local interface connection reuse mixup
 https://hackerone.com/reports/4100259 | Stored XSS in the Classic block element path
 https://hackerone.com/reports/4102061 | CVE-2026-111480: pause UAF from within callback
+https://hackerone.com/reports/4103553 | CA-only SNI client-CA overrides fail open to the default CA, bypassing per-host mTLS authorization
 https://hackerone.com/reports/4103651 | TFTP accepts a first response from an IP other than the requested server
 https://hackerone.com/reports/4105212 | CPU Exhaustion via Crafted TOML Files in translation-finder
 https://hackerone.com/reports/4105790 | FTP authentication options leak to a cross-origin FTP redirect with unrestricted auth disabled
@@ -12678,6 +12682,7 @@ https://hackerone.com/reports/4129638 | TLS session cache ignores CURLOPT_SSL_CT
 https://hackerone.com/reports/4129642 | HSTS cache file: three trailing dots silently disable HSTS for that host
 https://hackerone.com/reports/4129950 | IDN decoding inserts authority delimiters and can redirect proxy CONNECT to a different host
 https://hackerone.com/reports/4130124 | server filename with control characters printed to terminal (`-J`)
+https://hackerone.com/reports/4131267 | HTTP/2 sessions never clean up if a protocol error is triggered during connection shutdown
 https://hackerone.com/reports/4131903 | A server response that answers nothing is used as the next transfer's reply — and with IMAP, a fully compliant server does this by accident
 https://hackerone.com/reports/4132132 | POP3: data after the end-of-body terminator is written into the retrieved message
 https://hackerone.com/reports/4133874 | SSRF Protection Bypass via IPv4-Compatible IPv6 Addresses in private_address_check
@@ -12687,11 +12692,18 @@ https://hackerone.com/reports/4136767 | CVE-2026-115529: Schannel TLS auto clien
 https://hackerone.com/reports/4137523 | CURL_NETRC_REQUIRED sends the URL password when the .netrc file has no matching entry
 https://hackerone.com/reports/4145445 | Unauthenticated disclosure of trashed/draft post content via o2 read API suppress_filters bypass on make.wordpress.org
 https://hackerone.com/reports/4147581 | Incomplete IDN hostname check on the transfer path can lead to credential disclosure to an unintended host
+https://hackerone.com/reports/4150886 | HTTPS: a zero-length TLS write re-enters `llhttp_execute()`, and the server copies its own heap into the request body
+https://hackerone.com/reports/4150891 | HTTP/2: use-after-free of `Http2Stream` when a `respondWithFile()` stream is reset during a pending write
+https://hackerone.com/reports/4150893 | HTTP/2: remote abort, `CHECK_EQ(current_nghttp2_memory_, 0)` in `~Http2Session()`
+https://hackerone.com/reports/4150894 | HTTP/2: cancelling one `respondWithFile()` download crashes the server (NULL dereference in `StreamPipe`)
+https://hackerone.com/reports/4150898 | zlib: a pending `params()` plus `destroy()` throws an uncatchable `ERR_INTERNAL_ASSERTION`
 https://hackerone.com/reports/4151790 | Public board pages are served Cache-Control: public with no Vary: Cookie, so a   signed-in visitor's response is cached at the edge and returned to ev
 https://hackerone.com/reports/4152553 | Unauthenticated Disclosure of Private, Draft, and Password-Protected Post Content via Core Read-Permission Bypass in SCF Reference Fields
 https://hackerone.com/reports/4152726 | Blind SQL Injection — IBM Training Course Search API
+https://hackerone.com/reports/4161226 | Permission Model Bypass in recursive fs.watch Leaks Names of Denied Descendants
 https://hackerone.com/reports/4162522 | Restricted Component Repository Configuration Disclosed Through Linked Component API
 https://hackerone.com/reports/4162843 | Inconsistent Authorization Allows Glossary Terminology Flag Updates Without `"glossary.edit"`
+https://hackerone.com/reports/4164362 | Remote unauthenticated HTTP/2 heap-buffer-overflow in session.altsvc() with a long origin - github.com/nodejs/node
 https://hackerone.com/reports/4166602 | Re-entrant curl_easy_pause UAF in cw-pause
 https://hackerone.com/reports/4172573 | In-Game Overlay UI Displays Spoofed Names in Received Game Invites
 https://hackerone.com/reports/4172841 | Sensitive Access Tokens Logged in Server Log Files

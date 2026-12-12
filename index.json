@@ -242563,6 +242563,27 @@
     "votes": 1
   },
   {
+    "id": 3896425,
+    "url": "https://hackerone.com/reports/3896425",
+    "title": "TLS 1.2 renegotiation allows clients to change servername unilaterally to bypass client certificate authentication",
+    "visibility": "no-content",
+    "program": "Node.js",
+    "program_handle": "nodejs",
+    "reporter": "pimterry",
+    "severity": "high",
+    "cvss": 8.1,
+    "weakness": "Improper Authentication - Generic",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-123872"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-07-28",
+    "disclosed_at": "2026-12-12T11:26:07.652Z",
+    "votes": 1
+  },
+  {
     "id": 3896507,
     "url": "https://hackerone.com/reports/3896507",
     "title": "Server crash (stack-overflow DoS) via unbounded recursion in MariaDB WKB GEOMETRYCOLLECTION parser",
@@ -243770,6 +243791,27 @@
     "reported_at": "2026-08-24",
     "disclosed_at": "2026-11-24T09:59:27.008Z",
     "votes": 3
+  },
+  {
+    "id": 3966924,
+    "url": "https://hackerone.com/reports/3966924",
+    "title": "Proxy credentials disclosed in ERR_PROXY_INVALID_CONFIG error messages (incomplete fix for CVE-2026-48615)",
+    "visibility": "no-content",
+    "program": "Node.js",
+    "program_handle": "nodejs",
+    "reporter": "p-v-p",
+    "severity": "medium",
+    "cvss": 6.2,
+    "weakness": "Information Exposure Through an Error Message",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-123871"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-08-25",
+    "disclosed_at": "2026-12-12T11:25:53.165Z",
+    "votes": 1
   },
   {
     "id": 3966955,
@@ -246568,6 +246610,27 @@
     "votes": 7
   },
   {
+    "id": 4089663,
+    "url": "https://hackerone.com/reports/4089663",
+    "title": "HTTP/2 inbound DATA queued on an undrained stream is charged to no session budget, so maxSessionMemory neither bounds it nor refuses new streams",
+    "visibility": "no-content",
+    "program": "Node.js",
+    "program_handle": "nodejs",
+    "reporter": "jiri1234",
+    "severity": "medium",
+    "cvss": 5.9,
+    "weakness": "Uncontrolled Resource Consumption",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-123868"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-10-06",
+    "disclosed_at": "2026-12-12T11:25:53.159Z",
+    "votes": 1
+  },
+  {
     "id": 4093443,
     "url": "https://hackerone.com/reports/4093443",
     "title": " Cookie attribute truncation in curl drops Secure/HttpOnly protections",
@@ -246707,6 +246770,27 @@
     "reported_at": "2026-10-10",
     "disclosed_at": "2026-10-26T07:53:13.358Z",
     "votes": 0
+  },
+  {
+    "id": 4103553,
+    "url": "https://hackerone.com/reports/4103553",
+    "title": "CA-only SNI client-CA overrides fail open to the default CA, bypassing per-host mTLS authorization",
+    "visibility": "no-content",
+    "program": "Node.js",
+    "program_handle": "nodejs",
+    "reporter": "aur0r4_glyph",
+    "severity": "medium",
+    "cvss": 4.2,
+    "weakness": "Improper Certificate Validation",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-123867"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-10-10",
+    "disclosed_at": "2026-12-12T11:25:38.642Z",
+    "votes": 1
   },
   {
     "id": 4103651,
@@ -247895,6 +247979,27 @@
     "votes": 0
   },
   {
+    "id": 4131267,
+    "url": "https://hackerone.com/reports/4131267",
+    "title": "HTTP/2 sessions never clean up if a protocol error is triggered during connection shutdown",
+    "visibility": "no-content",
+    "program": "Node.js",
+    "program_handle": "nodejs",
+    "reporter": "pimterry",
+    "severity": "high",
+    "cvss": 7.5,
+    "weakness": "Uncontrolled Resource Consumption",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-123865"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-10-20",
+    "disclosed_at": "2026-12-12T11:25:22.783Z",
+    "votes": 1
+  },
+  {
     "id": 4131903,
     "url": "https://hackerone.com/reports/4131903",
     "title": "A server response that answers nothing is used as the next transfer's reply \u2014 and with IMAP, a fully compliant server does this by accident",
@@ -248076,6 +248181,111 @@
     "votes": 0
   },
   {
+    "id": 4150886,
+    "url": "https://hackerone.com/reports/4150886",
+    "title": "HTTPS: a zero-length TLS write re-enters `llhttp_execute()`, and the server copies its own heap into the request body",
+    "visibility": "no-content",
+    "program": "Node.js",
+    "program_handle": "nodejs",
+    "reporter": "mcollina",
+    "severity": "high",
+    "cvss": 8.1,
+    "weakness": "Use After Free",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-123864"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-10-27",
+    "disclosed_at": "2026-12-12T11:25:19.064Z",
+    "votes": 0
+  },
+  {
+    "id": 4150891,
+    "url": "https://hackerone.com/reports/4150891",
+    "title": "HTTP/2: use-after-free of `Http2Stream` when a `respondWithFile()` stream is reset during a pending write",
+    "visibility": "no-content",
+    "program": "Node.js",
+    "program_handle": "nodejs",
+    "reporter": "mcollina",
+    "severity": "high",
+    "cvss": 7.5,
+    "weakness": "Use After Free",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-123874"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-10-27",
+    "disclosed_at": "2026-12-12T11:26:20.698Z",
+    "votes": 7
+  },
+  {
+    "id": 4150893,
+    "url": "https://hackerone.com/reports/4150893",
+    "title": "HTTP/2: remote abort, `CHECK_EQ(current_nghttp2_memory_, 0)` in `~Http2Session()`",
+    "visibility": "no-content",
+    "program": "Node.js",
+    "program_handle": "nodejs",
+    "reporter": "mcollina",
+    "severity": "high",
+    "cvss": 8.2,
+    "weakness": "Reachable Assertion",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-123863"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-10-27",
+    "disclosed_at": "2026-12-12T11:25:11.252Z",
+    "votes": 0
+  },
+  {
+    "id": 4150894,
+    "url": "https://hackerone.com/reports/4150894",
+    "title": "HTTP/2: cancelling one `respondWithFile()` download crashes the server (NULL dereference in `StreamPipe`)",
+    "visibility": "no-content",
+    "program": "Node.js",
+    "program_handle": "nodejs",
+    "reporter": "mcollina",
+    "severity": "medium",
+    "cvss": 5.9,
+    "weakness": "NULL Pointer Dereference",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-123875"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-10-27",
+    "disclosed_at": "2026-12-12T11:26:20.698Z",
+    "votes": 1
+  },
+  {
+    "id": 4150898,
+    "url": "https://hackerone.com/reports/4150898",
+    "title": "zlib: a pending `params()` plus `destroy()` throws an uncatchable `ERR_INTERNAL_ASSERTION`",
+    "visibility": "no-content",
+    "program": "Node.js",
+    "program_handle": "nodejs",
+    "reporter": "mcollina",
+    "severity": "low",
+    "cvss": 2.9,
+    "weakness": "Uncaught Exception",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-123862"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-10-27",
+    "disclosed_at": "2026-12-12T11:24:59.151Z",
+    "votes": 0
+  },
+  {
     "id": 4151790,
     "url": "https://hackerone.com/reports/4151790",
     "title": "Public board pages are served Cache-Control: public with no Vary: Cookie, so a   signed-in visitor's response is cached at the edge and returned to ev",
@@ -248133,6 +248343,27 @@
     "votes": 3
   },
   {
+    "id": 4161226,
+    "url": "https://hackerone.com/reports/4161226",
+    "title": "Permission Model Bypass in recursive fs.watch Leaks Names of Denied Descendants",
+    "visibility": "no-content",
+    "program": "Node.js",
+    "program_handle": "nodejs",
+    "reporter": "rafaelgss",
+    "severity": "low",
+    "cvss": 2.5,
+    "weakness": "Information Disclosure",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-123829"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-10-30",
+    "disclosed_at": "2026-12-12T11:24:32.419Z",
+    "votes": 0
+  },
+  {
     "id": 4162522,
     "url": "https://hackerone.com/reports/4162522",
     "title": "Restricted Component Repository Configuration Disclosed Through Linked Component API",
@@ -248168,6 +248399,27 @@
     "asset_type": "SOURCE_CODE",
     "reported_at": "2026-10-31",
     "disclosed_at": "2026-12-02T09:50:18.145Z",
+    "votes": 1
+  },
+  {
+    "id": 4164362,
+    "url": "https://hackerone.com/reports/4164362",
+    "title": "Remote unauthenticated HTTP/2 heap-buffer-overflow in session.altsvc() with a long origin - github.com/nodejs/node",
+    "visibility": "no-content",
+    "program": "Node.js",
+    "program_handle": "nodejs",
+    "reporter": "zonduu",
+    "severity": "medium",
+    "cvss": 5.9,
+    "weakness": "Heap Overflow",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-123828"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-11-01",
+    "disclosed_at": "2026-12-12T11:24:22.551Z",
     "votes": 1
   },
   {

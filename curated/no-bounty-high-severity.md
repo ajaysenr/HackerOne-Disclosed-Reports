@@ -1,4 +1,4 @@
-# High/Critical Severity — No Bounty Paid (2479 total)
+# High/Critical Severity — No Bounty Paid (2484 total)
 
 High or Critical severity reports that received no bounty. Useful for understanding out-of-scope rulings, informative closures, and program policy gaps.
 
@@ -2083,6 +2083,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [319003](../reports/319003.md) | [stattic] Inproper path validation leads to Path Traversal and al | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | High — CVSS 8.6 | Resolved | 7 |
 | [1066083](../reports/1066083.md) | ███████mill is vulnerable to cross site request forgery that lead | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | High | Resolved | 7 |
 | [4260460](../reports/4260460.md) | CRLF injection in the XOAUTH2 bearer token allows HTTP header inj | [curl](../by-program/curl.md) | High | Not Applicable | 7 |
+| [4150891](../reports/4150891.md) | HTTP/2: use-after-free of `Http2Stream` when a `respondWithFile() | [Node.js](../by-program/nodejs.md) | High — CVSS 7.5 | Resolved | 7 |
 | [982130](../reports/982130.md) | Fetching the update json scheme from concrete5 over HTTP leads to | [Concrete CMS](../by-program/concretecms.md) | High — CVSS 7.6 | Resolved | 6 |
 | [664044](../reports/664044.md) | App Takeover ( makerdao.herokuapp.com ) | [BlockDev Sp. Z o.o](../by-program/makerdao_bbp.md) | High | Not Applicable | 6 |
 | [852413](../reports/852413.md) | SSRF in my.stripo.email | [Stripo Inc](../by-program/stripo.md) | High | Resolved | 6 |
@@ -2436,6 +2437,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [507310](../reports/507310.md) | [deliver-or-else] Path Traversal | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | High | Resolved | 1 |
 | [390847](../reports/390847.md) | Prototype Pollution Vulnerability in cached-path-relative Package | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | High — CVSS 7.6 | Resolved | 1 |
 | [3809407](../reports/3809407.md) | AWS *.a2z.com | Unauthenticated Clickhouse UI : Database access + | [AWS VDP](../by-program/aws_vdp.md) | High | Resolved | 1 |
+| [4131267](../reports/4131267.md) | HTTP/2 sessions never clean up if a protocol error is triggered d | [Node.js](../by-program/nodejs.md) | High — CVSS 7.5 | Resolved | 1 |
 | [916430](../reports/916430.md) | [json-bigint] DoS via `__proto__` assignment | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | High — CVSS 7.5 | Resolved | 1 |
 | [543775](../reports/543775.md) | Sensitive data disclosure via exposed phpunit file | [8x8](../by-program/8x8-bounty.md) | High | Resolved | 1 |
 | [4177724](../reports/4177724.md) | curl 8.23.0 keeps sending requests to an HTTP/3 backend after Alt | [curl](../by-program/curl.md) | High | Informative | 1 |
@@ -2455,6 +2457,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [4191937](../reports/4191937.md) | IDOR: private ████████ post comments can be read and written by a | [Essity](../by-program/essity.md) | High | Resolved | 1 |
 | [940384](../reports/940384.md) | https://█████ is vulnerable to CVE-2020-3452 Read-Only Path Trave | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | High | Resolved | 1 |
 | [4191812](../reports/4191812.md) | Unauthenticated arbitrary local file read via ABCpdf on www.█████ | [Essity](../by-program/essity.md) | High | Resolved | 1 |
+| [3896425](../reports/3896425.md) | TLS 1.2 renegotiation allows clients to change servername unilate | [Node.js](../by-program/nodejs.md) | High — CVSS 8.1 | Resolved | 1 |
 | [3473145](../reports/3473145.md) | Unauthenticated SSRF in Voxtelesys integration ('checkUrlForSsrf' | [Rocket.Chat](../by-program/rocket_chat.md) | High — CVSS 8.6 | Resolved | 1 |
 | [764731](../reports/764731.md) | Publicly accessible Grafana install allows pivoting to Prometheus | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | High | Resolved | 1 |
 | [865777](../reports/865777.md) | Bypass hide download Nextcloud Share | [Nextcloud](../by-program/nextcloud.md) | High — CVSS 7.1 | Informative | 1 |
@@ -2470,11 +2473,13 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [333459](../reports/333459.md) | npm packages that overlap with core node packages | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | High — CVSS 8.6 | Informative | 0 |
 | [4224454](../reports/4224454.md) | Use-after-free read of the CURLOPT_RESOLVE list after curl_easy_r | [curl](../by-program/curl.md) | High | Not Applicable | 0 |
 | [1001218](../reports/1001218.md) | [@firebase/util] Prototype pollution | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | High | Resolved | 0 |
+| [4150886](../reports/4150886.md) | HTTPS: a zero-length TLS write re-enters `llhttp_execute()`, and  | [Node.js](../by-program/nodejs.md) | High — CVSS 8.1 | Resolved | 0 |
 | [878332](../reports/878332.md) | [object-path-set] Prototype pollution | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | High | Resolved | 0 |
 | [4053116](../reports/4053116.md) | curl CONNECT response header colon-check bypass in cf-h1-proxy si | [curl](../by-program/curl.md) | High | Not Applicable | 0 |
 | [4059104](../reports/4059104.md) | IMAP literal size truncation on 32-bit platforms corrupts downloa | [curl](../by-program/curl.md) | High | Informative | 0 |
 | [4057637](../reports/4057637.md) | [HIGH] CWE-22 — Path Traversal in FTP Wildcard Download via Unenc | [curl](../by-program/curl.md) | High | Informative | 0 |
 | [713975](../reports/713975.md) | Only OpenSSL handles a CRL when passed in via CApath  | [curl](../by-program/curl.md) | High | Informative | 0 |
+| [4150893](../reports/4150893.md) | HTTP/2: remote abort, `CHECK_EQ(current_nghttp2_memory_, 0)` in ` | [Node.js](../by-program/nodejs.md) | High — CVSS 8.2 | Resolved | 0 |
 | [358005](../reports/358005.md) | Tor Browser: iframe with `data:` uri  has access to parent window | [Tor](../by-program/torproject.md) | High | Informative | 0 |
 | [4107681](../reports/4107681.md) | Node.js Brotli decoder out-of-bounds write permits remote code ex | [Node.js](../by-program/nodejs.md) | High — CVSS 8.1 | Resolved | 0 |
 | [4121675](../reports/4121675.md) | CRLF injection in the RTSP request-line and Transport header via  | [curl](../by-program/curl.md) | High | Not Applicable | 0 |

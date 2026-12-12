@@ -1,4 +1,4 @@
-# Weakness: Information Exposure Through an Error Message (33 reports)
+# Weakness: Information Exposure Through an Error Message (34 reports)
 
 *Sorted by bounty amount, then severity, then votes.*
 
@@ -22,18 +22,19 @@
 | 16 | [1844674](../reports/1844674.md) | Install.php File Exposure on Drupal | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | Medium | — | 6 |
 | 17 | [482707](../reports/482707.md) | Information Exposure Through an Error Message at news.starbucks.c | [Starbucks](../by-program/starbucks.md) | Medium | — | 5 |
 | 18 | [460956](../reports/460956.md) | Apache Version Disclosure Through Directory Indexing | [RATELIMITED](../by-program/ratelimited.md) | Medium | — | 3 |
-| 19 | [2213381](../reports/2213381.md) | internal path disclosure via register error | [Tennessee Valley Authority](../by-program/tennessee-valley-authority.md) | Low | — | 36 |
-| 20 | [1385844](../reports/1385844.md) | Information disclosure on error message | [PortSwigger Web Security](../by-program/portswigger.md) | Low | — | 18 |
-| 21 | [775560](../reports/775560.md) | Testing for arbitrary HTTP methods | [DRIVE.NET, Inc.](../by-program/drive_net_inc.md) | Low | — | 16 |
-| 22 | [642847](../reports/642847.md) | Application Design issue for Phone Number field in Registration. | [Kartpay](../by-program/kartpay.md) | Low | — | 15 |
-| 23 | [806151](../reports/806151.md) | Enumeration of username on password reset page | [Endless Group](../by-program/endless_group.md) | Low | — | 13 |
-| 24 | [1106652](../reports/1106652.md) | redirect_to(["string"]) remote code execution | [Ruby on Rails](../by-program/rails.md) | Low | — | 9 |
-| 25 | [219601](../reports/219601.md) | Transferring incorrect data to the http://gip.rocks/v1 endpoint w | [Gratipay](../by-program/gratipay.md) | Low | — | 7 |
-| 26 | [225098](../reports/225098.md) | SQL exception in JSON format | [Nextcloud](../by-program/nextcloud.md) | Low | — | 6 |
-| 27 | [269426](../reports/269426.md) | Tor Project - Full Path Disclosure | [Tor](../by-program/torproject.md) | Low | — | 5 |
-| 28 | [526258](../reports/526258.md) | environment variable leakage in error reporting | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | Low — CVSS 3.3 | — | 4 |
-| 29 | [4040149](../reports/4040149.md) | wlc: Project-wide download fails part-way and leaves stale archiv | [Weblate](../by-program/weblate.md) | Low | — | 4 |
-| 30 | [833836](../reports/833836.md) | Information disclosure of Internal php files on [mackeeper.com/bl | [Clario](../by-program/clario.md) | Low | — | 4 |
-| 31 | [222063](../reports/222063.md) | Sensitive information disclosure via response headers on jenkins. | [Homebrew](../by-program/homebrew.md) | Low | — | 1 |
-| 32 | [439174](../reports/439174.md) | Verbose PHP error messages exposed on a blog article | [HackerOne](../by-program/security.md) | None | — | 11 |
-| 33 | [260645](../reports/260645.md) | Information Discloser | [Legal Robot](../by-program/legalrobot.md) | None | — | 1 |
+| 19 | [3966924](../reports/3966924.md) | Proxy credentials disclosed in ERR_PROXY_INVALID_CONFIG error mes | [Node.js](../by-program/nodejs.md) | Medium — CVSS 6.2 | — | 1 |
+| 20 | [2213381](../reports/2213381.md) | internal path disclosure via register error | [Tennessee Valley Authority](../by-program/tennessee-valley-authority.md) | Low | — | 36 |
+| 21 | [1385844](../reports/1385844.md) | Information disclosure on error message | [PortSwigger Web Security](../by-program/portswigger.md) | Low | — | 18 |
+| 22 | [775560](../reports/775560.md) | Testing for arbitrary HTTP methods | [DRIVE.NET, Inc.](../by-program/drive_net_inc.md) | Low | — | 16 |
+| 23 | [642847](../reports/642847.md) | Application Design issue for Phone Number field in Registration. | [Kartpay](../by-program/kartpay.md) | Low | — | 15 |
+| 24 | [806151](../reports/806151.md) | Enumeration of username on password reset page | [Endless Group](../by-program/endless_group.md) | Low | — | 13 |
+| 25 | [1106652](../reports/1106652.md) | redirect_to(["string"]) remote code execution | [Ruby on Rails](../by-program/rails.md) | Low | — | 9 |
+| 26 | [219601](../reports/219601.md) | Transferring incorrect data to the http://gip.rocks/v1 endpoint w | [Gratipay](../by-program/gratipay.md) | Low | — | 7 |
+| 27 | [225098](../reports/225098.md) | SQL exception in JSON format | [Nextcloud](../by-program/nextcloud.md) | Low | — | 6 |
+| 28 | [269426](../reports/269426.md) | Tor Project - Full Path Disclosure | [Tor](../by-program/torproject.md) | Low | — | 5 |
+| 29 | [526258](../reports/526258.md) | environment variable leakage in error reporting | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | Low — CVSS 3.3 | — | 4 |
+| 30 | [4040149](../reports/4040149.md) | wlc: Project-wide download fails part-way and leaves stale archiv | [Weblate](../by-program/weblate.md) | Low | — | 4 |
+| 31 | [833836](../reports/833836.md) | Information disclosure of Internal php files on [mackeeper.com/bl | [Clario](../by-program/clario.md) | Low | — | 4 |
+| 32 | [222063](../reports/222063.md) | Sensitive information disclosure via response headers on jenkins. | [Homebrew](../by-program/homebrew.md) | Low | — | 1 |
+| 33 | [439174](../reports/439174.md) | Verbose PHP error messages exposed on a blog article | [HackerOne](../by-program/security.md) | None | — | 11 |
+| 34 | [260645](../reports/260645.md) | Information Discloser | [Legal Robot](../by-program/legalrobot.md) | None | — | 1 |
