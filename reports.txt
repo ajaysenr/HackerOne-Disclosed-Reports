@@ -8099,6 +8099,7 @@ https://hackerone.com/reports/1051029 | Public and secret api key leaked in Java
 https://hackerone.com/reports/1051192 | Code Injection via Insecure Yaml.load
 https://hackerone.com/reports/1051369 | Blind Stored XSS Payload fired at the backend on https://█████████/
 https://hackerone.com/reports/1051373 | XSS Reflected on reddit.com via url path
+https://hackerone.com/reports/1051395 | Reflected XSS in ImpressCMS 1.4.1
 https://hackerone.com/reports/1051734 | [intensedebate.com] No Rate Limit On The report Functionality Lead To Delete Any Comment When it is enabled
 https://hackerone.com/reports/1051885 | Insecure ███████ credentials on staging app at ████ leads to application takeover
 https://hackerone.com/reports/1052856 | Reflected XSS в /video
@@ -12724,6 +12725,7 @@ https://hackerone.com/reports/4206093 | Cross-agency advertiser and website name
 https://hackerone.com/reports/4207136 | Entity deletion can leave agency, advertiser, and publisher accounts active
 https://hackerone.com/reports/4209444 | VAST XML injection can replace video playback tracking
 https://hackerone.com/reports/4211442 | Cross-advertiser tracker association exposes tracker metadata
+https://hackerone.com/reports/4211547 | 37signals ID account takeover: Launchpad /authenticate leaks the identity sig in the redirect_uri fragment (2FA bypassed)
 https://hackerone.com/reports/4215622 | Unauthenticated cross-tracker variable injection can suppress conversions
 https://hackerone.com/reports/4216475 | error based SQL injection on ████████
 https://hackerone.com/reports/4218369 | Cross-IP Cookie Disclosure via Empty Custom Host Header Truncation

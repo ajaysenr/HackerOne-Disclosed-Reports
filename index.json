@@ -158293,6 +158293,25 @@
     "votes": 155
   },
   {
+    "id": 1051395,
+    "url": "https://hackerone.com/reports/1051395",
+    "title": "Reflected XSS in ImpressCMS 1.4.1",
+    "visibility": "full",
+    "program": "ImpressCMS",
+    "program_handle": "impresscms",
+    "reporter": "not_hackerone_success",
+    "severity": "medium",
+    "cvss": 5.9,
+    "weakness": "Cross-site Scripting (XSS) - Reflected",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2020-12-05",
+    "disclosed_at": "2026-12-13T21:54:41.881Z",
+    "votes": 1
+  },
+  {
     "id": 1051734,
     "url": "https://hackerone.com/reports/1051734",
     "title": "[intensedebate.com] No Rate Limit On The report Functionality Lead To Delete Any Comment When it is enabled",
@@ -248817,6 +248836,25 @@
     "reported_at": "2026-11-17",
     "disclosed_at": "2026-11-25T10:57:36.227Z",
     "votes": 2
+  },
+  {
+    "id": 4211547,
+    "url": "https://hackerone.com/reports/4211547",
+    "title": "37signals ID account takeover: Launchpad /authenticate leaks the identity sig in the redirect_uri fragment (2FA bypassed)",
+    "visibility": "full",
+    "program": "Basecamp",
+    "program_handle": "basecamp",
+    "reporter": "matty69v",
+    "severity": "medium",
+    "cvss": 6.8,
+    "weakness": "Improper Access Control - Generic",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "URL",
+    "reported_at": "2026-11-17",
+    "disclosed_at": "2026-12-13T17:27:22.196Z",
+    "votes": 8
   },
   {
     "id": 4215622,
