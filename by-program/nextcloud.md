@@ -296,55 +296,55 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 290 | [1169033](../reports/1169033.md) | Targeted phishing attacks in Login flow v2 | Medium — CVSS 6.8 | — | 6 | [rtod](https://hackerone.com/rtod) | 2023-03-03 |
 | 291 | [928280](../reports/928280.md) | Formula Injection vulnerability in CSV export feature | Medium — CVSS 4.7 | — | 6 | [6661620a](https://hackerone.com/6661620a) | 2021-03-04 |
 | 292 | [439828](../reports/439828.md) | Event privacy level does not work in Thunderbird | Medium — CVSS 4.8 | — | 6 | [maksemuz](https://hackerone.com/maksemuz) | 2020-03-01 |
-| 293 | [1018146](../reports/1018146.md) | Potential DDoS when posting long data into workflow validati | Medium — CVSS 5.7 | — | 6 | [demonia](https://hackerone.com/demonia) | 2021-01-21 |
-| 294 | [385037](../reports/385037.md) | Missing SPF flags for customerupdates.nextcloud.com | Medium | — | 6 | [alpertecimer](https://hackerone.com/alpertecimer) | 2020-03-01 |
-| 295 | [631206](../reports/631206.md) | Passcode Protection in Android Devices Can be Bypassed. | Medium | — | 6 | [ctulhu](https://hackerone.com/ctulhu) | 2019-08-27 |
-| 296 | [478957](../reports/478957.md) | Stored XSS/HTML injection in autocomplete suggestions for sh | Medium — CVSS 5.5 | — | 6 | [sjw](https://hackerone.com/sjw) | 2019-06-27 |
-| 297 | [793532](../reports/793532.md) | Email Spoofing | Medium | — | 6 | [mayankraheja069](https://hackerone.com/mayankraheja069) | 2020-02-20 |
-| 298 | [1579820](../reports/1579820.md) | Ownership check missing when updating or deleting attachment | Medium — CVSS 5.4 | — | 6 | [kesselb](https://hackerone.com/kesselb) | 2022-07-06 |
-| 299 | [722748](../reports/722748.md) | Bypass configured 2FA provider with another provider that ca | Medium — CVSS 4.6 | — | 5 | [christophwurst](https://hackerone.com/christophwurst) | 2020-03-01 |
-| 300 | [1697281](../reports/1697281.md) | Name collision of shared folders | Medium — CVSS 5.5 | — | 5 | [aslfv](https://hackerone.com/aslfv) | 2023-04-29 |
-| 301 | [237232](../reports/237232.md) | Unauthenticated 'display name' information leak on enumerati | Medium — CVSS 5.3 | — | 5 | [frankspierings](https://hackerone.com/frankspierings) | 2020-03-01 |
-| 302 | [579116](../reports/579116.md) | Vulnerable W3 Total Cache plugin version in use on nextcloud | Medium | — | 5 | [bc1cc2612e41cc49fc0540f](https://hackerone.com/bc1cc2612e41cc49fc0540f) | 2019-06-21 |
-| 303 | [1081211](../reports/1081211.md) | [nextcloud.com] Control character allowed in Submit Question | Medium | — | 5 | [lmhu](https://hackerone.com/lmhu) | 2021-01-20 |
-| 304 | [1129996](../reports/1129996.md) | Create alias does not validate account id | Medium — CVSS 5.0 | — | 5 | [kesselb](https://hackerone.com/kesselb) | 2021-06-01 |
-| 305 | [742588](../reports/742588.md) | Downgrade encryption scheme and break integrity through know | Medium — CVSS 5.3 | — | 5 | [weizenspreu](https://hackerone.com/weizenspreu) | 2020-11-05 |
-| 306 | [509390](../reports/509390.md) | Missing DNSSEC | Medium | — | 5 | [jelle293](https://hackerone.com/jelle293) | 2019-08-29 |
-| 307 | [224927](../reports/224927.md) | Missing Rate Limiting protection leading to mass triggering  | Medium — CVSS 6.5 | — | 5 | [giligails](https://hackerone.com/giligails) | 2017-06-05 |
-| 308 | [3483708](../reports/3483708.md) | Valid share tokens allow to access tempory upload files of s | Medium — CVSS 6.3 | — | 5 | [pirikara](https://hackerone.com/pirikara) | 2026-06-07 |
-| 309 | [174896](../reports/174896.md) | Dav sharing permissions issue | Medium — CVSS 4.6 | — | 5 | [nickvergessen](https://hackerone.com/nickvergessen) | 2017-05-20 |
-| 310 | [3799010](../reports/3799010.md) | TaskProcessing callback authorization bypass allows ex-membe | Medium — CVSS 4.3 | — | 5 | [kuninogu](https://hackerone.com/kuninogu) | 2026-08-14 |
-| 311 | [1794462](../reports/1794462.md) | Website PHP source code returned in javascript | Medium — CVSS 4.8 | — | 4 | [mdfarhanchowdhuryhasin](https://hackerone.com/mdfarhanchowdhuryhasin) | 2023-04-10 |
-| 312 | [148897](../reports/148897.md) | [Thirdparty] Stored XSS in chat module - nextcloud server 9. | Medium — CVSS 5.4 | — | 4 | [egrep](https://hackerone.com/egrep) | 2016-11-02 |
-| 313 | [924393](../reports/924393.md) | PIN for passwordless WebAuthn is asked for but not verified | Medium — CVSS 4.3 | — | 4 | [dschuermann](https://hackerone.com/dschuermann) | 2020-10-28 |
-| 314 | [229170](../reports/229170.md) | RTLO character allowed in shared files | Medium | — | 4 | [inhibitor181](https://hackerone.com/inhibitor181) | 2020-08-17 |
-| 315 | [3490059](../reports/3490059.md) | Unicode RTLO character allowed in uploaded filenames leading | Medium — CVSS 4.3 | — | 4 | [khoof](https://hackerone.com/khoof) | 2026-11-26 |
-| 316 | [915585](../reports/915585.md) | Social App does not validate server certificates for outgoin | Medium — CVSS 5.4 | — | 4 | [sanktjodel](https://hackerone.com/sanktjodel) | 2020-11-17 |
-| 317 | [1954711](../reports/1954711.md) | user_oidc app is missing bruteforce protection | Medium — CVSS 5.5 | — | 4 | [nickvergessen](https://hackerone.com/nickvergessen) | 2023-06-23 |
-| 318 | [1652903](../reports/1652903.md) | Exception logging in Sharepoint app reveals clear-text conne | Medium — CVSS 4.0 | — | 4 | [kichernde_erbse](https://hackerone.com/kichernde_erbse) | 2022-11-26 |
-| 319 | [1806223](../reports/1806223.md) | Reference fetch can saturate the server bandwidth for 10 sec | Medium — CVSS 5.7 | — | 4 | [brthnc](https://hackerone.com/brthnc) | 2023-04-29 |
-| 320 | [1167817](../reports/1167817.md) | Federated shares are not password protected | Medium — CVSS 5.9 | — | 3 | [rtod](https://hackerone.com/rtod) | 2021-06-16 |
-| 321 | [188195](../reports/188195.md) | Login Hints on Admin Panel | Medium | — | 3 | [madhur_bhargava](https://hackerone.com/madhur_bhargava) | 2016-12-05 |
-| 322 | [3623149](../reports/3623149.md) | SSRF via User-Controlled Push proxyServer in Notifications P | Medium — CVSS 5.4 | — | 3 | [yoyomiski](https://hackerone.com/yoyomiski) | 2026-09-30 |
-| 323 | [4084896](../reports/4084896.md) | user_saml: the WebDAV entry point primes an environment-vari | Medium — CVSS 4.3 | — | 3 | [jakubk](https://hackerone.com/jakubk) | 2026-12-05 |
-| 324 | [1183302](../reports/1183302.md) | Default Nextcloud allows http federated shares | Medium | — | 3 | [rtod](https://hackerone.com/rtod) | 2021-05-11 |
-| 325 | [685491](../reports/685491.md) | Persistent XSS on favorite via filename | Medium | — | 3 | [foobar7](https://hackerone.com/foobar7) | 2019-12-12 |
-| 326 | [462441](../reports/462441.md) | Retrieval and alteration of exposed media on Android Oreo  | Medium — CVSS 5.9 | — | 3 | [doragon](https://hackerone.com/doragon) | 2019-06-26 |
-| 327 | [498852](../reports/498852.md) | XSS On Nextcloud Integrated with zimbra drive | Medium | — | 3 | [mondhers](https://hackerone.com/mondhers) | 2019-11-11 |
-| 328 | [4045198](../reports/4045198.md) | nextcloud/mail: avatars endpoint resolves any address to a l | Medium — CVSS 4.3 | — | 3 | [jakubk](https://hackerone.com/jakubk) | 2026-12-05 |
-| 329 | [1476709](../reports/1476709.md) | Information Exposure Through Directory Listing vulnerability | Medium | — | 3 | [b82e8b928c2b3d60a82d6ec](https://hackerone.com/b82e8b928c2b3d60a82d6ec) | 2022-02-11 |
-| 330 | [743505](../reports/743505.md) | Improper confidentiality protection of server-side encryptio | Medium — CVSS 5.3 | — | 3 | [weizenspreu](https://hackerone.com/weizenspreu) | 2020-11-13 |
-| 331 | [165353](../reports/165353.md) | **minor issue ** -Nextcloud 10.0 session issue with desktop  | Medium | — | 3 | [egrep](https://hackerone.com/egrep) | 2020-03-01 |
-| 332 | [4004074](../reports/4004074.md) | Nextcloud subadmin → admin takeover when allowed_admin_range | Medium — CVSS 5.0 | — | 3 | [jakubk](https://hackerone.com/jakubk) | 2026-11-20 |
-| 333 | [380102](../reports/380102.md) | Missing memory corruption protection on Windows release buil | Medium — CVSS 4.7 | — | 2 | [secconsult](https://hackerone.com/secconsult) | 2020-08-14 |
-| 334 | [222667](../reports/222667.md) | Possible SSRF in email server settings(SMTP mode) | Medium | — | 2 | [xifengweiyu](https://hackerone.com/xifengweiyu) | 2017-05-15 |
-| 335 | [221043](../reports/221043.md) | CSRF token validation is missing | Medium | — | 2 | [596a96cc7bf9108cd896f33c4](https://hackerone.com/596a96cc7bf9108cd896f33c4) | 2017-04-19 |
-| 336 | [222660](../reports/222660.md) | The email API to test email-server settings is unlimited and | Medium | — | 2 | [xifengweiyu](https://hackerone.com/xifengweiyu) | 2017-04-24 |
-| 337 | [218876](../reports/218876.md) | Share tokens for public calendars disclosed (NC-SA-2017-011) | Medium — CVSS 4.3 | — | 2 | [lukasreschke](https://hackerone.com/lukasreschke) | 2017-06-06 |
-| 338 | [255822](../reports/255822.md) | WebDAV Empty Property search leads to full CPU usage | Medium — CVSS 4.3 | — | 1 | [julzify](https://hackerone.com/julzify) | 2020-03-01 |
-| 339 | [961997](../reports/961997.md) | Denial of Service when entring an Array in email at seetings | Medium | — | 1 | [stilobit](https://hackerone.com/stilobit) | 2020-08-19 |
-| 340 | [3511955](../reports/3511955.md) | Unauthorized users can enumerate internal team resources via | Medium — CVSS 4.3 | — | 1 | [yoyomiski](https://hackerone.com/yoyomiski) | 2026-10-27 |
-| 341 | [3682163](../reports/3682163.md) | Files Confidential tagging can be bypassed with # in filenam | Medium — CVSS 5.0 | — | 1 | [xavlimsg](https://hackerone.com/xavlimsg) | 2026-10-27 |
+| 293 | [3682163](../reports/3682163.md) | Files Confidential tagging can be bypassed with # in filenam | Medium — CVSS 5.0 | — | 6 | [xavlimsg](https://hackerone.com/xavlimsg) | 2026-10-27 |
+| 294 | [1018146](../reports/1018146.md) | Potential DDoS when posting long data into workflow validati | Medium — CVSS 5.7 | — | 6 | [demonia](https://hackerone.com/demonia) | 2021-01-21 |
+| 295 | [385037](../reports/385037.md) | Missing SPF flags for customerupdates.nextcloud.com | Medium | — | 6 | [alpertecimer](https://hackerone.com/alpertecimer) | 2020-03-01 |
+| 296 | [631206](../reports/631206.md) | Passcode Protection in Android Devices Can be Bypassed. | Medium | — | 6 | [ctulhu](https://hackerone.com/ctulhu) | 2019-08-27 |
+| 297 | [478957](../reports/478957.md) | Stored XSS/HTML injection in autocomplete suggestions for sh | Medium — CVSS 5.5 | — | 6 | [sjw](https://hackerone.com/sjw) | 2019-06-27 |
+| 298 | [793532](../reports/793532.md) | Email Spoofing | Medium | — | 6 | [mayankraheja069](https://hackerone.com/mayankraheja069) | 2020-02-20 |
+| 299 | [1579820](../reports/1579820.md) | Ownership check missing when updating or deleting attachment | Medium — CVSS 5.4 | — | 6 | [kesselb](https://hackerone.com/kesselb) | 2022-07-06 |
+| 300 | [722748](../reports/722748.md) | Bypass configured 2FA provider with another provider that ca | Medium — CVSS 4.6 | — | 5 | [christophwurst](https://hackerone.com/christophwurst) | 2020-03-01 |
+| 301 | [1697281](../reports/1697281.md) | Name collision of shared folders | Medium — CVSS 5.5 | — | 5 | [aslfv](https://hackerone.com/aslfv) | 2023-04-29 |
+| 302 | [237232](../reports/237232.md) | Unauthenticated 'display name' information leak on enumerati | Medium — CVSS 5.3 | — | 5 | [frankspierings](https://hackerone.com/frankspierings) | 2020-03-01 |
+| 303 | [579116](../reports/579116.md) | Vulnerable W3 Total Cache plugin version in use on nextcloud | Medium | — | 5 | [bc1cc2612e41cc49fc0540f](https://hackerone.com/bc1cc2612e41cc49fc0540f) | 2019-06-21 |
+| 304 | [1081211](../reports/1081211.md) | [nextcloud.com] Control character allowed in Submit Question | Medium | — | 5 | [lmhu](https://hackerone.com/lmhu) | 2021-01-20 |
+| 305 | [1129996](../reports/1129996.md) | Create alias does not validate account id | Medium — CVSS 5.0 | — | 5 | [kesselb](https://hackerone.com/kesselb) | 2021-06-01 |
+| 306 | [742588](../reports/742588.md) | Downgrade encryption scheme and break integrity through know | Medium — CVSS 5.3 | — | 5 | [weizenspreu](https://hackerone.com/weizenspreu) | 2020-11-05 |
+| 307 | [509390](../reports/509390.md) | Missing DNSSEC | Medium | — | 5 | [jelle293](https://hackerone.com/jelle293) | 2019-08-29 |
+| 308 | [224927](../reports/224927.md) | Missing Rate Limiting protection leading to mass triggering  | Medium — CVSS 6.5 | — | 5 | [giligails](https://hackerone.com/giligails) | 2017-06-05 |
+| 309 | [3483708](../reports/3483708.md) | Valid share tokens allow to access tempory upload files of s | Medium — CVSS 6.3 | — | 5 | [pirikara](https://hackerone.com/pirikara) | 2026-06-07 |
+| 310 | [174896](../reports/174896.md) | Dav sharing permissions issue | Medium — CVSS 4.6 | — | 5 | [nickvergessen](https://hackerone.com/nickvergessen) | 2017-05-20 |
+| 311 | [3799010](../reports/3799010.md) | TaskProcessing callback authorization bypass allows ex-membe | Medium — CVSS 4.3 | — | 5 | [kuninogu](https://hackerone.com/kuninogu) | 2026-08-14 |
+| 312 | [1794462](../reports/1794462.md) | Website PHP source code returned in javascript | Medium — CVSS 4.8 | — | 4 | [mdfarhanchowdhuryhasin](https://hackerone.com/mdfarhanchowdhuryhasin) | 2023-04-10 |
+| 313 | [148897](../reports/148897.md) | [Thirdparty] Stored XSS in chat module - nextcloud server 9. | Medium — CVSS 5.4 | — | 4 | [egrep](https://hackerone.com/egrep) | 2016-11-02 |
+| 314 | [924393](../reports/924393.md) | PIN for passwordless WebAuthn is asked for but not verified | Medium — CVSS 4.3 | — | 4 | [dschuermann](https://hackerone.com/dschuermann) | 2020-10-28 |
+| 315 | [229170](../reports/229170.md) | RTLO character allowed in shared files | Medium | — | 4 | [inhibitor181](https://hackerone.com/inhibitor181) | 2020-08-17 |
+| 316 | [3490059](../reports/3490059.md) | Unicode RTLO character allowed in uploaded filenames leading | Medium — CVSS 4.3 | — | 4 | [khoof](https://hackerone.com/khoof) | 2026-11-26 |
+| 317 | [915585](../reports/915585.md) | Social App does not validate server certificates for outgoin | Medium — CVSS 5.4 | — | 4 | [sanktjodel](https://hackerone.com/sanktjodel) | 2020-11-17 |
+| 318 | [1954711](../reports/1954711.md) | user_oidc app is missing bruteforce protection | Medium — CVSS 5.5 | — | 4 | [nickvergessen](https://hackerone.com/nickvergessen) | 2023-06-23 |
+| 319 | [1652903](../reports/1652903.md) | Exception logging in Sharepoint app reveals clear-text conne | Medium — CVSS 4.0 | — | 4 | [kichernde_erbse](https://hackerone.com/kichernde_erbse) | 2022-11-26 |
+| 320 | [1806223](../reports/1806223.md) | Reference fetch can saturate the server bandwidth for 10 sec | Medium — CVSS 5.7 | — | 4 | [brthnc](https://hackerone.com/brthnc) | 2023-04-29 |
+| 321 | [1167817](../reports/1167817.md) | Federated shares are not password protected | Medium — CVSS 5.9 | — | 3 | [rtod](https://hackerone.com/rtod) | 2021-06-16 |
+| 322 | [188195](../reports/188195.md) | Login Hints on Admin Panel | Medium | — | 3 | [madhur_bhargava](https://hackerone.com/madhur_bhargava) | 2016-12-05 |
+| 323 | [3623149](../reports/3623149.md) | SSRF via User-Controlled Push proxyServer in Notifications P | Medium — CVSS 5.4 | — | 3 | [yoyomiski](https://hackerone.com/yoyomiski) | 2026-09-30 |
+| 324 | [4084896](../reports/4084896.md) | user_saml: the WebDAV entry point primes an environment-vari | Medium — CVSS 4.3 | — | 3 | [jakubk](https://hackerone.com/jakubk) | 2026-12-05 |
+| 325 | [1183302](../reports/1183302.md) | Default Nextcloud allows http federated shares | Medium | — | 3 | [rtod](https://hackerone.com/rtod) | 2021-05-11 |
+| 326 | [685491](../reports/685491.md) | Persistent XSS on favorite via filename | Medium | — | 3 | [foobar7](https://hackerone.com/foobar7) | 2019-12-12 |
+| 327 | [462441](../reports/462441.md) | Retrieval and alteration of exposed media on Android Oreo  | Medium — CVSS 5.9 | — | 3 | [doragon](https://hackerone.com/doragon) | 2019-06-26 |
+| 328 | [498852](../reports/498852.md) | XSS On Nextcloud Integrated with zimbra drive | Medium | — | 3 | [mondhers](https://hackerone.com/mondhers) | 2019-11-11 |
+| 329 | [4045198](../reports/4045198.md) | nextcloud/mail: avatars endpoint resolves any address to a l | Medium — CVSS 4.3 | — | 3 | [jakubk](https://hackerone.com/jakubk) | 2026-12-05 |
+| 330 | [1476709](../reports/1476709.md) | Information Exposure Through Directory Listing vulnerability | Medium | — | 3 | [b82e8b928c2b3d60a82d6ec](https://hackerone.com/b82e8b928c2b3d60a82d6ec) | 2022-02-11 |
+| 331 | [743505](../reports/743505.md) | Improper confidentiality protection of server-side encryptio | Medium — CVSS 5.3 | — | 3 | [weizenspreu](https://hackerone.com/weizenspreu) | 2020-11-13 |
+| 332 | [165353](../reports/165353.md) | **minor issue ** -Nextcloud 10.0 session issue with desktop  | Medium | — | 3 | [egrep](https://hackerone.com/egrep) | 2020-03-01 |
+| 333 | [4004074](../reports/4004074.md) | Nextcloud subadmin → admin takeover when allowed_admin_range | Medium — CVSS 5.0 | — | 3 | [jakubk](https://hackerone.com/jakubk) | 2026-11-20 |
+| 334 | [380102](../reports/380102.md) | Missing memory corruption protection on Windows release buil | Medium — CVSS 4.7 | — | 2 | [secconsult](https://hackerone.com/secconsult) | 2020-08-14 |
+| 335 | [222667](../reports/222667.md) | Possible SSRF in email server settings(SMTP mode) | Medium | — | 2 | [xifengweiyu](https://hackerone.com/xifengweiyu) | 2017-05-15 |
+| 336 | [221043](../reports/221043.md) | CSRF token validation is missing | Medium | — | 2 | [596a96cc7bf9108cd896f33c4](https://hackerone.com/596a96cc7bf9108cd896f33c4) | 2017-04-19 |
+| 337 | [222660](../reports/222660.md) | The email API to test email-server settings is unlimited and | Medium | — | 2 | [xifengweiyu](https://hackerone.com/xifengweiyu) | 2017-04-24 |
+| 338 | [218876](../reports/218876.md) | Share tokens for public calendars disclosed (NC-SA-2017-011) | Medium — CVSS 4.3 | — | 2 | [lukasreschke](https://hackerone.com/lukasreschke) | 2017-06-06 |
+| 339 | [255822](../reports/255822.md) | WebDAV Empty Property search leads to full CPU usage | Medium — CVSS 4.3 | — | 1 | [julzify](https://hackerone.com/julzify) | 2020-03-01 |
+| 340 | [961997](../reports/961997.md) | Denial of Service when entring an Array in email at seetings | Medium | — | 1 | [stilobit](https://hackerone.com/stilobit) | 2020-08-19 |
+| 341 | [3511955](../reports/3511955.md) | Unauthorized users can enumerate internal team resources via | Medium — CVSS 4.3 | — | 1 | [yoyomiski](https://hackerone.com/yoyomiski) | 2026-10-27 |
 | 342 | [1211061](../reports/1211061.md) | Leaking sensitive information through JSON  file path. | Medium | — | 1 | [rohitburke](https://hackerone.com/rohitburke) | 2022-02-07 |
 | 343 | [3566607](../reports/3566607.md) | No password confirmation required when using apptoken on sen | Medium — CVSS 5.3 | — | 0 | [npc](https://hackerone.com/npc) | 2026-10-27 |
 | 344 | [3696266](../reports/3696266.md) | Path Traversal in Nextcloud Talk Android Exposes User Creden | Medium — CVSS 4.5 | — | 0 | [mirachael](https://hackerone.com/mirachael) | 2026-08-24 |

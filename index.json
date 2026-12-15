@@ -237563,7 +237563,7 @@
     "asset_type": "SOURCE_CODE",
     "reported_at": "2026-04-18",
     "disclosed_at": "2026-10-27T11:00:19.687Z",
-    "votes": 1
+    "votes": 6
   },
   {
     "id": 3682666,
@@ -243327,6 +243327,48 @@
     "reported_at": "2026-08-11",
     "disclosed_at": "2026-10-30T21:41:09.957Z",
     "votes": 2
+  },
+  {
+    "id": 3934748,
+    "url": "https://hackerone.com/reports/3934748",
+    "title": "MagicYUV heap overwrite in video analyzer (Very likely RCE)",
+    "visibility": "no-content",
+    "program": "Basecamp",
+    "program_handle": "basecamp",
+    "reporter": "laudas",
+    "severity": "high",
+    "cvss": 8.5,
+    "weakness": "Classic Buffer Overflow",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-8461"
+    ],
+    "substate": "resolved",
+    "asset_type": "URL",
+    "reported_at": "2026-08-12",
+    "disclosed_at": "2026-12-15T05:54:59.347Z",
+    "votes": 5
+  },
+  {
+    "id": 3935469,
+    "url": "https://hackerone.com/reports/3935469",
+    "title": "OpenEXR heap overwrite in video poster worker",
+    "visibility": "no-content",
+    "program": "Basecamp",
+    "program_handle": "basecamp",
+    "reporter": "laudas",
+    "severity": "high",
+    "cvss": 8.5,
+    "weakness": "Heap Overflow",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2025-59732"
+    ],
+    "substate": "resolved",
+    "asset_type": "URL",
+    "reported_at": "2026-08-12",
+    "disclosed_at": "2026-12-15T05:55:50.537Z",
+    "votes": 7
   },
   {
     "id": 3938185,

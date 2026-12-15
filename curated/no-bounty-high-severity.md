@@ -1,4 +1,4 @@
-# High/Critical Severity — No Bounty Paid (2484 total)
+# High/Critical Severity — No Bounty Paid (2486 total)
 
 High or Critical severity reports that received no bounty. Useful for understanding out-of-scope rulings, informative closures, and program policy gaps.
 
@@ -2062,6 +2062,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [1089914](../reports/1089914.md) | Responsible Disclosure of Privacy Leakage Issue | [GitLab](../by-program/gitlab.md) | High | Informative | 7 |
 | [709072](../reports/709072.md) | Null byte Injection in https://████/ | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | High | Resolved | 7 |
 | [3127562](../reports/3127562.md) | SQL Injection via URL | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | High | Resolved | 7 |
+| [3935469](../reports/3935469.md) | OpenEXR heap overwrite in video poster worker | [Basecamp](../by-program/basecamp.md) | High — CVSS 8.5 | Resolved | 7 |
 | [407319](../reports/407319.md) | ActiveStorage service's signed URLs can be hijacked via AppCache+ | [Ruby on Rails](../by-program/rails.md) | High — CVSS 7.4 | Resolved | 7 |
 | [190016](../reports/190016.md) | [network.informatica.com] The login form XSS via the referer valu | [Informatica](../by-program/informatica.md) | High | Resolved | 7 |
 | [229199](../reports/229199.md) | Limited code execution vulnerability on a DoD website | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | High | Resolved | 7 |
@@ -2160,6 +2161,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [319480](../reports/319480.md) | Broken Authentication: A project addition request can be used mul | [Semrush](../by-program/semrush.md) | High | Informative | 5 |
 | [190020](../reports/190020.md) | [careers.informatica.com] XSS on "isJTN" | [Informatica](../by-program/informatica.md) | High | Resolved | 5 |
 | [384939](../reports/384939.md) | http-live-simulator npm module is prone to path traversal attacks | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | High — CVSS 8.6 | Resolved | 5 |
+| [3934748](../reports/3934748.md) | MagicYUV heap overwrite in video analyzer (Very likely RCE) | [Basecamp](../by-program/basecamp.md) | High — CVSS 8.5 | Resolved | 5 |
 | [202965](../reports/202965.md) | CVE-2017-5341 The OTV parser in tcpdump before 4.9.0 has a buffer | [Internet Bug Bounty](../by-program/ibb.md) | High — CVSS 7.3 | Resolved | 5 |
 | [3736889](../reports/3736889.md) | NULL pointer dereference in node:sqlite DatabaseSync#applyChanges | [Node.js](../by-program/nodejs.md) | High — CVSS 7.5 | Informative | 5 |
 | [3693636](../reports/3693636.md) | wallet-rpc crash via malformed /gettransactions response (empty t | [Monero](../by-program/monero.md) | High — CVSS 7.5 | Resolved | 5 |
