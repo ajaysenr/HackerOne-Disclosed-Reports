@@ -248503,6 +248503,25 @@
     "votes": 0
   },
   {
+    "id": 4166876,
+    "url": "https://hackerone.com/reports/4166876",
+    "title": "CSRF Protection Bypass Allows Bulk Mailbox Purge via Tokenless GET Requests in Roundcube 1.7.5",
+    "visibility": "full",
+    "program": "Nextcloud",
+    "program_handle": "nextcloud",
+    "reporter": "threalwinky",
+    "severity": "medium",
+    "cvss": 5.4,
+    "weakness": "Cross-Site Request Forgery (CSRF)",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-11-02",
+    "disclosed_at": "2026-12-16T09:11:52.303Z",
+    "votes": 5
+  },
+  {
     "id": 4172573,
     "url": "https://hackerone.com/reports/4172573",
     "title": "In-Game Overlay UI Displays Spoofed Names in Received Game Invites",
@@ -249063,6 +249082,27 @@
     "votes": 6
   },
   {
+    "id": 4246200,
+    "url": "https://hackerone.com/reports/4246200",
+    "title": "XML injection in VAST delivery of Inline Network Video Ad banners",
+    "visibility": "no-content",
+    "program": "Revive Adserver",
+    "program_handle": "revive_adserver",
+    "reporter": "ahmet41",
+    "severity": "medium",
+    "cvss": 4.3,
+    "weakness": "XML Injection",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-138271"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-11-27",
+    "disclosed_at": "2026-12-16T11:19:51.953Z",
+    "votes": 1
+  },
+  {
     "id": 4246282,
     "url": "https://hackerone.com/reports/4246282",
     "title": "Removed lemlist team member retains API read/write access via JWTs issued before removal",
@@ -249082,6 +249122,27 @@
     "votes": 8
   },
   {
+    "id": 4247648,
+    "url": "https://hackerone.com/reports/4247648",
+    "title": "Cross-agency tracker access and takeover through tracker-edit.php",
+    "visibility": "no-content",
+    "program": "Revive Adserver",
+    "program_handle": "revive_adserver",
+    "reporter": "fiskekutteren",
+    "severity": "medium",
+    "cvss": 5.4,
+    "weakness": "Insecure Direct Object Reference (IDOR)",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-138272"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-11-28",
+    "disclosed_at": "2026-12-16T11:22:20.475Z",
+    "votes": 0
+  },
+  {
     "id": 4247943,
     "url": "https://hackerone.com/reports/4247943",
     "title": "Schannel: CURLSSLOPT_AUTO_CLIENT_CERT authenticates after cross-origin redirect via session cache",
@@ -249099,6 +249160,48 @@
     "reported_at": "2026-11-28",
     "disclosed_at": "2026-11-30T10:23:22.860Z",
     "votes": 0
+  },
+  {
+    "id": 4249532,
+    "url": "https://hackerone.com/reports/4249532",
+    "title": "Reflected XSS in adlayer invocation colour settings",
+    "visibility": "no-content",
+    "program": "Revive Adserver",
+    "program_handle": "revive_adserver",
+    "reporter": "h0rk1p",
+    "severity": "medium",
+    "cvss": 4.7,
+    "weakness": "Cross-site Scripting (XSS) - Reflected",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-93702"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-11-29",
+    "disclosed_at": "2026-12-16T11:22:35.212Z",
+    "votes": 0
+  },
+  {
+    "id": 4250617,
+    "url": "https://hackerone.com/reports/4250617",
+    "title": "Cross-agency channels can be used in banner delivery rules",
+    "visibility": "no-content",
+    "program": "Revive Adserver",
+    "program_handle": "revive_adserver",
+    "reporter": "h0rk1p",
+    "severity": "low",
+    "cvss": 3.1,
+    "weakness": "Improper Access Control - Generic",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-93703"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-11-29",
+    "disclosed_at": "2026-12-16T11:23:59.201Z",
+    "votes": 1
   },
   {
     "id": 4257154,
@@ -249139,6 +249242,27 @@
     "votes": 7
   },
   {
+    "id": 4260588,
+    "url": "https://hackerone.com/reports/4260588",
+    "title": "Report scope field lists all agencies' websites to advertiser users",
+    "visibility": "no-content",
+    "program": "Revive Adserver",
+    "program_handle": "revive_adserver",
+    "reporter": "sakitoxp",
+    "severity": "medium",
+    "cvss": 4.3,
+    "weakness": "Information Disclosure",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-93704"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-12-02",
+    "disclosed_at": "2026-12-16T11:23:09.537Z",
+    "votes": 2
+  },
+  {
     "id": 4260611,
     "url": "https://hackerone.com/reports/4260611",
     "title": "Quadratic-time parsing of an FTP PASV reply can stall curl",
@@ -249156,6 +249280,27 @@
     "reported_at": "2026-12-02",
     "disclosed_at": "2026-12-02T13:13:10.542Z",
     "votes": 4
+  },
+  {
+    "id": 4264891,
+    "url": "https://hackerone.com/reports/4264891",
+    "title": "Zone deletion and banner activation permissions not enforced in the API",
+    "visibility": "no-content",
+    "program": "Revive Adserver",
+    "program_handle": "revive_adserver",
+    "reporter": "mbeccati",
+    "severity": "medium",
+    "cvss": 4.3,
+    "weakness": "Improper Access Control - Generic",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-93705"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-12-03",
+    "disclosed_at": "2026-12-16T11:21:28.915Z",
+    "votes": 1
   },
   {
     "id": 4265852,
@@ -249194,5 +249339,26 @@
     "reported_at": "2026-12-03",
     "disclosed_at": "2026-12-15T17:31:40.682Z",
     "votes": 70
+  },
+  {
+    "id": 4275437,
+    "url": "https://hackerone.com/reports/4275437",
+    "title": "Cross-agency entity moves through automatic account switching",
+    "visibility": "no-content",
+    "program": "Revive Adserver",
+    "program_handle": "revive_adserver",
+    "reporter": "imari-0",
+    "severity": "medium",
+    "cvss": 4.2,
+    "weakness": "Improper Access Control - Generic",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2026-93706"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-12-06",
+    "disclosed_at": "2026-12-16T11:23:26.448Z",
+    "votes": 2
   }
 ]
