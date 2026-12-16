@@ -249175,5 +249175,24 @@
     "reported_at": "2026-12-03",
     "disclosed_at": "2026-12-05T11:54:33.472Z",
     "votes": 4
+  },
+  {
+    "id": 4266784,
+    "url": "https://hackerone.com/reports/4266784",
+    "title": "Stored one-click XSS via Mermaid/jquery-ujs and CSP-allowed Marketo JSONP callback",
+    "visibility": "no-content",
+    "program": "HackerOne",
+    "program_handle": "security",
+    "reporter": "nightmaresthereallol",
+    "severity": "high",
+    "cvss": 8.5,
+    "weakness": "Cross-site Scripting (XSS) - Stored",
+    "bounty": 7000.0,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "URL",
+    "reported_at": "2026-12-03",
+    "disclosed_at": "2026-12-15T17:31:40.682Z",
+    "votes": 70
   }
 ]

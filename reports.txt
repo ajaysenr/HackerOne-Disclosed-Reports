@@ -12742,3 +12742,4 @@ https://hackerone.com/reports/4257154 | Set-Cookie whose first Domain attribute 
 https://hackerone.com/reports/4260460 | CRLF injection in the XOAUTH2 bearer token allows HTTP header injection and HTTP/1.1 request splitting
 https://hackerone.com/reports/4260611 | Quadratic-time parsing of an FTP PASV reply can stall curl
 https://hackerone.com/reports/4265852 | heap-use-after-free in HSTS cache save via reentrant HSTS write callback
+https://hackerone.com/reports/4266784 | Stored one-click XSS via Mermaid/jquery-ujs and CSP-allowed Marketo JSONP callback
