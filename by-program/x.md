@@ -16,8 +16,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 10 | [2244229](../reports/2244229.md) | Cross-Domain Leakage of X Username / UserID due to  Dynamica | Medium — CVSS 4.7 | $1,500 | 112 | [th0h0](https://hackerone.com/th0h0) | 2024-05-10 |
 | 11 | [505424](../reports/505424.md) | Twitter ID exposure via error-based side-channel attack | Medium — CVSS 5.7 | $1,470 | 153 | [terjanq](https://hackerone.com/terjanq) | 2019-05-16 |
 | 12 | [49759](../reports/49759.md) | Open Redirect leak of authenticity_token lead to full accoun | None | $1,400 | 7 | [seifelsallamy](https://hackerone.com/seifelsallamy) | 2015-04-03 |
-| 13 | [53098](../reports/53098.md) | XSS in twitter.com/safety/unsafe_link_warning | None | $1,400 | 4 | [masatokinugawa](https://hackerone.com/masatokinugawa) | 2015-04-03 |
-| 14 | [42961](../reports/42961.md) | fabric.io - app member can make himself an admin | None | $1,400 | 4 | [satishb3](https://hackerone.com/satishb3) | 2015-03-09 |
+| 13 | [42961](../reports/42961.md) | fabric.io - app member can make himself an admin | None | $1,400 | 4 | [satishb3](https://hackerone.com/satishb3) | 2015-03-09 |
+| 14 | [53098](../reports/53098.md) | XSS in twitter.com/safety/unsafe_link_warning | None | $1,400 | 4 | [masatokinugawa](https://hackerone.com/masatokinugawa) | 2015-04-03 |
 | 15 | [33091](../reports/33091.md) | DOM Cross-Site Scripting ( XSS ) | None | $1,400 | 3 | [avram](https://hackerone.com/avram) | 2014-12-03 |
 | 16 | [143935](../reports/143935.md) | [sms-be-vip.twitter.com] vulnerable to Jetleak | None | $1,260 | 28 | [molejarka](https://hackerone.com/molejarka) | 2018-04-02 |
 | 17 | [46485](../reports/46485.md) | Problem with OAuth | None | $1,260 | 6 | [sandeep10092819](https://hackerone.com/sandeep10092819) | 2015-11-14 |
@@ -79,8 +79,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 73 | [55670](../reports/55670.md) | Fabric.io:  Ex-admin of an organization can delete team memb | None | $280 | 8 | [satishb3](https://hackerone.com/satishb3) | 2015-11-01 |
 | 74 | [29835](../reports/29835.md) | Profile Pic padding (Length-hiding) fails due to use of GZIP | None | $280 | 7 | [ericlaw](https://hackerone.com/ericlaw) | 2016-03-18 |
 | 75 | [39631](../reports/39631.md) | Open redirection in fabric.io | None | $280 | 3 | [avicoder_](https://hackerone.com/avicoder_) | 2014-12-18 |
-| 76 | [95243](../reports/95243.md) | Following a User Actually Follows Another User | None | $280 | 1 | [ericr](https://hackerone.com/ericr) | 2015-12-02 |
-| 77 | [97510](../reports/97510.md) | Following a User After Favoriting Actually Follows Another U | None | $280 | 1 | [ericr](https://hackerone.com/ericr) | 2015-12-02 |
+| 76 | [97510](../reports/97510.md) | Following a User After Favoriting Actually Follows Another U | None | $280 | 1 | [ericr](https://hackerone.com/ericr) | 2015-12-02 |
+| 77 | [95243](../reports/95243.md) | Following a User Actually Follows Another User | None | $280 | 1 | [ericr](https://hackerone.com/ericr) | 2015-12-02 |
 | 78 | [2257374](../reports/2257374.md) | Bypassing x profile verification to receive instant blue che | Low | $250 | 57 | [itsdavid](https://hackerone.com/itsdavid) | 2024-03-26 |
 | 79 | [175451](../reports/175451.md) | Full Path Disclosure at 27.prd.vine.co | Low | $140 | 3 | [punkrock](https://hackerone.com/punkrock) | 2016-10-21 |
 | 80 | [278191](../reports/278191.md) | Listing of Amazon S3 Bucket accessible to any amazon authent | None | $140 | 36 | [segumarc](https://hackerone.com/segumarc) | 2017-11-19 |
@@ -110,8 +110,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 104 | [275518](../reports/275518.md) | Blind XSS in Mobpub Marketplace Admin Production | Sentry vi | High | — | 63 | [harisec](https://hackerone.com/harisec) | 2018-02-17 |
 | 105 | [970157](../reports/970157.md) | Bypass Password Authentication to Update the Password | High | — | 55 | [a13h1](https://hackerone.com/a13h1) | 2021-01-11 |
 | 106 | [99600](../reports/99600.md) | Urgent : Unauthorised Access to Media content of all Direct  | High | — | 39 | [indoappsec](https://hackerone.com/indoappsec) | 2018-03-21 |
-| 107 | [426147](../reports/426147.md) | CORS misconfig | Account Takeover | High | — | 30 | [nahoragg](https://hackerone.com/nahoragg) | 2018-12-10 |
-| 108 | [189548](../reports/189548.md) | GNIP subdomain take over | High | — | 30 | [hussein98d](https://hackerone.com/hussein98d) | 2017-02-06 |
+| 107 | [189548](../reports/189548.md) | GNIP subdomain take over | High | — | 30 | [hussein98d](https://hackerone.com/hussein98d) | 2017-02-06 |
+| 108 | [426147](../reports/426147.md) | CORS misconfig | Account Takeover | High | — | 30 | [nahoragg](https://hackerone.com/nahoragg) | 2018-12-10 |
 | 109 | [273698](../reports/273698.md) | Unauthorized Access to Protected Tweets via niche.co API | High | — | 22 | [eidelweiss](https://hackerone.com/eidelweiss) | 2017-11-02 |
 | 110 | [715996](../reports/715996.md) | http request smuggling in  twitter.com | High | — | 17 | [protostar0](https://hackerone.com/protostar0) | 2020-11-18 |
 | 111 | [399174](../reports/399174.md) | Access MoPub Reports Data even after Company removed you fro | High | — | 11 | [suyog](https://hackerone.com/suyog) | 2019-11-05 |
@@ -123,8 +123,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 117 | [867616](../reports/867616.md) | XSS via referrer parameter | Medium | — | 124 | [keer0k](https://hackerone.com/keer0k) | 2020-10-26 |
 | 118 | [612231](../reports/612231.md) | Github Token Leaked publicly for https://github.com/mopub | Medium | — | 91 | [moro139](https://hackerone.com/moro139) | 2019-08-15 |
 | 119 | [1694304](../reports/1694304.md) | Able to see Twitter Circle tweets due to improper access con | Medium | — | 88 | [bugra](https://hackerone.com/bugra) | 2024-03-01 |
-| 120 | [297968](../reports/297968.md) | Persistent DOM-based XSS in https://help.twitter.com via loc | Medium | — | 84 | [harisec](https://hackerone.com/harisec) | 2018-02-24 |
-| 121 | [1841064](../reports/1841064.md) | Ability to getting Twitter Blue verified badge without purch | Medium | — | 84 | [alp](https://hackerone.com/alp) | 2024-02-22 |
+| 120 | [1841064](../reports/1841064.md) | Ability to getting Twitter Blue verified badge without purch | Medium | — | 84 | [alp](https://hackerone.com/alp) | 2024-02-22 |
+| 121 | [297968](../reports/297968.md) | Persistent DOM-based XSS in https://help.twitter.com via loc | Medium | — | 84 | [harisec](https://hackerone.com/harisec) | 2018-02-24 |
 | 122 | [2140960](../reports/2140960.md) | Ability to see hidden likes | Medium | — | 80 | [mirhat](https://hackerone.com/mirhat) | 2024-05-10 |
 | 123 | [790854](../reports/790854.md) | NO username used in authenthication to www.mopub.com leading | Medium | — | 58 | [adarsh_p](https://hackerone.com/adarsh_p) | 2020-02-28 |
 | 124 | [531890](../reports/531890.md) | Subdomain takeover on dev-admin.periscope.tv | Medium | — | 55 | [h1ch3ro](https://hackerone.com/h1ch3ro) | 2019-05-28 |
@@ -154,8 +154,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 148 | [221328](../reports/221328.md) | HTTP 401 response injection on "amp.twimg.com/amplify-web-pl | Low | — | 30 | [zlz](https://hackerone.com/zlz) | 2017-05-08 |
 | 149 | [438299](../reports/438299.md) | Information Exposure Through Directory Listing vulnerability | Low | — | 27 | [ameerpornillos](https://hackerone.com/ameerpornillos) | 2019-02-11 |
 | 150 | [315906](../reports/315906.md) | CVE-2017-15277 on Profile page | Low | — | 23 | [emitrani](https://hackerone.com/emitrani) | 2018-03-08 |
-| 151 | [785243](../reports/785243.md) | Twitter Source Label allow 'mongolian vowel separator' U+180 | Low | — | 19 | [lorenznickel](https://hackerone.com/lorenznickel) | 2020-02-21 |
-| 152 | [297359](../reports/297359.md) | No Rate Limit in email leads to huge Mass mailings | Low | — | 19 | [trabajoduro_2](https://hackerone.com/trabajoduro_2) | 2018-06-01 |
+| 151 | [297359](../reports/297359.md) | No Rate Limit in email leads to huge Mass mailings | Low | — | 19 | [trabajoduro_2](https://hackerone.com/trabajoduro_2) | 2018-06-01 |
+| 152 | [785243](../reports/785243.md) | Twitter Source Label allow 'mongolian vowel separator' U+180 | Low | — | 19 | [lorenznickel](https://hackerone.com/lorenznickel) | 2020-02-21 |
 | 153 | [127154](../reports/127154.md) | XSS using javascript:alert(8007) | Low | — | 15 | [bains](https://hackerone.com/bains) | 2016-11-28 |
 | 154 | [129873](../reports/129873.md) | Bypassing Digits origin validation which leads to account ta | None | — | 614 | [filedescriptor](https://hackerone.com/filedescriptor) | 2020-06-24 |
 | 155 | [210779](../reports/210779.md) | [Urgent] Invalidating OAuth2 Bearer token makes TweetDeck un | None | — | 322 | [filedescriptor](https://hackerone.com/filedescriptor) | 2019-04-25 |
@@ -193,64 +193,64 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 187 | [166942](../reports/166942.md) | leaking Digits OAuth authorization to third party websites | None | — | 12 | [akhil-reni](https://hackerone.com/akhil-reni) | 2017-01-24 |
 | 188 | [100820](../reports/100820.md) | Add tweet to collection CSRF  | None | — | 12 | [indoappsec](https://hackerone.com/indoappsec) | 2016-08-22 |
 | 189 | [402671](../reports/402671.md) | HTTPS is not validating TLS mac codes | None | — | 11 | [cy1337](https://hackerone.com/cy1337) | 2019-05-25 |
-| 190 | [52646](../reports/52646.md) | Insecure direct object reference - have access to deleted DM | None | — | 10 | [akhil-reni](https://hackerone.com/akhil-reni) | 2015-10-12 |
-| 191 | [53858](../reports/53858.md) | Insecure Direct Object Reference - access to other user/grou | None | — | 10 | [akhil-reni](https://hackerone.com/akhil-reni) | 2015-10-03 |
+| 190 | [53858](../reports/53858.md) | Insecure Direct Object Reference - access to other user/grou | None | — | 10 | [akhil-reni](https://hackerone.com/akhil-reni) | 2015-10-03 |
+| 191 | [52646](../reports/52646.md) | Insecure direct object reference - have access to deleted DM | None | — | 10 | [akhil-reni](https://hackerone.com/akhil-reni) | 2015-10-12 |
 | 192 | [22203](../reports/22203.md) | Broken authentication and invalidated email address leads to | None | — | 8 | [born2hack](https://hackerone.com/born2hack) | 2014-11-28 |
 | 193 | [115158](../reports/115158.md) | CSRF in twitterflightschool.com ( CAN POST ON TIMELINE WITHO | None | — | 8 | [cymtrick](https://hackerone.com/cymtrick) | 2017-11-06 |
 | 194 | [28150](../reports/28150.md) | Cross site scripting on ads.twitter.com | None | — | 7 | [anandpingsafe](https://hackerone.com/anandpingsafe) | 2014-10-16 |
-| 195 | [27404](../reports/27404.md) | Delete Credit Cards from any Twitter Account in ads.twitter. | None | — | 6 | [secgeek](https://hackerone.com/secgeek) | 2014-09-30 |
-| 196 | [95231](../reports/95231.md) | XSS in the "Poll" Feature on Twitter.com | None | — | 6 | [mazen160](https://hackerone.com/mazen160) | 2016-08-12 |
-| 197 | [98432](../reports/98432.md) | Urgent : Disclosure of all the apps with hash ID in mopub th | None | — | 6 | [indoappsec](https://hackerone.com/indoappsec) | 2016-08-22 |
-| 198 | [14883](../reports/14883.md) | [mobile.twitter.com / twitter.com] CSRF protection bypass | None | — | 6 | [bobrov](https://hackerone.com/bobrov) | 2015-05-04 |
-| 199 | [44492](../reports/44492.md) | Flaw in login with twitter to steal Oauth tokens | None | — | 5 | [akhil-reni](https://hackerone.com/akhil-reni) | 2015-02-18 |
-| 200 | [90172](../reports/90172.md) | Tweetdeck (twitter owned app) not revoked | None | — | 5 | [xmly](https://hackerone.com/xmly) | 2016-04-29 |
-| 201 | [119022](../reports/119022.md) | Tweet Deck XSS- Persistent- Group DM name | None | — | 5 | [akhil-reni](https://hackerone.com/akhil-reni) | 2016-03-04 |
-| 202 | [41856](../reports/41856.md) | HTML/XSS rendered in Android App of Crashlytics through fabr | None | — | 5 | [akhil-reni](https://hackerone.com/akhil-reni) | 2015-02-18 |
-| 203 | [50134](../reports/50134.md) | XSS in original referrer after follow | None | — | 5 | [akhil-reni](https://hackerone.com/akhil-reni) | 2015-03-09 |
-| 204 | [34725](../reports/34725.md) | XSS via Fabrico Account Name | None | — | 5 | [anon90](https://hackerone.com/anon90) | 2016-07-11 |
-| 205 | [31554](../reports/31554.md) | Singup Page HTML Injection Vulnerability | None | — | 5 | [ashwarya](https://hackerone.com/ashwarya) | 2015-03-22 |
-| 206 | [49474](../reports/49474.md) | Cross site Port Scanning bug in twitter developers console  | None | — | 4 | [d1pakda5](https://hackerone.com/d1pakda5) | 2015-05-23 |
-| 207 | [27846](../reports/27846.md) | Stored xss | None | — | 4 | [detroitsmash](https://hackerone.com/detroitsmash) | 2014-09-27 |
-| 208 | [28500](../reports/28500.md) | iOS App can establish Facetime calls without user's permissi | None | — | 4 | [gepeto42](https://hackerone.com/gepeto42) | 2015-04-27 |
-| 209 | [27511](../reports/27511.md) | ads.twitter.com xss | None | — | 4 | [arbitrarycode](https://hackerone.com/arbitrarycode) | 2014-11-17 |
-| 210 | [42403](../reports/42403.md) | Account Deleted without any confirmation | None | — | 4 | [sappi](https://hackerone.com/sappi) | 2015-02-05 |
-| 211 | [137404](../reports/137404.md) | List of a ton of internal twitter servers available on GitHu | None | — | 4 | [a0005](https://hackerone.com/a0005) | 2016-10-17 |
-| 212 | [119220](../reports/119220.md) | Sub-Domain Takeover | None | — | 4 | [bugdisclose](https://hackerone.com/bugdisclose) | 2016-03-18 |
-| 213 | [129436](../reports/129436.md) | xss in DM group name in twitter | None | — | 4 | [ashish_r_padelkar](https://hackerone.com/ashish_r_padelkar) | 2016-04-22 |
-| 214 | [35287](../reports/35287.md) | getting emails of users/removing them from victims account [ | None | — | 4 | [akhil-reni](https://hackerone.com/akhil-reni) | 2015-03-13 |
-| 215 | [15356](../reports/15356.md) | XSS ON MOPUB.COM | None | — | 4 | [jpsecurityresearch](https://hackerone.com/jpsecurityresearch) | 2014-08-15 |
-| 216 | [36980](../reports/36980.md) | Notifications can mark as read by CSRF | None | — | 4 | [batuhan](https://hackerone.com/batuhan) | 2015-01-03 |
-| 217 | [22012](../reports/22012.md) | Password reset link not validated. | None | — | 4 | [born2hack](https://hackerone.com/born2hack) | 2014-08-31 |
-| 218 | [56119](../reports/56119.md) | Privecy Issue : view "Protected users" followers and followi | None | — | 3 | [kaito](https://hackerone.com/kaito) | 2015-05-15 |
-| 219 | [14177](../reports/14177.md) | Token remains alive ever after logging out! | None | — | 3 | [shahriyar](https://hackerone.com/shahriyar) | 2014-11-17 |
-| 220 | [101104](../reports/101104.md) | Subdomain Expired | None | — | 3 | [hak](https://hackerone.com/hak) | 2016-01-15 |
-| 221 | [36053](../reports/36053.md) | Headers Missing | None | — | 3 | [hammad](https://hackerone.com/hammad) | 2014-11-15 |
-| 222 | [97161](../reports/97161.md) | Can see private tweets via keyword searches on tweetdeck | None | — | 3 | [xmly](https://hackerone.com/xmly) | 2016-02-16 |
+| 195 | [14883](../reports/14883.md) | [mobile.twitter.com / twitter.com] CSRF protection bypass | None | — | 6 | [bobrov](https://hackerone.com/bobrov) | 2015-05-04 |
+| 196 | [98432](../reports/98432.md) | Urgent : Disclosure of all the apps with hash ID in mopub th | None | — | 6 | [indoappsec](https://hackerone.com/indoappsec) | 2016-08-22 |
+| 197 | [95231](../reports/95231.md) | XSS in the "Poll" Feature on Twitter.com | None | — | 6 | [mazen160](https://hackerone.com/mazen160) | 2016-08-12 |
+| 198 | [27404](../reports/27404.md) | Delete Credit Cards from any Twitter Account in ads.twitter. | None | — | 6 | [secgeek](https://hackerone.com/secgeek) | 2014-09-30 |
+| 199 | [41856](../reports/41856.md) | HTML/XSS rendered in Android App of Crashlytics through fabr | None | — | 5 | [akhil-reni](https://hackerone.com/akhil-reni) | 2015-02-18 |
+| 200 | [31554](../reports/31554.md) | Singup Page HTML Injection Vulnerability | None | — | 5 | [ashwarya](https://hackerone.com/ashwarya) | 2015-03-22 |
+| 201 | [34725](../reports/34725.md) | XSS via Fabrico Account Name | None | — | 5 | [anon90](https://hackerone.com/anon90) | 2016-07-11 |
+| 202 | [44492](../reports/44492.md) | Flaw in login with twitter to steal Oauth tokens | None | — | 5 | [akhil-reni](https://hackerone.com/akhil-reni) | 2015-02-18 |
+| 203 | [90172](../reports/90172.md) | Tweetdeck (twitter owned app) not revoked | None | — | 5 | [xmly](https://hackerone.com/xmly) | 2016-04-29 |
+| 204 | [50134](../reports/50134.md) | XSS in original referrer after follow | None | — | 5 | [akhil-reni](https://hackerone.com/akhil-reni) | 2015-03-09 |
+| 205 | [119022](../reports/119022.md) | Tweet Deck XSS- Persistent- Group DM name | None | — | 5 | [akhil-reni](https://hackerone.com/akhil-reni) | 2016-03-04 |
+| 206 | [36980](../reports/36980.md) | Notifications can mark as read by CSRF | None | — | 4 | [batuhan](https://hackerone.com/batuhan) | 2015-01-03 |
+| 207 | [129436](../reports/129436.md) | xss in DM group name in twitter | None | — | 4 | [ashish_r_padelkar](https://hackerone.com/ashish_r_padelkar) | 2016-04-22 |
+| 208 | [137404](../reports/137404.md) | List of a ton of internal twitter servers available on GitHu | None | — | 4 | [a0005](https://hackerone.com/a0005) | 2016-10-17 |
+| 209 | [35287](../reports/35287.md) | getting emails of users/removing them from victims account [ | None | — | 4 | [akhil-reni](https://hackerone.com/akhil-reni) | 2015-03-13 |
+| 210 | [119220](../reports/119220.md) | Sub-Domain Takeover | None | — | 4 | [bugdisclose](https://hackerone.com/bugdisclose) | 2016-03-18 |
+| 211 | [49474](../reports/49474.md) | Cross site Port Scanning bug in twitter developers console  | None | — | 4 | [d1pakda5](https://hackerone.com/d1pakda5) | 2015-05-23 |
+| 212 | [15356](../reports/15356.md) | XSS ON MOPUB.COM | None | — | 4 | [jpsecurityresearch](https://hackerone.com/jpsecurityresearch) | 2014-08-15 |
+| 213 | [27511](../reports/27511.md) | ads.twitter.com xss | None | — | 4 | [arbitrarycode](https://hackerone.com/arbitrarycode) | 2014-11-17 |
+| 214 | [27846](../reports/27846.md) | Stored xss | None | — | 4 | [detroitsmash](https://hackerone.com/detroitsmash) | 2014-09-27 |
+| 215 | [42403](../reports/42403.md) | Account Deleted without any confirmation | None | — | 4 | [sappi](https://hackerone.com/sappi) | 2015-02-05 |
+| 216 | [22012](../reports/22012.md) | Password reset link not validated. | None | — | 4 | [born2hack](https://hackerone.com/born2hack) | 2014-08-31 |
+| 217 | [28500](../reports/28500.md) | iOS App can establish Facetime calls without user's permissi | None | — | 4 | [gepeto42](https://hackerone.com/gepeto42) | 2015-04-27 |
+| 218 | [97161](../reports/97161.md) | Can see private tweets via keyword searches on tweetdeck | None | — | 3 | [xmly](https://hackerone.com/xmly) | 2016-02-16 |
+| 219 | [56119](../reports/56119.md) | Privecy Issue : view "Protected users" followers and followi | None | — | 3 | [kaito](https://hackerone.com/kaito) | 2015-05-15 |
+| 220 | [48516](../reports/48516.md) | Redirect URL in /intent/ functionality is not properly escap | None | — | 3 | [homakov](https://hackerone.com/homakov) | 2015-02-24 |
+| 221 | [37822](../reports/37822.md) | Abuse of "Remember Me" functionality. | None | — | 3 | [gadhiyasavan](https://hackerone.com/gadhiyasavan) | 2014-12-29 |
+| 222 | [29328](../reports/29328.md) | XSS platform.twitter.com | None | — | 3 | [batram](https://hackerone.com/batram) | 2014-11-17 |
 | 223 | [23913](../reports/23913.md) | User's DM won't deleted after logout from Twitter for iOS (c | None | — | 3 | [abcdefghijklmnopqrstuvwxyzabc](https://hackerone.com/abcdefghijklmnopqrstuvwxyzabc) | 2015-02-25 |
-| 224 | [14199](../reports/14199.md) | uclfinal.twitter.com and euro2012.twitter.com are vulnerable | None | — | 3 | [told_snider](https://hackerone.com/told_snider) | 2014-08-16 |
-| 225 | [37822](../reports/37822.md) | Abuse of "Remember Me" functionality. | None | — | 3 | [gadhiyasavan](https://hackerone.com/gadhiyasavan) | 2014-12-29 |
-| 226 | [29328](../reports/29328.md) | XSS platform.twitter.com | None | — | 3 | [batram](https://hackerone.com/batram) | 2014-11-17 |
-| 227 | [33331](../reports/33331.md) | Flaw in valid password policy. | None | — | 3 | [siddiki](https://hackerone.com/siddiki) | 2014-11-30 |
-| 228 | [32519](../reports/32519.md) | XSS in fabric.io | None | — | 3 | [atom](https://hackerone.com/atom) | 2014-12-23 |
-| 229 | [48516](../reports/48516.md) | Redirect URL in /intent/ functionality is not properly escap | None | — | 3 | [homakov](https://hackerone.com/homakov) | 2015-02-24 |
-| 230 | [44578](../reports/44578.md) | URGENT - SUBDOMAIN TAKEOVER ON TWITTER ACQ. | None | — | 2 | [simon90](https://hackerone.com/simon90) | 2015-02-21 |
-| 231 | [33432](../reports/33432.md) | BROKEN AUTHENTICATION IN MOBILE VERIFICATION   | None | — | 2 | [geekboy](https://hackerone.com/geekboy) | 2014-12-14 |
-| 232 | [36986](../reports/36986.md) | [Stored XSS] vine.co - profile page | None | — | 2 | [xorb](https://hackerone.com/xorb) | 2015-03-26 |
-| 233 | [33986](../reports/33986.md) | Option Method Enabled on web server | None | — | 2 | [ruisilva](https://hackerone.com/ruisilva) | 2014-12-25 |
-| 234 | [15125](../reports/15125.md) | XSS vulnerability in video player page | None | — | 2 | [guido](https://hackerone.com/guido) | 2014-08-02 |
-| 235 | [37108](../reports/37108.md) |  Homograph attack.  | None | — | 2 | [shivathegame](https://hackerone.com/shivathegame) | 2015-01-01 |
+| 224 | [32519](../reports/32519.md) | XSS in fabric.io | None | — | 3 | [atom](https://hackerone.com/atom) | 2014-12-23 |
+| 225 | [36053](../reports/36053.md) | Headers Missing | None | — | 3 | [hammad](https://hackerone.com/hammad) | 2014-11-15 |
+| 226 | [33331](../reports/33331.md) | Flaw in valid password policy. | None | — | 3 | [siddiki](https://hackerone.com/siddiki) | 2014-11-30 |
+| 227 | [14199](../reports/14199.md) | uclfinal.twitter.com and euro2012.twitter.com are vulnerable | None | — | 3 | [told_snider](https://hackerone.com/told_snider) | 2014-08-16 |
+| 228 | [14177](../reports/14177.md) | Token remains alive ever after logging out! | None | — | 3 | [shahriyar](https://hackerone.com/shahriyar) | 2014-11-17 |
+| 229 | [101104](../reports/101104.md) | Subdomain Expired | None | — | 3 | [hak](https://hackerone.com/hak) | 2016-01-15 |
+| 230 | [36986](../reports/36986.md) | [Stored XSS] vine.co - profile page | None | — | 2 | [xorb](https://hackerone.com/xorb) | 2015-03-26 |
+| 231 | [15125](../reports/15125.md) | XSS vulnerability in video player page | None | — | 2 | [guido](https://hackerone.com/guido) | 2014-08-02 |
+| 232 | [37108](../reports/37108.md) |  Homograph attack.  | None | — | 2 | [shivathegame](https://hackerone.com/shivathegame) | 2015-01-01 |
+| 233 | [55506](../reports/55506.md) | Privacy Issue on protected tweets | None | — | 2 | [dia2diab](https://hackerone.com/dia2diab) | 2015-05-14 |
+| 234 | [33432](../reports/33432.md) | BROKEN AUTHENTICATION IN MOBILE VERIFICATION   | None | — | 2 | [geekboy](https://hackerone.com/geekboy) | 2014-12-14 |
+| 235 | [31188](../reports/31188.md) | Creating Unauthorized Audience Lists | None | — | 2 | [anshuman_bh](https://hackerone.com/anshuman_bh) | 2014-11-28 |
 | 236 | [43988](../reports/43988.md) | twitter android app Fragment Injection | None | — | 2 | [miantaiduo](https://hackerone.com/miantaiduo) | 2015-04-11 |
-| 237 | [55506](../reports/55506.md) | Privacy Issue on protected tweets | None | — | 2 | [dia2diab](https://hackerone.com/dia2diab) | 2015-05-14 |
-| 238 | [15232](../reports/15232.md) | Cookie not marked as secure. | None | — | 2 | [simon90](https://hackerone.com/simon90) | 2014-08-04 |
-| 239 | [31188](../reports/31188.md) | Creating Unauthorized Audience Lists | None | — | 2 | [anshuman_bh](https://hackerone.com/anshuman_bh) | 2014-11-28 |
-| 240 | [13856](../reports/13856.md) | CSRF   in crashlytics.com | None | — | 1 | [defmax](https://hackerone.com/defmax) | 2014-09-08 |
-| 241 | [27166](../reports/27166.md) | Missing Rate Limiting on https://twitter.com/account/complet | None | — | 1 | [surgent10cross](https://hackerone.com/surgent10cross) | 2014-11-10 |
-| 242 | [29206](../reports/29206.md) | Twitter Flight SSL 2.0 deprecated protocol vulnerability. | None | — | 1 | [simon90](https://hackerone.com/simon90) | 2014-10-07 |
-| 243 | [29360](../reports/29360.md) | XSS platform.twitter.com | video-js metadata | None | — | 1 | [batram](https://hackerone.com/batram) | 2014-11-17 |
-| 244 | [44371](../reports/44371.md) | Path disclosure in platform0.twitter.com | None | — | 1 | [avicoder_](https://hackerone.com/avicoder_) | 2015-02-20 |
-| 245 | [34084](../reports/34084.md) | Bad extended ascii handling in HTTP 301 redirects of t.co | None | — | 1 | [cqoicebordel](https://hackerone.com/cqoicebordel) | 2015-08-09 |
-| 246 | [15047](../reports/15047.md) | Captcha bypass with extension at http://www.mopub.com/about/ | None | — | 1 | [vineet](https://hackerone.com/vineet) | 2014-09-22 |
-| 247 | [20081](../reports/20081.md) | password sent over HTTP | None | — | 1 | [told_snider](https://hackerone.com/told_snider) | 2014-08-05 |
-| 248 | [33987](../reports/33987.md) | Options Method Enabled | None | — | 1 | [ruisilva](https://hackerone.com/ruisilva) | 2014-12-26 |
-| 249 | [42250](../reports/42250.md) | No rate limiting on creating lists | None | — | 1 | [sappi](https://hackerone.com/sappi) | 2015-01-06 |
+| 237 | [15232](../reports/15232.md) | Cookie not marked as secure. | None | — | 2 | [simon90](https://hackerone.com/simon90) | 2014-08-04 |
+| 238 | [33986](../reports/33986.md) | Option Method Enabled on web server | None | — | 2 | [ruisilva](https://hackerone.com/ruisilva) | 2014-12-25 |
+| 239 | [44578](../reports/44578.md) | URGENT - SUBDOMAIN TAKEOVER ON TWITTER ACQ. | None | — | 2 | [simon90](https://hackerone.com/simon90) | 2015-02-21 |
+| 240 | [29206](../reports/29206.md) | Twitter Flight SSL 2.0 deprecated protocol vulnerability. | None | — | 1 | [simon90](https://hackerone.com/simon90) | 2014-10-07 |
+| 241 | [42250](../reports/42250.md) | No rate limiting on creating lists | None | — | 1 | [sappi](https://hackerone.com/sappi) | 2015-01-06 |
+| 242 | [15047](../reports/15047.md) | Captcha bypass with extension at http://www.mopub.com/about/ | None | — | 1 | [vineet](https://hackerone.com/vineet) | 2014-09-22 |
+| 243 | [27166](../reports/27166.md) | Missing Rate Limiting on https://twitter.com/account/complet | None | — | 1 | [surgent10cross](https://hackerone.com/surgent10cross) | 2014-11-10 |
+| 244 | [20081](../reports/20081.md) | password sent over HTTP | None | — | 1 | [told_snider](https://hackerone.com/told_snider) | 2014-08-05 |
+| 245 | [29360](../reports/29360.md) | XSS platform.twitter.com | video-js metadata | None | — | 1 | [batram](https://hackerone.com/batram) | 2014-11-17 |
+| 246 | [33987](../reports/33987.md) | Options Method Enabled | None | — | 1 | [ruisilva](https://hackerone.com/ruisilva) | 2014-12-26 |
+| 247 | [44371](../reports/44371.md) | Path disclosure in platform0.twitter.com | None | — | 1 | [avicoder_](https://hackerone.com/avicoder_) | 2015-02-20 |
+| 248 | [13856](../reports/13856.md) | CSRF   in crashlytics.com | None | — | 1 | [defmax](https://hackerone.com/defmax) | 2014-09-08 |
+| 249 | [34084](../reports/34084.md) | Bad extended ascii handling in HTTP 301 redirects of t.co | None | — | 1 | [cqoicebordel](https://hackerone.com/cqoicebordel) | 2015-08-09 |
 | 250 | [25128](../reports/25128.md) | HTML form without CSRF protection at http://try.crashlytics. | None | — | 0 | [karthik-reddy](https://hackerone.com/karthik-reddy) | 2014-10-02 |

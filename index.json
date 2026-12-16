@@ -248918,6 +248918,25 @@
     "votes": 8
   },
   {
+    "id": 4215040,
+    "url": "https://hackerone.com/reports/4215040",
+    "title": "Client can make a member trash a whole project they have no access to (zero click)",
+    "visibility": "no-content",
+    "program": "Basecamp",
+    "program_handle": "basecamp",
+    "reporter": "matty69v",
+    "severity": "low",
+    "cvss": 3.5,
+    "weakness": "Cross-Site Request Forgery (CSRF)",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "URL",
+    "reported_at": "2026-11-18",
+    "disclosed_at": "2026-12-16T21:35:28.119Z",
+    "votes": 6
+  },
+  {
     "id": 4215622,
     "url": "https://hackerone.com/reports/4215622",
     "title": "Unauthenticated cross-tracker variable injection can suppress conversions",
