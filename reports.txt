@@ -12717,11 +12717,13 @@ https://hackerone.com/reports/4179257 | Incomplete fix for GHSA-r9gh-7v7c-6g4j: 
 https://hackerone.com/reports/4180053 | GHSA-rw5f incomplete fix: solidus_admin address save lets user managers set an admin's password
 https://hackerone.com/reports/4180338 | Unauthenticated API Writes  to Full IBM Software Access
 https://hackerone.com/reports/4180378 | Bulk Entitlement Management Vulnerability
+https://hackerone.com/reports/4188849 | libfilezilla reuses plaintext HTTP connection for HTTPS, exposing Authorization
 https://hackerone.com/reports/4191812 | Unauthenticated arbitrary local file read via ABCpdf on www.████████
 https://hackerone.com/reports/4191937 | IDOR: private ████████ post comments can be read and written by any authenticated user
 https://hackerone.com/reports/4193662 | Formula injection via entity names in XLS reports
 https://hackerone.com/reports/4195061 | Reflected XSS through delivery macro re-injection
 https://hackerone.com/reports/4199917 | SFTP connection reuse skips the host-key pin of a later transfer
+https://hackerone.com/reports/4203838 | Unauthenticated Stored XSS via SVG Thumbnail Proxy on api.openverse.org
 https://hackerone.com/reports/4204516 | Cross-agency campaign and banner name disclosure in zone linking
 https://hackerone.com/reports/4205414 | customers PII leak on ████████.com from sequential IDOR
 https://hackerone.com/reports/4206093 | Cross-agency advertiser and website name disclosure in XLS reports

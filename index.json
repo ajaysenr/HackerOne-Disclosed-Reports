@@ -248674,6 +248674,25 @@
     "votes": 6
   },
   {
+    "id": 4188849,
+    "url": "https://hackerone.com/reports/4188849",
+    "title": "libfilezilla reuses plaintext HTTP connection for HTTPS, exposing Authorization",
+    "visibility": "full",
+    "program": "FileZilla",
+    "program_handle": "filezilla",
+    "reporter": "yuvrajt",
+    "severity": "low",
+    "cvss": null,
+    "weakness": null,
+    "bounty": 250.0,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-11-10",
+    "disclosed_at": "2026-12-17T13:20:00.000Z",
+    "votes": 2
+  },
+  {
     "id": 4191812,
     "url": "https://hackerone.com/reports/4191812",
     "title": "Unauthenticated arbitrary local file read via ABCpdf on www.\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588",
@@ -248773,6 +248792,25 @@
     "reported_at": "2026-11-13",
     "disclosed_at": "2026-11-16T12:44:03.637Z",
     "votes": 2
+  },
+  {
+    "id": 4203838,
+    "url": "https://hackerone.com/reports/4203838",
+    "title": "Unauthenticated Stored XSS via SVG Thumbnail Proxy on api.openverse.org",
+    "visibility": "full",
+    "program": "WordPress",
+    "program_handle": "wordpress",
+    "reporter": "dark_river",
+    "severity": "high",
+    "cvss": null,
+    "weakness": "Cross-site Scripting (XSS) - Stored",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "WILDCARD",
+    "reported_at": "2026-11-14",
+    "disclosed_at": "2026-12-17T14:23:39.810Z",
+    "votes": 6
   },
   {
     "id": 4204516,
