@@ -36,8 +36,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 30 | [316713](../reports/316713.md) | Ad Builder Display Ads Path Traversal | Medium | — | 22 | [ajxchapman](https://hackerone.com/ajxchapman) | 2020-02-28 |
 | 31 | [382667](../reports/382667.md) | Improper authentication on registration | Medium | — | 7 | [lezibintlgent](https://hackerone.com/lezibintlgent) | 2018-08-24 |
 | 32 | [459532](../reports/459532.md) | Persistent CSV injection | Medium | — | 4 | [8r33](https://hackerone.com/8r33) | 2019-01-11 |
-| 33 | [285482](../reports/285482.md) | Security misconfiguration "weak passwords". | Medium | — | 1 | [whitehatmmalam](https://hackerone.com/whitehatmmalam) | 2018-03-13 |
-| 34 | [276614](../reports/276614.md) | Email Spoofing | Medium | — | 1 | [protector47](https://hackerone.com/protector47) | 2018-03-13 |
+| 33 | [276614](../reports/276614.md) | Email Spoofing | Medium | — | 1 | [protector47](https://hackerone.com/protector47) | 2018-03-13 |
+| 34 | [285482](../reports/285482.md) | Security misconfiguration "weak passwords". | Medium | — | 1 | [whitehatmmalam](https://hackerone.com/whitehatmmalam) | 2018-03-13 |
 | 35 | [769058](../reports/769058.md) | CORS misconfiguration which leads to the disclosure of certa | Low | — | 45 | [a_d_a_m](https://hackerone.com/a_d_a_m) | 2020-02-15 |
 | 36 | [342693](../reports/342693.md) | Password reset token leakage via referer | Low | — | 34 | [mansishah](https://hackerone.com/mansishah) | 2018-08-14 |
 | 37 | [327671](../reports/327671.md) | Error Page Content Spoofing or Text Injection  | Low | — | 33 | [asad_anwar](https://hackerone.com/asad_anwar) | 2018-06-29 |
