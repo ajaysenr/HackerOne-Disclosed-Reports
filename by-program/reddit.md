@@ -55,8 +55,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 49 | [1966262](../reports/1966262.md) | Huge amount of Subdomains Takeovers at Reddit.com | Medium | — | 8 | [krrishbajaj](https://hackerone.com/krrishbajaj) | 2023-05-18 |
 | 50 | [1538157](../reports/1538157.md) | Regular Expression Denial of Service vulnerability | Medium | — | 6 | [dingleberryfarts](https://hackerone.com/dingleberryfarts) | 2022-04-12 |
 | 51 | [1816181](../reports/1816181.md) | Reflected XSS via File Upload | Medium | — | 4 | [greymanx1](https://hackerone.com/greymanx1) | 2023-05-18 |
-| 52 | [1812768](../reports/1812768.md) | CVE-2020-11022 | Medium | — | 3 | [greymanx1](https://hackerone.com/greymanx1) | 2023-05-18 |
-| 53 | [1350401](../reports/1350401.md) | Email Verification Bypass And Get access to user's private i | Medium | — | 3 | [manish_prajapat](https://hackerone.com/manish_prajapat) | 2021-10-21 |
+| 52 | [1350401](../reports/1350401.md) | Email Verification Bypass And Get access to user's private i | Medium | — | 3 | [manish_prajapat](https://hackerone.com/manish_prajapat) | 2021-10-21 |
+| 53 | [1812768](../reports/1812768.md) | CVE-2020-11022 | Medium | — | 3 | [greymanx1](https://hackerone.com/greymanx1) | 2023-05-18 |
 | 54 | [1325649](../reports/1325649.md) | com.reddit.frontpage vulernable to Task Hijacking (aka Stran | Medium | — | 2 | [nexus2k](https://hackerone.com/nexus2k) | 2021-12-13 |
 | 55 | [1298902](../reports/1298902.md) | Outsider can affect Upvote Percentage of private subreddit p | Low — CVSS 3.8 | — | 51 | [trieulieuf9](https://hackerone.com/trieulieuf9) | 2021-10-27 |
 | 56 | [2618486](../reports/2618486.md) | IDOR lets a malicious user reveal the unpinned achievement b | Low | — | 44 | [saurabhb](https://hackerone.com/saurabhb) | 2024-08-09 |
@@ -68,10 +68,10 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 62 | [1165285](../reports/1165285.md) | No Rate limit on change password leads to account takeover | Low | — | 8 | [dreamispossible](https://hackerone.com/dreamispossible) | 2021-12-13 |
 | 63 | [1276733](../reports/1276733.md) | S3 bucket Upload on studio.redditinc.com (s3-r-w.ap-east-1.a | Low — CVSS 2.1 | — | 4 | [dinesh07](https://hackerone.com/dinesh07) | 2021-10-21 |
 | 64 | [1165919](../reports/1165919.md) | Content Spoofing | Low | — | 1 | [abdallah1911](https://hackerone.com/abdallah1911) | 2021-10-21 |
-| 65 | [1209098](../reports/1209098.md) |  XSS | None | — | 10 | [shylo](https://hackerone.com/shylo) | 2021-10-21 |
-| 66 | [1815463](../reports/1815463.md) | oauth misconfigration lead to account takeover | None | — | 10 | [greymanx1](https://hackerone.com/greymanx1) | 2023-05-18 |
+| 65 | [1815463](../reports/1815463.md) | oauth misconfigration lead to account takeover | None | — | 10 | [greymanx1](https://hackerone.com/greymanx1) | 2023-05-18 |
+| 66 | [1209098](../reports/1209098.md) |  XSS | None | — | 10 | [shylo](https://hackerone.com/shylo) | 2021-10-21 |
 | 67 | [1461207](../reports/1461207.md) | Broken links make users from France unable to understand the | None | — | 6 | [ardyanv1ckyramadhan](https://hackerone.com/ardyanv1ckyramadhan) | 2023-05-18 |
 | 68 | [1167029](../reports/1167029.md) | Broken Authendication And Session Management | None | — | 5 | [kedibeauty](https://hackerone.com/kedibeauty) | 2021-10-21 |
-| 69 | [1243009](../reports/1243009.md) | No Password Length Restriction leads to Denial of Service | None | — | 2 | [c_j_27](https://hackerone.com/c_j_27) | 2021-10-21 |
-| 70 | [1182824](../reports/1182824.md) | Vulnerability Name: URL Redirection / Unvalidate Open Redire | None | — | 2 | [hasnain_123](https://hackerone.com/hasnain_123) | 2021-10-21 |
+| 69 | [1182824](../reports/1182824.md) | Vulnerability Name: URL Redirection / Unvalidate Open Redire | None | — | 2 | [hasnain_123](https://hackerone.com/hasnain_123) | 2021-10-21 |
+| 70 | [1243009](../reports/1243009.md) | No Password Length Restriction leads to Denial of Service | None | — | 2 | [c_j_27](https://hackerone.com/c_j_27) | 2021-10-21 |
 | 71 | [1166770](../reports/1166770.md) | Content Spoofing/Text Injection at https://gateway-productio | None | — | 1 | [karthik86](https://hackerone.com/karthik86) | 2021-10-27 |

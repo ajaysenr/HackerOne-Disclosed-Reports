@@ -12746,6 +12746,7 @@ https://hackerone.com/reports/4246200 | XML injection in VAST delivery of Inline
 https://hackerone.com/reports/4246282 | Removed lemlist team member retains API read/write access via JWTs issued before removal
 https://hackerone.com/reports/4247648 | Cross-agency tracker access and takeover through tracker-edit.php
 https://hackerone.com/reports/4247943 | Schannel: CURLSSLOPT_AUTO_CLIENT_CERT authenticates after cross-origin redirect via session cache
+https://hackerone.com/reports/4248968 | Client IP address spoofing via X-Forwarded-For in delivery
 https://hackerone.com/reports/4249532 | Reflected XSS in adlayer invocation colour settings
 https://hackerone.com/reports/4250617 | Cross-agency channels can be used in banner delivery rules
 https://hackerone.com/reports/4257154 | Set-Cookie whose first Domain attribute does not match is dropped whole, discarding the matching later Domain (RFC 6265 5.3)
@@ -12757,3 +12758,4 @@ https://hackerone.com/reports/4265852 | heap-use-after-free in HSTS cache save v
 https://hackerone.com/reports/4266784 | Stored one-click XSS via Mermaid/jquery-ujs and CSP-allowed Marketo JSONP callback
 https://hackerone.com/reports/4275437 | Cross-agency entity moves through automatic account switching
 https://hackerone.com/reports/4322580 | Managers without the delete items permission can delete trackers
+https://hackerone.com/reports/4324512 | Unsigned click logging allows click forgery in delivery

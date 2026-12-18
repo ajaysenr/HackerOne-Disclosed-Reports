@@ -249259,6 +249259,25 @@
     "votes": 0
   },
   {
+    "id": 4248968,
+    "url": "https://hackerone.com/reports/4248968",
+    "title": "Client IP address spoofing via X-Forwarded-For in delivery",
+    "visibility": "no-content",
+    "program": "Revive Adserver",
+    "program_handle": "revive_adserver",
+    "reporter": "20-",
+    "severity": "none",
+    "cvss": 0.0,
+    "weakness": "Improper Neutralization of HTTP Headers for Scripting Syntax",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "informative",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-11-28",
+    "disclosed_at": "2026-12-18T13:08:26.554Z",
+    "votes": 1
+  },
+  {
     "id": 4249532,
     "url": "https://hackerone.com/reports/4249532",
     "title": "Reflected XSS in adlayer invocation colour settings",
@@ -249476,5 +249495,24 @@
     "reported_at": "2026-12-17",
     "disclosed_at": "2026-12-17T21:29:04.013Z",
     "votes": 1
+  },
+  {
+    "id": 4324512,
+    "url": "https://hackerone.com/reports/4324512",
+    "title": "Unsigned click logging allows click forgery in delivery",
+    "visibility": "no-content",
+    "program": "Revive Adserver",
+    "program_handle": "revive_adserver",
+    "reporter": "cyberkeek",
+    "severity": "none",
+    "cvss": 0.0,
+    "weakness": "Business Logic Errors",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "informative",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-12-18",
+    "disclosed_at": "2026-12-18T13:19:18.867Z",
+    "votes": 0
   }
 ]
