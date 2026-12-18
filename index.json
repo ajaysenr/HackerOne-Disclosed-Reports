@@ -249417,5 +249417,24 @@
     "reported_at": "2026-12-06",
     "disclosed_at": "2026-12-16T11:23:26.448Z",
     "votes": 2
+  },
+  {
+    "id": 4322580,
+    "url": "https://hackerone.com/reports/4322580",
+    "title": "Managers without the delete items permission can delete trackers",
+    "visibility": "no-content",
+    "program": "Revive Adserver",
+    "program_handle": "revive_adserver",
+    "reporter": "ur1x",
+    "severity": "none",
+    "cvss": 0.0,
+    "weakness": "Improper Access Control - Generic",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "informative",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-12-17",
+    "disclosed_at": "2026-12-17T21:29:04.013Z",
+    "votes": 1
   }
 ]

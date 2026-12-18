@@ -12754,3 +12754,4 @@ https://hackerone.com/reports/4264891 | Zone deletion and banner activation perm
 https://hackerone.com/reports/4265852 | heap-use-after-free in HSTS cache save via reentrant HSTS write callback
 https://hackerone.com/reports/4266784 | Stored one-click XSS via Mermaid/jquery-ujs and CSP-allowed Marketo JSONP callback
 https://hackerone.com/reports/4275437 | Cross-agency entity moves through automatic account switching
+https://hackerone.com/reports/4322580 | Managers without the delete items permission can delete trackers

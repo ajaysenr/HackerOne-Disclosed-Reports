@@ -1,4 +1,4 @@
-# Revive Adserver — Disclosed Reports (93 total)
+# Revive Adserver — Disclosed Reports (94 total)
 
 Sorted by bounty amount, then severity, then votes. Reports with no bounty shown at the bottom.
 
@@ -97,3 +97,4 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 91 | [96115](../reports/96115.md) | Login page password-guessing attack | None | — | 47 | [karan](https://hackerone.com/karan) | 2024-04-19 |
 | 92 | [170156](../reports/170156.md) | Reflected XSS in Step 2 of the Installation | None | — | 6 | [pavanw3b](https://hackerone.com/pavanw3b) | 2017-08-02 |
 | 93 | [3680090](../reports/3680090.md) | Stored XSS via malicious usernames in audit log details + Us | None | — | 2 | [3l4](https://hackerone.com/3l4) | 2026-06-03 |
+| 94 | [4322580](../reports/4322580.md) | Managers without the delete items permission can delete trac | None | — | 1 | [ur1x](https://hackerone.com/ur1x) | 2026-12-17 |

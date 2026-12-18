@@ -1,4 +1,4 @@
-# Weakness: Improper Access Control - Generic (728 reports)
+# Weakness: Improper Access Control - Generic (729 reports)
 
 *Sorted by bounty amount, then severity, then votes.*
 
@@ -732,3 +732,4 @@
 | 726 | [4062639](../reports/4062639.md) | Unauthenticated UCP/MCP catalog access on a password-protected de | [Shopify](../by-program/shopify.md) | None | — | 3 |
 | 727 | [747726](../reports/747726.md) | Bypassing Passcode/Device credentials | [Nextcloud](../by-program/nextcloud.md) | None | — | 3 |
 | 728 | [3909372](../reports/3909372.md) | Unauthorized vertical privilege escalation vulnerability found on | [IBM](../by-program/ibm.md) | None | — | 2 |
+| 729 | [4322580](../reports/4322580.md) | Managers without the delete items permission can delete trackers | [Revive Adserver](../by-program/revive_adserver.md) | None | — | 1 |
