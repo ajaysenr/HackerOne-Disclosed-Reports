@@ -243329,6 +243329,27 @@
     "votes": 2
   },
   {
+    "id": 3934220,
+    "url": "https://hackerone.com/reports/3934220",
+    "title": "Unauthenticated disclosure of any member's Notifications and pending Friendship Requests via BP Nouveau nopriv AJAX template loader",
+    "visibility": "full",
+    "program": "WordPress",
+    "program_handle": "wordpress",
+    "reporter": "jakubk",
+    "severity": "low",
+    "cvss": null,
+    "weakness": "Improper Access Control - Generic",
+    "bounty": null,
+    "cve_ids": [
+      "CVE-2020-37233"
+    ],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-08-12",
+    "disclosed_at": "2026-12-18T05:24:49.029Z",
+    "votes": 1
+  },
+  {
     "id": 3934748,
     "url": "https://hackerone.com/reports/3934748",
     "title": "MagicYUV heap overwrite in video analyzer (Very likely RCE)",
