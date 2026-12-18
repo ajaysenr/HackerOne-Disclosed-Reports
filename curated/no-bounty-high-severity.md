@@ -1,4 +1,4 @@
-# High/Critical Severity — No Bounty Paid (2487 total)
+# High/Critical Severity — No Bounty Paid (2488 total)
 
 High or Critical severity reports that received no bounty. Useful for understanding out-of-scope rulings, informative closures, and program policy gaps.
 
@@ -2319,6 +2319,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [217381](../reports/217381.md) | doc.owncloud.com: CVE-2015-5477 BIND9 TKEY Vulnerability + Exploi | [ownCloud](../by-program/owncloud.md) | High | Resolved | 3 |
 | [677557](../reports/677557.md) | mod_http2, memory corruption on early pushes (CVE-2019-10081) | [Internet Bug Bounty](../by-program/ibb.md) | High — CVSS 8.6 | Resolved | 3 |
 | [672629](../reports/672629.md) | Online training material disclosing username and password | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | High | Resolved | 3 |
+| [3939400](../reports/3939400.md) | HEY PDF preview reaches Type3 glyph heap overwrite | [Basecamp](../by-program/basecamp.md) | High — CVSS 8.0 | Resolved | 3 |
 | [1641148](../reports/1641148.md) | Directory Traversal at █████ | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | High | Resolved | 3 |
 | [3784125](../reports/3784125.md) | GnuTLS OCSP stapling accepts unrelated SingleResponse (no cert-ID | [curl](../by-program/curl.md) | High | Not Applicable | 3 |
 | [268808](../reports/268808.md) | CVE-2017-13038 The PPP parser in tcpdump before 4.9.2 has a buffe | [Internet Bug Bounty](../by-program/ibb.md) | High — CVSS 7.3 | Resolved | 3 |

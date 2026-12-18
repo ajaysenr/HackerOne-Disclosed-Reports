@@ -2392,7 +2392,7 @@
 | 2388 | [joshmcman08](https://hackerone.com/joshmcman08) | 1 | $0 | 3 |
 | 2389 | [h1xploit](https://hackerone.com/h1xploit) | 1 | $0 | 41 |
 | 2390 | [byq](https://hackerone.com/byq) | 1 | $0 | 58 |
-| 2391 | [laudas](https://hackerone.com/laudas) | 3 | $0 | 16 |
+| 2391 | [laudas](https://hackerone.com/laudas) | 4 | $0 | 19 |
 | 2392 | [arinerron2](https://hackerone.com/arinerron2) | 3 | $0 | 149 |
 | 2393 | [mohammad-obaid](https://hackerone.com/mohammad-obaid) | 1 | $0 | 3 |
 | 2394 | [enz0](https://hackerone.com/enz0) | 1 | $0 | 7 |

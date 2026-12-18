@@ -243487,6 +243487,25 @@
     "votes": 2
   },
   {
+    "id": 3939400,
+    "url": "https://hackerone.com/reports/3939400",
+    "title": "HEY PDF preview reaches Type3 glyph heap overwrite",
+    "visibility": "no-content",
+    "program": "Basecamp",
+    "program_handle": "basecamp",
+    "reporter": "laudas",
+    "severity": "high",
+    "cvss": 8.0,
+    "weakness": "Heap Overflow",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "WILDCARD",
+    "reported_at": "2026-08-14",
+    "disclosed_at": "2026-12-18T18:46:06.874Z",
+    "votes": 3
+  },
+  {
     "id": 3941626,
     "url": "https://hackerone.com/reports/3941626",
     "title": "Instamojo CampTix: fail-open MAC + webhook Credit without binding payment to order",

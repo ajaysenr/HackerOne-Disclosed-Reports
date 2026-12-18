@@ -1,4 +1,4 @@
-# Basecamp — Disclosed Reports (64 total)
+# Basecamp — Disclosed Reports (65 total)
 
 Sorted by bounty amount, then severity, then votes. Reports with no bounty shown at the bottom.
 
@@ -45,26 +45,27 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 39 | [3934748](../reports/3934748.md) | MagicYUV heap overwrite in video analyzer (Very likely RCE) | High — CVSS 8.5 | — | 5 | [laudas](https://hackerone.com/laudas) | 2026-12-15 |
 | 40 | [3955956](../reports/3955956.md) | launchpad.37signals.com OAuth AS issues victim-bound credent | High — CVSS 8.0 | — | 5 | [rootaccessxvv](https://hackerone.com/rootaccessxvv) | 2026-10-30 |
 | 41 | [3979217](../reports/3979217.md) |  Cross-account webhook takeover: PUT and DELETE on /<account | High — CVSS 8.3 | — | 4 | [deivizzzz](https://hackerone.com/deivizzzz) | 2026-10-30 |
-| 42 | [3943339](../reports/3943339.md) | One-click cross-account JavaScript execution steals a victim | High — CVSS 8.7 | — | 3 | [pirikara](https://hackerone.com/pirikara) | 2026-10-02 |
-| 43 | [3981292](../reports/3981292.md) | Cross-account XSS on app.basecamp.com: oEmbed option injecti | High — CVSS 8.7 | — | 1 | [deivizzzz](https://hackerone.com/deivizzzz) | 2026-10-28 |
-| 44 | [2516732](../reports/2516732.md) | Account takeover via insecure intent handling   | Medium — CVSS 6.8 | — | 134 | [fr4via](https://hackerone.com/fr4via) | 2024-05-30 |
-| 45 | [988272](../reports/988272.md) | stored XSS in hey.com message content | Medium | — | 80 | [carbon61](https://hackerone.com/carbon61) | 2020-10-31 |
-| 46 | [1342422](../reports/1342422.md) | Subdomain Takeover due to ████████ NS records at us-east4.37 | Medium — CVSS 6.1 | — | 77 | [nagli](https://hackerone.com/nagli) | 2021-09-17 |
-| 47 | [2553411](../reports/2553411.md) | Path traversal in deeplink query parameter can expose any us | Medium — CVSS 5.5 | — | 64 | [fr4via](https://hackerone.com/fr4via) | 2024-07-09 |
-| 48 | [3445890](../reports/3445890.md) | Link unfurling calls out to arbitrary URLs and the private-n | Medium — CVSS 6.7 | — | 62 | [brumbelow](https://hackerone.com/brumbelow) | 2025-12-22 |
-| 49 | [981824](../reports/981824.md) | DNS Setup allows sending mail on behalf of other customers | Medium — CVSS 6.8 | — | 58 | [aisforarray](https://hackerone.com/aisforarray) | 2021-02-21 |
-| 50 | [963774](../reports/963774.md) | Premium Email Address Check Bypass - Hey | Medium | — | 53 | [ok_bye_now](https://hackerone.com/ok_bye_now) | 2020-12-15 |
-| 51 | [2686225](../reports/2686225.md) | Critical Data Breach - Big Data for all domains | Medium | — | 51 | [shezxi](https://hackerone.com/shezxi) | 2025-01-14 |
-| 52 | [2552879](../reports/2552879.md) | Navgraph confusion allows any 3p app to send and read reques | Medium — CVSS 5.5 | — | 29 | [fr4via](https://hackerone.com/fr4via) | 2024-07-09 |
-| 53 | [1485788](../reports/1485788.md) | Improper Authentication via previous backup code login | Medium — CVSS 6.9 | — | 21 | [fuzzsqlb0f](https://hackerone.com/fuzzsqlb0f) | 2022-03-24 |
-| 54 | [1050656](../reports/1050656.md) | Bypass Tracking Blocker Protection Using Slashes Without Pro | Medium | — | 17 | [demonia](https://hackerone.com/demonia) | 2020-12-17 |
-| 55 | [1024880](../reports/1024880.md) | SSL expired subdomain leads to API swap with main and flagge | Medium | — | 15 | [babykeem](https://hackerone.com/babykeem) | 2020-12-03 |
-| 56 | [4211547](../reports/4211547.md) | 37signals ID account takeover: Launchpad /authenticate leaks | Medium — CVSS 6.8 | — | 8 | [matty69v](https://hackerone.com/matty69v) | 2026-12-13 |
-| 57 | [3972760](../reports/3972760.md) | Open redirect on app.hey.com bypasses HEY desktop's internal | Medium — CVSS 6.1 | — | 5 | [nasrysami](https://hackerone.com/nasrysami) | 2026-10-15 |
-| 58 | [1241849](../reports/1241849.md) | Information Disclosure .htaccess accesible for public | Low | — | 76 | [aloneh1](https://hackerone.com/aloneh1) | 2021-07-18 |
-| 59 | [1253926](../reports/1253926.md) | Domain Takeover [3737signals.com] | Low | — | 47 | [mrmax4o4](https://hackerone.com/mrmax4o4) | 2021-08-13 |
-| 60 | [981796](../reports/981796.md) | Information Disclosure of Garbage Collection Cycle | Low | — | 33 | [ahmd_halabi](https://hackerone.com/ahmd_halabi) | 2020-11-04 |
-| 61 | [1307943](../reports/1307943.md) | Privilege Escalation leads to trash other users comment with | Low | — | 9 | [fuzzsqlb0f](https://hackerone.com/fuzzsqlb0f) | 2021-12-01 |
-| 62 | [4215040](../reports/4215040.md) | Client can make a member trash a whole project they have no  | Low — CVSS 3.5 | — | 6 | [matty69v](https://hackerone.com/matty69v) | 2026-12-16 |
-| 63 | [4151790](../reports/4151790.md) | Public board pages are served Cache-Control: public with no  | Low — CVSS 3.1 | — | 1 | [audion](https://hackerone.com/audion) | 2026-11-12 |
-| 64 | [1020371](../reports/1020371.md) | User can upload files even after closing his account | None | — | 122 | [h4x0r_dz](https://hackerone.com/h4x0r_dz) | 2021-03-29 |
+| 42 | [3939400](../reports/3939400.md) | HEY PDF preview reaches Type3 glyph heap overwrite | High — CVSS 8.0 | — | 3 | [laudas](https://hackerone.com/laudas) | 2026-12-18 |
+| 43 | [3943339](../reports/3943339.md) | One-click cross-account JavaScript execution steals a victim | High — CVSS 8.7 | — | 3 | [pirikara](https://hackerone.com/pirikara) | 2026-10-02 |
+| 44 | [3981292](../reports/3981292.md) | Cross-account XSS on app.basecamp.com: oEmbed option injecti | High — CVSS 8.7 | — | 1 | [deivizzzz](https://hackerone.com/deivizzzz) | 2026-10-28 |
+| 45 | [2516732](../reports/2516732.md) | Account takeover via insecure intent handling   | Medium — CVSS 6.8 | — | 134 | [fr4via](https://hackerone.com/fr4via) | 2024-05-30 |
+| 46 | [988272](../reports/988272.md) | stored XSS in hey.com message content | Medium | — | 80 | [carbon61](https://hackerone.com/carbon61) | 2020-10-31 |
+| 47 | [1342422](../reports/1342422.md) | Subdomain Takeover due to ████████ NS records at us-east4.37 | Medium — CVSS 6.1 | — | 77 | [nagli](https://hackerone.com/nagli) | 2021-09-17 |
+| 48 | [2553411](../reports/2553411.md) | Path traversal in deeplink query parameter can expose any us | Medium — CVSS 5.5 | — | 64 | [fr4via](https://hackerone.com/fr4via) | 2024-07-09 |
+| 49 | [3445890](../reports/3445890.md) | Link unfurling calls out to arbitrary URLs and the private-n | Medium — CVSS 6.7 | — | 62 | [brumbelow](https://hackerone.com/brumbelow) | 2025-12-22 |
+| 50 | [981824](../reports/981824.md) | DNS Setup allows sending mail on behalf of other customers | Medium — CVSS 6.8 | — | 58 | [aisforarray](https://hackerone.com/aisforarray) | 2021-02-21 |
+| 51 | [963774](../reports/963774.md) | Premium Email Address Check Bypass - Hey | Medium | — | 53 | [ok_bye_now](https://hackerone.com/ok_bye_now) | 2020-12-15 |
+| 52 | [2686225](../reports/2686225.md) | Critical Data Breach - Big Data for all domains | Medium | — | 51 | [shezxi](https://hackerone.com/shezxi) | 2025-01-14 |
+| 53 | [2552879](../reports/2552879.md) | Navgraph confusion allows any 3p app to send and read reques | Medium — CVSS 5.5 | — | 29 | [fr4via](https://hackerone.com/fr4via) | 2024-07-09 |
+| 54 | [1485788](../reports/1485788.md) | Improper Authentication via previous backup code login | Medium — CVSS 6.9 | — | 21 | [fuzzsqlb0f](https://hackerone.com/fuzzsqlb0f) | 2022-03-24 |
+| 55 | [1050656](../reports/1050656.md) | Bypass Tracking Blocker Protection Using Slashes Without Pro | Medium | — | 17 | [demonia](https://hackerone.com/demonia) | 2020-12-17 |
+| 56 | [1024880](../reports/1024880.md) | SSL expired subdomain leads to API swap with main and flagge | Medium | — | 15 | [babykeem](https://hackerone.com/babykeem) | 2020-12-03 |
+| 57 | [4211547](../reports/4211547.md) | 37signals ID account takeover: Launchpad /authenticate leaks | Medium — CVSS 6.8 | — | 8 | [matty69v](https://hackerone.com/matty69v) | 2026-12-13 |
+| 58 | [3972760](../reports/3972760.md) | Open redirect on app.hey.com bypasses HEY desktop's internal | Medium — CVSS 6.1 | — | 5 | [nasrysami](https://hackerone.com/nasrysami) | 2026-10-15 |
+| 59 | [1241849](../reports/1241849.md) | Information Disclosure .htaccess accesible for public | Low | — | 76 | [aloneh1](https://hackerone.com/aloneh1) | 2021-07-18 |
+| 60 | [1253926](../reports/1253926.md) | Domain Takeover [3737signals.com] | Low | — | 47 | [mrmax4o4](https://hackerone.com/mrmax4o4) | 2021-08-13 |
+| 61 | [981796](../reports/981796.md) | Information Disclosure of Garbage Collection Cycle | Low | — | 33 | [ahmd_halabi](https://hackerone.com/ahmd_halabi) | 2020-11-04 |
+| 62 | [1307943](../reports/1307943.md) | Privilege Escalation leads to trash other users comment with | Low | — | 9 | [fuzzsqlb0f](https://hackerone.com/fuzzsqlb0f) | 2021-12-01 |
+| 63 | [4215040](../reports/4215040.md) | Client can make a member trash a whole project they have no  | Low — CVSS 3.5 | — | 6 | [matty69v](https://hackerone.com/matty69v) | 2026-12-16 |
+| 64 | [4151790](../reports/4151790.md) | Public board pages are served Cache-Control: public with no  | Low — CVSS 3.1 | — | 1 | [audion](https://hackerone.com/audion) | 2026-11-12 |
+| 65 | [1020371](../reports/1020371.md) | User can upload files even after closing his account | None | — | 122 | [h4x0r_dz](https://hackerone.com/h4x0r_dz) | 2021-03-29 |

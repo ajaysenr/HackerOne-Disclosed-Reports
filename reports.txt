@@ -12458,6 +12458,7 @@ https://hackerone.com/reports/3938190 | Windows SSPI connection-pool probe can r
 https://hackerone.com/reports/3938220 | libcurl cache updates follow symlinks and truncate their targets
 https://hackerone.com/reports/3938691 | Image upload reaches TIFF/JPEG heap overwrite (potential RCE)
 https://hackerone.com/reports/3938927 | An organization admin can create an attacker-controlled organization owner via the gem transfer flow
+https://hackerone.com/reports/3939400 | HEY PDF preview reaches Type3 glyph heap overwrite
 https://hackerone.com/reports/3941626 | Instamojo CampTix: fail-open MAC + webhook Credit without binding payment to order
 https://hackerone.com/reports/3942028 | Reflected XSS via invocation banner ID field in admin-generate.php
 https://hackerone.com/reports/3942522 | wordpress.org Rosetta: invite stores unvalidated role — Editor can assign site Administrator despite editable_roles
