@@ -248977,6 +248977,25 @@
     "votes": 8
   },
   {
+    "id": 4213266,
+    "url": "https://hackerone.com/reports/4213266",
+    "title": "Transifex reference resolution re-walks the section tree per substitution: ~49 s CPU per authenticated request from a single 1 MiB `.tx/config`",
+    "visibility": "full",
+    "program": "Weblate",
+    "program_handle": "weblate",
+    "reporter": "infernosalex",
+    "severity": "medium",
+    "cvss": 6.5,
+    "weakness": "Uncontrolled Resource Consumption",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-11-18",
+    "disclosed_at": "2026-12-18T08:35:23.572Z",
+    "votes": 1
+  },
+  {
     "id": 4215040,
     "url": "https://hackerone.com/reports/4215040",
     "title": "Client can make a member trash a whole project they have no access to (zero click)",

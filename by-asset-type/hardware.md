@@ -49,8 +49,8 @@
 | 43 | [311884](../reports/311884.md) | Format String Vulnerability in the EdgeSwitch restricte | [Ubiquiti Inc.](../by-program/ui.md) | EdgeMAX | High — CVSS 7.2 | — | 7 |
 | 44 | [273449](../reports/273449.md) | Authenticated RCE in ToughSwitch | [Ubiquiti Inc.](../by-program/ui.md) | airMAX | High — CVSS 8.8 | — | 6 |
 | 45 | [3770768](../reports/3770768.md) | [Switch] Remote stack buffer overflow in the LDN/LP2P D | [Nintendo](../by-program/nintendo.md) | Nintendo Switch System | High — CVSS 7.0 | — | 5 |
-| 46 | [3559522](../reports/3559522.md) | Splatoon 3 In-Match Integrity Bypass via Consensus Refl | [Nintendo](../by-program/nintendo.md) | Nintendo Switch applications for which N | High — CVSS 7.1 | — | 2 |
-| 47 | [3048061](../reports/3048061.md) | [Xenoblade Chronicles X: Definitive Edition] Buffer ove | [Nintendo](../by-program/nintendo.md) | Nintendo Switch applications for which N | High — CVSS 8.2 | — | 2 |
+| 46 | [3048061](../reports/3048061.md) | [Xenoblade Chronicles X: Definitive Edition] Buffer ove | [Nintendo](../by-program/nintendo.md) | Nintendo Switch applications for which N | High — CVSS 8.2 | — | 2 |
+| 47 | [3559522](../reports/3559522.md) | Splatoon 3 In-Match Integrity Bypass via Consensus Refl | [Nintendo](../by-program/nintendo.md) | Nintendo Switch applications for which N | High — CVSS 7.1 | — | 2 |
 | 48 | [1048322](../reports/1048322.md) | SMAP bypass | [PlayStation](../by-program/playstation.md) | PlayStation 5 | Medium — CVSS 5.9 | — | 110 |
 | 49 | [2197801](../reports/2197801.md) | Invite tokens have Insufficient entropy in GHES Managem | [GitHub](../by-program/github.md) | GitHub Enterprise Server | Medium | — | 81 |
 | 50 | [2190827](../reports/2190827.md) | Bypassing Collaborator Restrictions: Retaining Admin Ac | [GitHub](../by-program/github.md) | GitHub Enterprise Server | Medium | — | 57 |

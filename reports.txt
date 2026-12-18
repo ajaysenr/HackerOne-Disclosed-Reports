@@ -12732,6 +12732,7 @@ https://hackerone.com/reports/4207136 | Entity deletion can leave agency, advert
 https://hackerone.com/reports/4209444 | VAST XML injection can replace video playback tracking
 https://hackerone.com/reports/4211442 | Cross-advertiser tracker association exposes tracker metadata
 https://hackerone.com/reports/4211547 | 37signals ID account takeover: Launchpad /authenticate leaks the identity sig in the redirect_uri fragment (2FA bypassed)
+https://hackerone.com/reports/4213266 | Transifex reference resolution re-walks the section tree per substitution: ~49 s CPU per authenticated request from a single 1 MiB `.tx/config`
 https://hackerone.com/reports/4215040 | Client can make a member trash a whole project they have no access to (zero click)
 https://hackerone.com/reports/4215622 | Unauthenticated cross-tracker variable injection can suppress conversions
 https://hackerone.com/reports/4216475 | error based SQL injection on ████████
