@@ -29,7 +29,7 @@ Use the interactive dashboard to search reports and filter them by severity, yea
 | **Medium** | 3,710 |
 | **Low** | 2,350 |
 
-*Last Updated: December 19, 2026 at 11:10 AM EST*
+*Last Updated: December 19, 2026 at 03:00 PM EST*
 
 ## 📁 Browse
 

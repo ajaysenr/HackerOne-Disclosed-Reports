@@ -41,13 +41,13 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 35 | [1888545](../reports/1888545.md) | IDOR - send a message on behalf of other user  | Medium — CVSS 6.5 | — | 78 | [lamscun](https://hackerone.com/lamscun) | 2023-09-20 |
 | 36 | [2686750](../reports/2686750.md) | MozillaVPN: Elevation of Privilege via a Logic Vulnerability | Medium | — | 59 | [northsea](https://hackerone.com/northsea) | 2025-07-03 |
 | 37 | [2131215](../reports/2131215.md) | Subdomain takeover on one of the subdomain under mozaws.net | Medium | — | 49 | [d0xing](https://hackerone.com/d0xing) | 2024-02-11 |
-| 38 | [1987680](../reports/1987680.md) | Leaking VPN traffic through non-RFC1918 local IP addresses | Medium | — | 49 | [vanhoefm](https://hackerone.com/vanhoefm) | 2024-11-08 |
-| 39 | [2545012](../reports/2545012.md) | Subdomain takeover on one of the subdomains under mozaws.net | Medium | — | 49 | [d0xing](https://hackerone.com/d0xing) | 2024-07-25 |
+| 38 | [2545012](../reports/2545012.md) | Subdomain takeover on one of the subdomains under mozaws.net | Medium | — | 49 | [d0xing](https://hackerone.com/d0xing) | 2024-07-25 |
+| 39 | [1987680](../reports/1987680.md) | Leaking VPN traffic through non-RFC1918 local IP addresses | Medium | — | 49 | [vanhoefm](https://hackerone.com/vanhoefm) | 2024-11-08 |
 | 40 | [2286867](../reports/2286867.md) | Subdomain takeover on one of the subdomain under mozaws.net | Medium | — | 44 | [holybugx](https://hackerone.com/holybugx) | 2024-01-04 |
 | 41 | [3020021](../reports/3020021.md) | [Vertical Privilege Escalation] User can Unapproved any Appr | Medium — CVSS 6.5 | — | 42 | [adilnbabras](https://hackerone.com/adilnbabras) | 2026-04-10 |
 | 42 | [2209571](../reports/2209571.md) | Subdomain takeover on one of the subdomain under mozaws.net | Medium | — | 41 | [d0xing](https://hackerone.com/d0xing) | 2024-02-03 |
-| 43 | [2287098](../reports/2287098.md) | Subdomain takeover on one of the subdomain under mozaws.net | Medium | — | 40 | [holybugx](https://hackerone.com/holybugx) | 2024-01-04 |
-| 44 | [2261577](../reports/2261577.md) | MozillaVPN: Elevation of Privilege via a Race Condition Vuln | Medium | — | 40 | [northsea](https://hackerone.com/northsea) | 2025-07-03 |
+| 43 | [2261577](../reports/2261577.md) | MozillaVPN: Elevation of Privilege via a Race Condition Vuln | Medium | — | 40 | [northsea](https://hackerone.com/northsea) | 2025-07-03 |
+| 44 | [2287098](../reports/2287098.md) | Subdomain takeover on one of the subdomain under mozaws.net | Medium | — | 40 | [holybugx](https://hackerone.com/holybugx) | 2024-01-04 |
 | 45 | [2140976](../reports/2140976.md) | Subdomain takeover on one of the subdomain under mozgcp.net | Medium | — | 39 | [mikey96](https://hackerone.com/mikey96) | 2023-11-12 |
 | 46 | [2285286](../reports/2285286.md) | Subdomain takeover on one of the subdomain under mozaws.net | Medium | — | 37 | [holybugx](https://hackerone.com/holybugx) | 2024-01-04 |
 | 47 | [2398630](../reports/2398630.md) | Subdomain takeover on one of the subdomains under mozaws.net | Medium | — | 34 | [d0xing](https://hackerone.com/d0xing) | 2024-07-25 |
