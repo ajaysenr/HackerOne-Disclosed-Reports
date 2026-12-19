@@ -242858,6 +242858,25 @@
     "votes": 1
   },
   {
+    "id": 3909099,
+    "url": "https://hackerone.com/reports/3909099",
+    "title": "MCP `topic_view` Mode Allows Forum-Scoped Moderators to Read Topics and Posts in Unauthorized Restricted Forums",
+    "visibility": "full",
+    "program": "phpBB",
+    "program_handle": "phpbb",
+    "reporter": "a7mmr",
+    "severity": "high",
+    "cvss": 8.3,
+    "weakness": "Improper Access Control - Generic",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-08-02",
+    "disclosed_at": "2026-12-19T08:23:30.473Z",
+    "votes": 7
+  },
+  {
     "id": 3909248,
     "url": "https://hackerone.com/reports/3909248",
     "title": "MariaDB: heap buffer overflow in ha_tina::chain_append() lets a low-privileged user crash the server via CSV row deletion",
@@ -243715,6 +243734,25 @@
     "reported_at": "2026-08-20",
     "disclosed_at": "2026-10-30T13:40:05.079Z",
     "votes": 5
+  },
+  {
+    "id": 3957761,
+    "url": "https://hackerone.com/reports/3957761",
+    "title": "Avatar upload reaches libwmf command-execution primitive",
+    "visibility": "full",
+    "program": "Basecamp",
+    "program_handle": "basecamp",
+    "reporter": "laudas",
+    "severity": "high",
+    "cvss": 8.5,
+    "weakness": "Use After Free",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "URL",
+    "reported_at": "2026-08-20",
+    "disclosed_at": "2026-12-19T07:27:57.316Z",
+    "votes": 3
   },
   {
     "id": 3958112,
@@ -248261,6 +248299,25 @@
     "reported_at": "2026-10-25",
     "disclosed_at": "2026-12-03T09:31:47.717Z",
     "votes": 11
+  },
+  {
+    "id": 4145567,
+    "url": "https://hackerone.com/reports/4145567",
+    "title": "Project backup revision option injection enables remote code execution as the Weblate service user",
+    "visibility": "full",
+    "program": "Weblate",
+    "program_handle": "weblate",
+    "reporter": "mask0ff",
+    "severity": "critical",
+    "cvss": 9.9,
+    "weakness": "OS Command Injection",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-10-25",
+    "disclosed_at": "2026-12-19T09:22:40.462Z",
+    "votes": 3
   },
   {
     "id": 4147581,

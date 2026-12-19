@@ -1,4 +1,4 @@
-# High/Critical Severity — No Bounty Paid (2488 total)
+# High/Critical Severity — No Bounty Paid (2491 total)
 
 High or Critical severity reports that received no bounty. Useful for understanding out-of-scope rulings, informative closures, and program policy gaps.
 
@@ -796,6 +796,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [3729501](../reports/3729501.md) | Pre-authentication Stored XSS in Essity Customer-Service Pipeline | [Essity](../by-program/essity.md) | Critical — CVSS 9.4 | Resolved | 3 |
 | [925324](../reports/925324.md) | [systeminformation] Command Injection via insecure command format | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | Critical | Resolved | 3 |
 | [296701](../reports/296701.md) | SSL-protected Reflected XSS in m.uber.com | [Uber](../by-program/uber.md) | Critical — CVSS 10.0 | Duplicate | 3 |
+| [4145567](../reports/4145567.md) | Project backup revision option injection enables remote code exec | [Weblate](../by-program/weblate.md) | Critical — CVSS 9.9 | Resolved | 3 |
 | [1066801](../reports/1066801.md) | Hacky Holidays CTF Writeup | [h1-ctf](../by-program/h1-ctf.md) | Critical — CVSS 9.9 | Resolved | 3 |
 | [806213](../reports/806213.md) | Sensitive Information Leaking Through DoD Owned Website. [███████ | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | Critical | Resolved | 3 |
 | [894198](../reports/894198.md) | [H1-2006 2020]  Includes 1 free content discovery | [h1-ctf](../by-program/h1-ctf.md) | Critical | Resolved | 3 |
@@ -2085,6 +2086,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [235292](../reports/235292.md) | [compose.mixmax.com] Stored XSS on compose.mixmax.com in contact  | [Mixmax](../by-program/mixmax.md) | High | Resolved | 7 |
 | [3120987](../reports/3120987.md) | [High] Arbitrary File Write via Path Traversal in cURL CLI (`-o`, | [curl](../by-program/curl.md) | High | Not Applicable | 7 |
 | [3775183](../reports/3775183.md) | Incomplete fix for CVE-2022-35406: meta-redirect content-type che | [PortSwigger Web Security](../by-program/portswigger.md) | High | Informative | 7 |
+| [3909099](../reports/3909099.md) | MCP `topic_view` Mode Allows Forum-Scoped Moderators to Read Topi | [phpBB](../by-program/phpbb.md) | High — CVSS 8.3 | Resolved | 7 |
 | [232320](../reports/232320.md) | [doc.rt.informaticacloud.com] Reflected XSS via Stack Strace | [Informatica](../by-program/informatica.md) | High | Resolved | 6 |
 | [888030](../reports/888030.md) | [wappalyzer] ReDoS allows an attacker to completely break Wappaly | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | High | Resolved | 6 |
 | [175122](../reports/175122.md) | Public profile is vulnerable to stored XSS / Facebook Token can b | [DigitalSellz](../by-program/digitalsellz.md) | High | Resolved | 6 |
@@ -2365,6 +2367,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [247225](../reports/247225.md) | Session Duplication due to Broken Access Control | [WakaTime](../by-program/wakatime.md) | High | Duplicate | 3 |
 | [728110](../reports/728110.md) | [HTAF4-213] [Pre-submission] CVE-2018-2879 (padding oracle attack | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | High | Resolved | 3 |
 | [237860](../reports/237860.md) | ci.nextcloud.com: CVE-2015-5477 BIND9 TKEY Vulnerability + Exploi | [Nextcloud](../by-program/nextcloud.md) | High | Resolved | 3 |
+| [3957761](../reports/3957761.md) | Avatar upload reaches libwmf command-execution primitive | [Basecamp](../by-program/basecamp.md) | High — CVSS 8.5 | Resolved | 3 |
 | [1301696](../reports/1301696.md) | Bug Report : [ No Valid SPF Records ] | [Ruby](../by-program/ruby.md) | High | Informative | 3 |
 | [179121](../reports/179121.md) | Information disclosure of website | [Brave Software](../by-program/brave.md) | High | Informative | 3 |
 | [120941](../reports/120941.md) | NexTable: Credentials exposure | [Eternal](../by-program/eternal.md) | High — CVSS 8.5 | Resolved | 3 |

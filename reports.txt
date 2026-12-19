@@ -12426,6 +12426,7 @@ https://hackerone.com/reports/3908050 | Reflected XSS via invocation iFrame size
 https://hackerone.com/reports/3908163 | HTTPS Agent reuses TLS authentication state across distinct secureContext policies
 https://hackerone.com/reports/3908287 | GRANT OPTION-only user can enumerate all database names via SHOW DATABASES / I_S.SCHEMATA - incomplete fix of MDEV-37951
 https://hackerone.com/reports/3908943 | DROP PACKAGE leaves PACKAGE BODY grant in mysql.procs_priv causing privilege escalation
+https://hackerone.com/reports/3909099 | MCP `topic_view` Mode Allows Forum-Scoped Moderators to Read Topics and Posts in Unauthorized Restricted Forums
 https://hackerone.com/reports/3909248 | MariaDB: heap buffer overflow in ha_tina::chain_append() lets a low-privileged user crash the server via CSV row deletion
 https://hackerone.com/reports/3909372 | Unauthorized vertical privilege escalation vulnerability found on ibm.com endpoint
 https://hackerone.com/reports/3910393 | Stack Buffer Overflow in MariaDB CONNECT storage engine when reading DOUBLE columns from TABLE_TYPE=DOS tables
@@ -12470,6 +12471,7 @@ https://hackerone.com/reports/3952619 | Domainless COOKIEFILE cookie leaks to un
 https://hackerone.com/reports/3954327 | Unauthenticated access to Checkout Blocks employee-only endpoints exposed merchant metadata
 https://hackerone.com/reports/3955945 | curl_share TOCTOU > RCE via Curl_llist _dtor Function Pointer Hijack
 https://hackerone.com/reports/3955956 | launchpad.37signals.com OAuth AS issues victim-bound credential to unverified attacker redirect → full CIA triad on Basecamp API
+https://hackerone.com/reports/3957761 | Avatar upload reaches libwmf command-execution primitive
 https://hackerone.com/reports/3958112 | Missing campaign ownership check in zone bulk linking
 https://hackerone.com/reports/3962304 | Improper certificate validation for non-canonical IPv4 hostnames allows DNS SANs to authenticate IP endpoints
 https://hackerone.com/reports/3962925 | Launchpad file read leaks production keys
@@ -12696,6 +12698,7 @@ https://hackerone.com/reports/4135826 | --cert-status with OpenSSL accepts a sta
 https://hackerone.com/reports/4136767 | CVE-2026-115529: Schannel TLS auto client session resumption
 https://hackerone.com/reports/4137523 | CURL_NETRC_REQUIRED sends the URL password when the .netrc file has no matching entry
 https://hackerone.com/reports/4145445 | Unauthenticated disclosure of trashed/draft post content via o2 read API suppress_filters bypass on make.wordpress.org
+https://hackerone.com/reports/4145567 | Project backup revision option injection enables remote code execution as the Weblate service user
 https://hackerone.com/reports/4147581 | Incomplete IDN hostname check on the transfer path can lead to credential disclosure to an unintended host
 https://hackerone.com/reports/4150886 | HTTPS: a zero-length TLS write re-enters `llhttp_execute()`, and the server copies its own heap into the request body
 https://hackerone.com/reports/4150891 | HTTP/2: use-after-free of `Http2Stream` when a `respondWithFile()` stream is reset during a pending write
