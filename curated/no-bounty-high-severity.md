@@ -1,4 +1,4 @@
-# High/Critical Severity — No Bounty Paid (2491 total)
+# High/Critical Severity — No Bounty Paid (2492 total)
 
 High or Critical severity reports that received no bounty. Useful for understanding out-of-scope rulings, informative closures, and program policy gaps.
 
@@ -823,6 +823,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [1438393](../reports/1438393.md) | ███ ████████ running a vulnerable log4j | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | Critical | Resolved | 2 |
 | [4122039](../reports/4122039.md) | libcurl shared-HSTS-cache race leads to use-after-free with attac | [curl](../by-program/curl.md) | Critical | Not Applicable | 2 |
 | [184884](../reports/184884.md) | Subdomain Takeover on  http://blog.owox.com/ | [OWOX, Inc.](../by-program/owox.md) | Critical | Informative | 2 |
+| [3803830](../reports/3803830.md) | DNS rebinding in Discourse MCP allows use of server-held Discours | [Discourse](../by-program/discourse.md) | Critical — CVSS 9.6 | Resolved | 2 |
 | [1067090](../reports/1067090.md) | Mission completed. Grinch Networks is down and Christmas saved. | [h1-ctf](../by-program/h1-ctf.md) | Critical — CVSS 10.0 | Resolved | 2 |
 | [496219](../reports/496219.md) | █████ - Pre-generation of VIEWSTATE allows CAC bypass | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | Critical | Resolved | 2 |
 | [907311](../reports/907311.md) | [meemo-app] Denial of Service via LDAP Injection | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | Critical | Resolved | 2 |

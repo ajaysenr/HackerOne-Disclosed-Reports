@@ -12328,6 +12328,7 @@ https://hackerone.com/reports/3801107 | Unauthenticated disclosure of private an
 https://hackerone.com/reports/3802451 | HTML Injection in Contact Form Email Enables Phishing via Legitimate ████████ Infrastructure
 https://hackerone.com/reports/3802645 | verify-release rebuilds from the tarball under verification, enabling pre-check command execution and false OK for a malicious curl release tarball
 https://hackerone.com/reports/3803415 | Secure cookies leaked to HTTP origins through HTTPS forwarding proxy
+https://hackerone.com/reports/3803830 | DNS rebinding in Discourse MCP allows use of server-held Discourse API privileges
 https://hackerone.com/reports/3804525 | Vulnerability Report: Buffer Overflow in Path Sanitization
 https://hackerone.com/reports/3809407 | AWS *.a2z.com | Unauthenticated Clickhouse UI : Database access + SSRF
 https://hackerone.com/reports/3809973 | Error-Based SQL Injection in ████████.com Login/Password Reset (username parameter)

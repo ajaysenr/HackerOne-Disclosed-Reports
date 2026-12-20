@@ -1032,7 +1032,7 @@
 | 1028 | [qttps](https://hackerone.com/qttps) | 4 | $0 | 6 |
 | 1029 | [korprit](https://hackerone.com/korprit) | 19 | $0 | 103 |
 | 1030 | [smiliesandco](https://hackerone.com/smiliesandco) | 1 | $0 | 17 |
-| 1031 | [avishaigonen](https://hackerone.com/avishaigonen) | 2 | $0 | 14 |
+| 1031 | [avishaigonen](https://hackerone.com/avishaigonen) | 3 | $0 | 16 |
 | 1032 | [bigbear_](https://hackerone.com/bigbear_) | 4 | $0 | 55 |
 | 1033 | [bugsv2](https://hackerone.com/bugsv2) | 5 | $0 | 383 |
 | 1034 | [vrechson](https://hackerone.com/vrechson) | 2 | $0 | 10 |
