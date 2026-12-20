@@ -15,6 +15,6 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 9 | [151678](../reports/151678.md) | Cross Site Scripting | None | — | 9 | [kiraak-boy](https://hackerone.com/kiraak-boy) | 2018-11-30 |
 | 10 | [151786](../reports/151786.md) | X-Content-Type-Options header missing at Auth Login | None | — | 7 | [kiraak-boy](https://hackerone.com/kiraak-boy) | 2016-08-18 |
 | 11 | [151772](../reports/151772.md) | Directory Listening | None | — | 7 | [kiraak-boy](https://hackerone.com/kiraak-boy) | 2016-09-14 |
-| 12 | [151680](../reports/151680.md) | Possible SSRF at URL Parameter while creating a new package  | None | — | 5 | [kiraak-boy](https://hackerone.com/kiraak-boy) | 2018-11-30 |
-| 13 | [151634](../reports/151634.md) | XSS in http://localhost:8153/go/admin/config/server/update | None | — | 5 | [pradeepch99](https://hackerone.com/pradeepch99) | 2018-11-30 |
+| 12 | [151634](../reports/151634.md) | XSS in http://localhost:8153/go/admin/config/server/update | None | — | 5 | [pradeepch99](https://hackerone.com/pradeepch99) | 2018-11-30 |
+| 13 | [151680](../reports/151680.md) | Possible SSRF at URL Parameter while creating a new package  | None | — | 5 | [kiraak-boy](https://hackerone.com/kiraak-boy) | 2018-11-30 |
 | 14 | [151779](../reports/151779.md) | Reflected XSS | None | — | 3 | [kiraak-boy](https://hackerone.com/kiraak-boy) | 2018-11-30 |
