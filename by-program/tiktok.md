@@ -57,8 +57,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 51 | [2012519](../reports/2012519.md) | CRLF to XSS & Open Redirection | High | — | 97 | [ashrafabdelrazik](https://hackerone.com/ashrafabdelrazik) | 2023-08-16 |
 | 52 | [1253462](../reports/1253462.md) | CSRF Account Takeover | High | — | 93 | [s3c](https://hackerone.com/s3c) | 2022-08-16 |
 | 53 | [984965](../reports/984965.md) | Cross-Tenant IDOR ( graphql `AddRulesToPixelEvents` query )  | High — CVSS 7.5 | — | 83 | [freesec](https://hackerone.com/freesec) | 2021-04-02 |
-| 54 | [1500614](../reports/1500614.md) | One Click Account Hijacking via Unvalidated Deeplink | High — CVSS 8.3 | — | 60 | [fr4via](https://hackerone.com/fr4via) | 2022-05-04 |
-| 55 | [1683129](../reports/1683129.md) | XSS at TikTok Ads Endpoint | High | — | 60 | [s3c](https://hackerone.com/s3c) | 2023-01-27 |
+| 54 | [1683129](../reports/1683129.md) | XSS at TikTok Ads Endpoint | High | — | 60 | [s3c](https://hackerone.com/s3c) | 2023-01-27 |
+| 55 | [1500614](../reports/1500614.md) | One Click Account Hijacking via Unvalidated Deeplink | High — CVSS 8.3 | — | 60 | [fr4via](https://hackerone.com/fr4via) | 2022-05-04 |
 | 56 | [1744194](../reports/1744194.md) | Business Suite "Get Leads" Resulting in Revealing User Email | High — CVSS 7.1 | — | 51 | [datph4m](https://hackerone.com/datph4m) | 2022-11-10 |
 | 57 | [1350887](../reports/1350887.md) | Reflected XSS in TikTok endpoints | Medium — CVSS 4.7 | — | 355 | [sh1yo](https://hackerone.com/sh1yo) | 2021-10-22 |
 | 58 | [1504202](../reports/1504202.md) | Stored XSS on TikTok Ads | Medium — CVSS 6.5 | — | 201 | [sinayeganeh](https://hackerone.com/sinayeganeh) | 2022-08-19 |
@@ -73,15 +73,15 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 67 | [3012526](../reports/3012526.md) | Chained Broken Access Control in TikTok Live Backstage Enabl | Medium — CVSS 4.3 | — | 89 | [eneri](https://hackerone.com/eneri) | 2025-09-11 |
 | 68 | [2209429](../reports/2209429.md) | Using Branded Hashtag Feature User Partnered with Account Ma | Medium | — | 86 | [dxcoder](https://hackerone.com/dxcoder) | 2024-04-03 |
 | 69 | [1897443](../reports/1897443.md) | 1 Click to 'Close Account and Refund' via POSTMESSAGE | Medium — CVSS 6.3 | — | 79 | [sinayeganeh](https://hackerone.com/sinayeganeh) | 2024-01-03 |
-| 70 | [1598749](../reports/1598749.md) | TikTok's pixel/sdk.js leaks current URL from websites using  | Medium — CVSS 5.9 | — | 78 | [fransrosen](https://hackerone.com/fransrosen) | 2022-08-30 |
-| 71 | [2178061](../reports/2178061.md) | Reflected XSS On [https://www-useast1a.tiktok.com/ug/incenti | Medium — CVSS 4.7 | — | 78 | [ashrafabdelrazik](https://hackerone.com/ashrafabdelrazik) | 2024-01-12 |
+| 70 | [2178061](../reports/2178061.md) | Reflected XSS On [https://www-useast1a.tiktok.com/ug/incenti | Medium — CVSS 4.7 | — | 78 | [ashrafabdelrazik](https://hackerone.com/ashrafabdelrazik) | 2024-01-12 |
+| 71 | [1598749](../reports/1598749.md) | TikTok's pixel/sdk.js leaks current URL from websites using  | Medium — CVSS 5.9 | — | 78 | [fransrosen](https://hackerone.com/fransrosen) | 2022-08-30 |
 | 72 | [1890310](../reports/1890310.md) | CSRF in ticket function | Medium | — | 78 | [ibrahim0936356](https://hackerone.com/ibrahim0936356) | 2024-11-05 |
 | 73 | [1554048](../reports/1554048.md) | XSS Payload on TikTok Seller Center endpoint | Medium — CVSS 5.4 | — | 77 | [find_me_here](https://hackerone.com/find_me_here) | 2022-06-29 |
 | 74 | [1376961](../reports/1376961.md) | Cross-site Scripting (XSS) - Stored on ads.tiktok.com in Tex | Medium — CVSS 5.4 | — | 75 | [lu3ky-13](https://hackerone.com/lu3ky-13) | 2022-01-20 |
 | 75 | [1322104](../reports/1322104.md) | XSS on tiktok.com | Medium | — | 72 | [sepolia](https://hackerone.com/sepolia) | 2021-10-23 |
 | 76 | [953041](../reports/953041.md) | Cross Site Scripting using Email parameter in Ads endpoint 1 | Medium — CVSS 6.1 | — | 65 | [luizviana](https://hackerone.com/luizviana) | 2020-12-29 |
-| 77 | [1555376](../reports/1555376.md) | IDOR on Tagged People | Medium — CVSS 6.5 | — | 62 | [apapedulimu](https://hackerone.com/apapedulimu) | 2022-09-20 |
-| 78 | [1505567](../reports/1505567.md) | Privilege Escalation on TikTok for Business | Medium — CVSS 5.3 | — | 62 | [naaash](https://hackerone.com/naaash) | 2022-05-16 |
+| 77 | [1505567](../reports/1505567.md) | Privilege Escalation on TikTok for Business | Medium — CVSS 5.3 | — | 62 | [naaash](https://hackerone.com/naaash) | 2022-05-16 |
+| 78 | [1555376](../reports/1555376.md) | IDOR on Tagged People | Medium — CVSS 6.5 | — | 62 | [apapedulimu](https://hackerone.com/apapedulimu) | 2022-09-20 |
 | 79 | [2280863](../reports/2280863.md) | RXSS on TikTok endpoints | Medium — CVSS 4.7 | — | 60 | [ashrafabdelrazik](https://hackerone.com/ashrafabdelrazik) | 2024-01-09 |
 | 80 | [1747978](../reports/1747978.md) | bypass two-factor authentication in Android apps and web | Medium | — | 55 | [lu3ky-13](https://hackerone.com/lu3ky-13) | 2023-01-09 |
 | 81 | [1783001](../reports/1783001.md) | Ability to change permissions across seller platform | Medium — CVSS 6.5 | — | 47 | [imran_nisar](https://hackerone.com/imran_nisar) | 2022-12-06 |

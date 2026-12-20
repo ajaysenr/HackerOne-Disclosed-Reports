@@ -46,17 +46,17 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 40 | [2341038](../reports/2341038.md) | Account takeover using reset password link | Medium — CVSS 4.7 | — | 38 | [haoshokunoo](https://hackerone.com/haoshokunoo) | 2024-06-25 |
 | 41 | [2307913](../reports/2307913.md) | RXSS in ███ via S parameter   | Medium — CVSS 6.2 | — | 37 | [mosalah1102](https://hackerone.com/mosalah1102) | 2024-11-19 |
 | 42 | [2887506](../reports/2887506.md) | massive PII  leakage for ███████ | Medium — CVSS 5.7 | — | 35 | [thpless](https://hackerone.com/thpless) | 2025-05-12 |
-| 43 | [2389897](../reports/2389897.md) | Reflected xss on ████████  | Medium — CVSS 6.2 | — | 33 | [blax17](https://hackerone.com/blax17) | 2024-06-25 |
-| 44 | [3376598](../reports/3376598.md) | Sensitive information exposed at [███] via /export_panelists | Medium — CVSS 6.1 | — | 33 | [prakhar0x01](https://hackerone.com/prakhar0x01) | 2026-02-24 |
+| 43 | [3376598](../reports/3376598.md) | Sensitive information exposed at [███] via /export_panelists | Medium — CVSS 6.1 | — | 33 | [prakhar0x01](https://hackerone.com/prakhar0x01) | 2026-02-24 |
+| 44 | [2389897](../reports/2389897.md) | Reflected xss on ████████  | Medium — CVSS 6.2 | — | 33 | [blax17](https://hackerone.com/blax17) | 2024-06-25 |
 | 45 | [2445106](../reports/2445106.md) | CSRF in Delete Pet Function | Medium — CVSS 4.4 | — | 31 | [mosalah1102](https://hackerone.com/mosalah1102) | 2024-11-19 |
 | 46 | [3066548](../reports/3066548.md) | ███████ - Publicly Accessible public_html Directory Exposing | Medium — CVSS 5.7 | — | 28 | [xgoon](https://hackerone.com/xgoon) | 2026-02-24 |
 | 47 | [2828720](../reports/2828720.md) | Customer Data Exposure via Insecure Endpoint of coupon | Medium — CVSS 5.7 | — | 27 | [bughunter0x7](https://hackerone.com/bughunter0x7) | 2025-05-27 |
-| 48 | [2144870](../reports/2144870.md) | **"CSRF Vulnerability in ███████ Website Allows Attackers to | Medium — CVSS 5.0 | — | 26 | [bx00](https://hackerone.com/bx00) | 2023-11-15 |
-| 49 | [3174778](../reports/3174778.md) |  No Rate Limiting on Password Attempts After Insecure Regist | Medium | — | 26 | [azar_man](https://hackerone.com/azar_man) | 2026-02-24 |
-| 50 | [1965640](../reports/1965640.md) | ████ ' can add animal to other account ' at ██████ | Medium | — | 26 | [0xs4m](https://hackerone.com/0xs4m) | 2023-06-22 |
+| 48 | [1965640](../reports/1965640.md) | ████ ' can add animal to other account ' at ██████ | Medium | — | 26 | [0xs4m](https://hackerone.com/0xs4m) | 2023-06-22 |
+| 49 | [2144870](../reports/2144870.md) | **"CSRF Vulnerability in ███████ Website Allows Attackers to | Medium — CVSS 5.0 | — | 26 | [bx00](https://hackerone.com/bx00) | 2023-11-15 |
+| 50 | [3174778](../reports/3174778.md) |  No Rate Limiting on Password Attempts After Insecure Regist | Medium | — | 26 | [azar_man](https://hackerone.com/azar_man) | 2026-02-24 |
 | 51 | [2396630](../reports/2396630.md) | sensitive  data-creds for database - private key | Medium — CVSS 4.6 | — | 26 | [mosalah1102](https://hackerone.com/mosalah1102) | 2024-11-19 |
-| 52 | [2029753](../reports/2029753.md) | CSRF to delete a pet | Medium — CVSS 5.0 | — | 25 | [d0rift](https://hackerone.com/d0rift) | 2023-08-30 |
-| 53 | [2089895](../reports/2089895.md) | Reflected XSS on formaction parameter | Medium | — | 25 | [e5p3ctr0x96](https://hackerone.com/e5p3ctr0x96) | 2024-11-19 |
+| 52 | [2089895](../reports/2089895.md) | Reflected XSS on formaction parameter | Medium | — | 25 | [e5p3ctr0x96](https://hackerone.com/e5p3ctr0x96) | 2024-11-19 |
+| 53 | [2029753](../reports/2029753.md) | CSRF to delete a pet | Medium — CVSS 5.0 | — | 25 | [d0rift](https://hackerone.com/d0rift) | 2023-08-30 |
 | 54 | [1943252](../reports/1943252.md) | Response Manipulation lead to bypass verification code while | Medium — CVSS 6.1 | — | 23 | [mo3giza](https://hackerone.com/mo3giza) | 2023-08-30 |
 | 55 | [1947376](../reports/1947376.md) | ███████  ' can delete any animal from other account  '  at █ | Medium | — | 21 | [0xs4m](https://hackerone.com/0xs4m) | 2023-06-23 |
 | 56 | [1921606](../reports/1921606.md) | Stored XSS via ' profile ' at ███ | Medium — CVSS 6.2 | — | 16 | [0xs4m](https://hackerone.com/0xs4m) | 2023-06-23 |
@@ -68,8 +68,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 62 | [2354888](../reports/2354888.md) | unsubscribe anyone from all ████████ emails @ █████ | Low | — | 44 | [abfe](https://hackerone.com/abfe) | 2024-11-25 |
 | 63 | [3063026](../reports/3063026.md) | debug.log leaked [█████████] | Low | — | 39 | [imeng](https://hackerone.com/imeng) | 2025-05-12 |
 | 64 | [2166843](../reports/2166843.md) | RXSS on ████ via q parameter | Low — CVSS 3.8 | — | 38 | [mosalah1102](https://hackerone.com/mosalah1102) | 2024-11-21 |
-| 65 | [2190062](../reports/2190062.md) | No CSRF protection when adding an item to cart | Low — CVSS 3.8 | — | 29 | [themarkib0x0](https://hackerone.com/themarkib0x0) | 2024-01-30 |
-| 66 | [2313478](../reports/2313478.md) | CSRF resulting in adding pet at ███████ | Low — CVSS 3.8 | — | 29 | [dr34m14](https://hackerone.com/dr34m14) | 2024-06-25 |
+| 65 | [2313478](../reports/2313478.md) | CSRF resulting in adding pet at ███████ | Low — CVSS 3.8 | — | 29 | [dr34m14](https://hackerone.com/dr34m14) | 2024-06-25 |
+| 66 | [2190062](../reports/2190062.md) | No CSRF protection when adding an item to cart | Low — CVSS 3.8 | — | 29 | [themarkib0x0](https://hackerone.com/themarkib0x0) | 2024-01-30 |
 | 67 | [2243003](../reports/2243003.md) | Information Exposure due to enabled debug mode | Low | — | 21 | [thpless](https://hackerone.com/thpless) | 2024-11-25 |
 | 68 | [1943013](../reports/1943013.md) | CRLF Inection at `██████████` | Low | — | 14 | [mo3giza](https://hackerone.com/mo3giza) | 2023-06-23 |
 | 69 | [2055081](../reports/2055081.md) | Google dork lead to unsubscribe anyone from all Banfield ema | Low | — | 12 | [ractiurd](https://hackerone.com/ractiurd) | 2023-08-30 |
