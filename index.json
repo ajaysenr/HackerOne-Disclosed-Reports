@@ -208664,6 +208664,25 @@
     "votes": 20
   },
   {
+    "id": 2146801,
+    "url": "https://hackerone.com/reports/2146801",
+    "title": "Improper authentication via shared cryptographic signing key between password reset and login",
+    "visibility": "no-content",
+    "program": "Basecamp",
+    "program_handle": "basecamp",
+    "reporter": "tuenhi240821",
+    "severity": "critical",
+    "cvss": null,
+    "weakness": "Improper Authentication - Generic",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "URL",
+    "reported_at": "2023-09-13",
+    "disclosed_at": "2026-12-21T10:29:08.454Z",
+    "votes": 8
+  },
+  {
     "id": 2147132,
     "url": "https://hackerone.com/reports/2147132",
     "title": "Security bug https://bugzilla.mozilla.org/oauth/authorize - CRLF Header injection via \"redirect_uri\" parameter",
@@ -242934,6 +242953,25 @@
     "votes": 2
   },
   {
+    "id": 3909875,
+    "url": "https://hackerone.com/reports/3909875",
+    "title": "API Key Masking",
+    "visibility": "full",
+    "program": "WordPress",
+    "program_handle": "wordpress",
+    "reporter": "nm_khan",
+    "severity": "medium",
+    "cvss": 6.9,
+    "weakness": "Insufficiently Protected Credentials",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-08-02",
+    "disclosed_at": "2026-12-21T07:10:28.088Z",
+    "votes": 5
+  },
+  {
     "id": 3910393,
     "url": "https://hackerone.com/reports/3910393",
     "title": "Stack Buffer Overflow in MariaDB CONNECT storage engine when reading DOUBLE columns from TABLE_TYPE=DOS tables",
@@ -248301,6 +248339,25 @@
     "votes": 0
   },
   {
+    "id": 4139495,
+    "url": "https://hackerone.com/reports/4139495",
+    "title": "Second-factor bypass: a Basic-auth login name with a trailing NUL byte skips the 2FA gate (WebDAV and OCS)",
+    "visibility": "no-content",
+    "program": "Nextcloud",
+    "program_handle": "nextcloud",
+    "reporter": "dexx-tech",
+    "severity": "medium",
+    "cvss": 6.8,
+    "weakness": "Improper Authentication - Generic",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-10-23",
+    "disclosed_at": "2026-12-21T11:18:29.782Z",
+    "votes": 6
+  },
+  {
     "id": 4145445,
     "url": "https://hackerone.com/reports/4145445",
     "title": "Unauthenticated disclosure of trashed/draft post content via o2 read API suppress_filters bypass on make.wordpress.org",
@@ -249609,5 +249666,24 @@
     "reported_at": "2026-12-18",
     "disclosed_at": "2026-12-18T13:19:18.867Z",
     "votes": 0
+  },
+  {
+    "id": 4336400,
+    "url": "https://hackerone.com/reports/4336400",
+    "title": "CONNECT tunnel reused across different custom `Proxy-Authorization` headers",
+    "visibility": "full",
+    "program": "curl",
+    "program_handle": "curl",
+    "reporter": "gube-dev",
+    "severity": "medium",
+    "cvss": null,
+    "weakness": null,
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "informative",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-12-21",
+    "disclosed_at": "2026-12-21T14:23:07.710Z",
+    "votes": 2
   }
 ]

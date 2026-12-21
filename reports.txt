@@ -10683,6 +10683,7 @@ https://hackerone.com/reports/2144868 | CVE-2023-40611: Apache Airflow Dag Runs 
 https://hackerone.com/reports/2144870 | **"CSRF Vulnerability in ███████ Website Allows Attackers to Change User Profile Picture at ███████"**
 https://hackerone.com/reports/2145862 | fs.lstat bypasses permission model
 https://hackerone.com/reports/2146691 | [curl] CVE-2023-38039: HTTP header allocation DOS
+https://hackerone.com/reports/2146801 | Improper authentication via shared cryptographic signing key between password reset and login
 https://hackerone.com/reports/2147132 | Security bug https://bugzilla.mozilla.org/oauth/authorize - CRLF Header injection via "redirect_uri" parameter
 https://hackerone.com/reports/2148242 | CVE-2023-38546: cookie injection with none file
 https://hackerone.com/reports/2149124 | PATCH method manipulation allowing the users to escalate their functionalities and edit (upgrade/downgrade) API Keys settings which is not allowed
@@ -12430,6 +12431,7 @@ https://hackerone.com/reports/3908943 | DROP PACKAGE leaves PACKAGE BODY grant i
 https://hackerone.com/reports/3909099 | MCP `topic_view` Mode Allows Forum-Scoped Moderators to Read Topics and Posts in Unauthorized Restricted Forums
 https://hackerone.com/reports/3909248 | MariaDB: heap buffer overflow in ha_tina::chain_append() lets a low-privileged user crash the server via CSV row deletion
 https://hackerone.com/reports/3909372 | Unauthorized vertical privilege escalation vulnerability found on ibm.com endpoint
+https://hackerone.com/reports/3909875 | API Key Masking
 https://hackerone.com/reports/3910393 | Stack Buffer Overflow in MariaDB CONNECT storage engine when reading DOUBLE columns from TABLE_TYPE=DOS tables
 https://hackerone.com/reports/3911605 | SMTP CRLF injection in custom SMTP recipient operand allows additional SMTP commands after authentication
 https://hackerone.com/reports/3911968 | Heap use-after-free (write) in mev_forget_socket() via reentrant curl_easy_pause() — incomplete fix for CVE-2026-9080
@@ -12698,6 +12700,7 @@ https://hackerone.com/reports/4135291 | Heap-use-after-free in libcurl's multi e
 https://hackerone.com/reports/4135826 | --cert-status with OpenSSL accepts a stapled OCSP response of any age when it lacks nextUpdate (revoked certificate keeps passing)
 https://hackerone.com/reports/4136767 | CVE-2026-115529: Schannel TLS auto client session resumption
 https://hackerone.com/reports/4137523 | CURL_NETRC_REQUIRED sends the URL password when the .netrc file has no matching entry
+https://hackerone.com/reports/4139495 | Second-factor bypass: a Basic-auth login name with a trailing NUL byte skips the 2FA gate (WebDAV and OCS)
 https://hackerone.com/reports/4145445 | Unauthenticated disclosure of trashed/draft post content via o2 read API suppress_filters bypass on make.wordpress.org
 https://hackerone.com/reports/4145567 | Project backup revision option injection enables remote code execution as the Weblate service user
 https://hackerone.com/reports/4147581 | Incomplete IDN hostname check on the transfer path can lead to credential disclosure to an unintended host
@@ -12764,3 +12767,4 @@ https://hackerone.com/reports/4266784 | Stored one-click XSS via Mermaid/jquery-
 https://hackerone.com/reports/4275437 | Cross-agency entity moves through automatic account switching
 https://hackerone.com/reports/4322580 | Managers without the delete items permission can delete trackers
 https://hackerone.com/reports/4324512 | Unsigned click logging allows click forgery in delivery
+https://hackerone.com/reports/4336400 | CONNECT tunnel reused across different custom `Proxy-Authorization` headers

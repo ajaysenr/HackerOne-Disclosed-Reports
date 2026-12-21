@@ -1,4 +1,4 @@
-# High/Critical Severity — No Bounty Paid (2492 total)
+# High/Critical Severity — No Bounty Paid (2493 total)
 
 High or Critical severity reports that received no bounty. Useful for understanding out-of-scope rulings, informative closures, and program policy gaps.
 
@@ -667,6 +667,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [418308](../reports/418308.md) | [CRITICAL] Remote code execution on http://axa.dxi.eu | [8x8](../by-program/8x8-bounty.md) | Critical | Resolved | 8 |
 | [1581059](../reports/1581059.md) | Regex account takeover | [Rocket.Chat](../by-program/rocket_chat.md) | Critical — CVSS 9.9 | Resolved | 8 |
 | [3418616](../reports/3418616.md) | SMTP CRLF Injection in curl/libcurl via MAIL FROM/RCPT TO paramet | [curl](../by-program/curl.md) | Critical | Not Applicable | 8 |
+| [2146801](../reports/2146801.md) | Improper authentication via shared cryptographic signing key betw | [Basecamp](../by-program/basecamp.md) | Critical | Resolved | 8 |
 | [346516](../reports/346516.md) | Remote code executio in  NPM package getcookies | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | Critical — CVSS 10.0 | Resolved | 8 |
 | [894604](../reports/894604.md) | [H1-2006 2020] CTF write-up | [h1-ctf](../by-program/h1-ctf.md) | Critical | Resolved | 8 |
 | [228825](../reports/228825.md) | (Authenticated) RCE by bypassing of the .htaccess blacklist | [Nextcloud](../by-program/nextcloud.md) | Critical — CVSS 9.0 | Resolved | 7 |
