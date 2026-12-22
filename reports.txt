@@ -12712,6 +12712,7 @@ https://hackerone.com/reports/4150898 | zlib: a pending `params()` plus `destroy
 https://hackerone.com/reports/4151790 | Public board pages are served Cache-Control: public with no Vary: Cookie, so a   signed-in visitor's response is cached at the edge and returned to ev
 https://hackerone.com/reports/4152553 | Unauthenticated Disclosure of Private, Draft, and Password-Protected Post Content via Core Read-Permission Bypass in SCF Reference Fields
 https://hackerone.com/reports/4152726 | Blind SQL Injection — IBM Training Course Search API
+https://hackerone.com/reports/4157556 | Blocked user can still create components in the project they were blocked from (POST /create/component/)
 https://hackerone.com/reports/4161226 | Permission Model Bypass in recursive fs.watch Leaks Names of Denied Descendants
 https://hackerone.com/reports/4162522 | Restricted Component Repository Configuration Disclosed Through Linked Component API
 https://hackerone.com/reports/4162843 | Inconsistent Authorization Allows Glossary Terminology Flag Updates Without `"glossary.edit"`

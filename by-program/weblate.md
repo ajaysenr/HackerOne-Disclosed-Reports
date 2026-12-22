@@ -1,4 +1,4 @@
-# Weblate — Disclosed Reports (170 total)
+# Weblate — Disclosed Reports (171 total)
 
 Sorted by bounty amount, then severity, then votes. Reports with no bounty shown at the bottom.
 
@@ -103,74 +103,75 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 97 | [229584](../reports/229584.md) | Captcha bypass at registration | Low | — | 3 | [proabiral](https://hackerone.com/proabiral) | 2017-06-28 |
 | 98 | [223618](../reports/223618.md) | Null Password - Setting a new password doesn't check for emp | Low | — | 3 | [footstep](https://hackerone.com/footstep) | 2017-05-18 |
 | 99 | [223396](../reports/223396.md) | hosted.weblate.org: X-XSS-Protection not enabled | Low | — | 2 | [amsda](https://hackerone.com/amsda) | 2017-05-17 |
-| 100 | [223723](../reports/223723.md) | weblate.org: X-XSS-Protection not enabled | Low | — | 2 | [amsda](https://hackerone.com/amsda) | 2017-05-17 |
-| 101 | [223557](../reports/223557.md) | Abuse of Api that causes spamming users and possible DOS due | Low — CVSS 3.5 | — | 2 | [khalidamin](https://hackerone.com/khalidamin) | 2017-05-17 |
-| 102 | [223362](../reports/223362.md) | Improper Password Reset Policy on https://hosted.weblate.org | Low | — | 2 | [mrnull1337](https://hackerone.com/mrnull1337) | 2017-05-17 |
-| 103 | [223653](../reports/223653.md) | demo.weblate.org is vulnerable to SWEET32 Vulnerability | Low | — | 2 | [d0rkerdevil](https://hackerone.com/d0rkerdevil) | 2017-05-17 |
-| 104 | [223931](../reports/223931.md) | Specify maximal length in new comment | Low | — | 2 | [amsda](https://hackerone.com/amsda) | 2017-05-17 |
-| 105 | [4117330](../reports/4117330.md) | Anonymous Translation Suggestion IP Address Exposure Through | Low | — | 1 | [4upasta](https://hackerone.com/4upasta) | 2026-11-15 |
-| 106 | [2370002](../reports/2370002.md) | Information Disclosure | Low — CVSS 3.7 | — | 0 | [aydinyunus](https://hackerone.com/aydinyunus) | 2024-02-12 |
-| 107 | [3179850](../reports/3179850.md) | exposure of personal IP address via email. | None | — | 61 | [micael1](https://hackerone.com/micael1) | 2025-07-16 |
-| 108 | [3518571](../reports/3518571.md) | Argument Injection in /manage/ssh/ via host parameter leads  | None | — | 31 | [alexb_616](https://hackerone.com/alexb_616) | 2026-04-26 |
-| 109 | [1971589](../reports/1971589.md) | CSRF with logout action | None | — | 29 | [mbi3s](https://hackerone.com/mbi3s) | 2023-06-16 |
-| 110 | [236398](../reports/236398.md) | no captcha for register user and weak question attacker can  | None | — | 29 | [fr0nk](https://hackerone.com/fr0nk) | 2019-10-26 |
-| 111 | [942146](../reports/942146.md) | Open Github Repo Leaking WEBLATE SECRET KEY | None | — | 22 | [nafisaqil](https://hackerone.com/nafisaqil) | 2020-07-26 |
-| 112 | [400826](../reports/400826.md) | Broken Authentication – Session Token bug | None | — | 18 | [code_monkey](https://hackerone.com/code_monkey) | 2018-09-26 |
-| 113 | [253926](../reports/253926.md) | DKIM records not present, Email Hijacking is possible..... | None | — | 12 | [kaamakya](https://hackerone.com/kaamakya) | 2017-09-16 |
-| 114 | [1723445](../reports/1723445.md) | No rate limiting for Remove Account lead to huge Mass mailin | None | — | 12 | [tanvir_0x](https://hackerone.com/tanvir_0x) | 2022-11-20 |
-| 115 | [1971610](../reports/1971610.md) | Logging in without knowing credentials after logged out acti | None | — | 10 | [mbi3s](https://hackerone.com/mbi3s) | 2023-06-16 |
-| 116 | [225901](../reports/225901.md) | Missing filteration of meta characters in full name field on | None | — | 9 | [sumit7](https://hackerone.com/sumit7) | 2017-05-22 |
-| 117 | [243594](../reports/243594.md) | Reset password more than once with a reset link | None | — | 8 | [footstep](https://hackerone.com/footstep) | 2017-08-21 |
-| 118 | [245304](../reports/245304.md) | Running 2 accounts with a single email #3 | None | — | 8 | [footstep](https://hackerone.com/footstep) | 2018-08-27 |
-| 119 | [245450](../reports/245450.md) | Reset password more than once with a reset link #2 | None | — | 8 | [footstep](https://hackerone.com/footstep) | 2017-10-07 |
-| 120 | [1238749](../reports/1238749.md) | No rate Limit on Add new Translation Project  | None | — | 8 | [deathpoolxrs](https://hackerone.com/deathpoolxrs) | 2021-06-21 |
-| 121 | [257376](../reports/257376.md) | Missing Restriction On String Size | None | — | 8 | [alyanwarr](https://hackerone.com/alyanwarr) | 2017-09-16 |
-| 122 | [224072](../reports/224072.md) | Running 2 accounts with a single email | None | — | 7 | [footstep](https://hackerone.com/footstep) | 2017-05-18 |
-| 123 | [244287](../reports/244287.md) | Password token validation in Weblate Bypass #2 | None | — | 7 | [footstep](https://hackerone.com/footstep) | 2017-08-21 |
-| 124 | [230648](../reports/230648.md) | Weblate |Security Misconfiguration| Method Enumeration Possi | None | — | 7 | [sadhu16](https://hackerone.com/sadhu16) | 2017-07-02 |
-| 125 | [241608](../reports/241608.md) | Running 2 accounts with a single email [Part 2] | None | — | 7 | [footstep](https://hackerone.com/footstep) | 2017-10-07 |
-| 126 | [400781](../reports/400781.md) | Browser Self XSS Protection not implemented | None | — | 7 | [hallaleen](https://hackerone.com/hallaleen) | 2018-09-26 |
-| 127 | [229541](../reports/229541.md) | Captcha Bypass at Email Reset can lead to Spamming users. | None | — | 7 | [peeper35](https://hackerone.com/peeper35) | 2017-06-02 |
-| 128 | [926093](../reports/926093.md) | Secret_key in GitHub | None | — | 6 | [fr0gz0x](https://hackerone.com/fr0gz0x) | 2020-07-18 |
-| 129 | [229417](../reports/229417.md) | Design Flaw in session management of password reset  | None | — | 6 | [asaxena2190](https://hackerone.com/asaxena2190) | 2017-06-02 |
-| 130 | [241598](../reports/241598.md) | Full Name Overwrite on Third party login | None | — | 6 | [footstep](https://hackerone.com/footstep) | 2017-08-21 |
-| 131 | [264934](../reports/264934.md) |  Application allowing old password to be set as new password | None | — | 6 | [sadhu16](https://hackerone.com/sadhu16) | 2017-10-05 |
-| 132 | [241623](../reports/241623.md) | Persistence of Third Party Association. | None | — | 6 | [footstep](https://hackerone.com/footstep) | 2017-08-21 |
-| 133 | [243635](../reports/243635.md) | Improper validation of unicode characters #3 | None | — | 6 | [footstep](https://hackerone.com/footstep) | 2017-08-21 |
-| 134 | [223435](../reports/223435.md) | Open SMTP port can let anyone send email from mail.chihar.co | None | — | 6 | [str33](https://hackerone.com/str33) | 2017-05-20 |
-| 135 | [230194](../reports/230194.md) | Option method enabled | None | — | 5 | [hurthearts](https://hackerone.com/hurthearts) | 2017-05-21 |
-| 136 | [241596](../reports/241596.md) | Improper validation of unicode characters still not fixed | None | — | 5 | [footstep](https://hackerone.com/footstep) | 2017-08-21 |
-| 137 | [223846](../reports/223846.md) | Access to completion page without performing any action | None | — | 5 | [footstep](https://hackerone.com/footstep) | 2017-05-18 |
-| 138 | [243842](../reports/243842.md) | Password token validation in Weblate Bypass | None | — | 5 | [footstep](https://hackerone.com/footstep) | 2017-08-21 |
-| 139 | [243611](../reports/243611.md) | Improper validation of unicode characters still not fixed #2 | None | — | 5 | [footstep](https://hackerone.com/footstep) | 2017-08-21 |
-| 140 | [243619](../reports/243619.md) | No Rate Limitation on Regenerate Api Key | None | — | 5 | [footstep](https://hackerone.com/footstep) | 2017-08-21 |
-| 141 | [229735](../reports/229735.md) | Self-XSS can be achieved in the editor link using filter byp | None | — | 5 | [sp1d3rs](https://hackerone.com/sp1d3rs) | 2017-06-02 |
-| 142 | [265987](../reports/265987.md) | Add another email address without verification | None | — | 5 | [tungpun](https://hackerone.com/tungpun) | 2017-10-05 |
-| 143 | [242171](../reports/242171.md) | Improper validation of unicode characters | None | — | 5 | [asaxena2190](https://hackerone.com/asaxena2190) | 2017-08-19 |
-| 144 | [238117](../reports/238117.md) | Open redirect while disconnecting Email | None | — | 5 | [atruba](https://hackerone.com/atruba) | 2017-06-08 |
-| 145 | [403891](../reports/403891.md) | Tab nabbing via window.opener | None | — | 5 | [logan47](https://hackerone.com/logan47) | 2018-09-01 |
-| 146 | [243609](../reports/243609.md) | The username of an account can be .. | None | — | 5 | [blake12356](https://hackerone.com/blake12356) | 2017-07-27 |
-| 147 | [296632](../reports/296632.md) | Audit log validation | None | — | 4 | [mur90210](https://hackerone.com/mur90210) | 2018-08-28 |
-| 148 | [243664](../reports/243664.md) | Error Message When Changing Username | None | — | 4 | [blake12356](https://hackerone.com/blake12356) | 2017-08-17 |
-| 149 | [230633](../reports/230633.md) | Weblate- Banner Grabbing-Ngnix Server version | None | — | 4 | [sadhu16](https://hackerone.com/sadhu16) | 2017-06-05 |
-| 150 | [229483](../reports/229483.md) | Improper validation of unicode characters | None | — | 4 | [rammarj](https://hackerone.com/rammarj) | 2017-06-19 |
-| 151 | [275303](../reports/275303.md) |  Account Restore / Reactivating an old email via old reset l | None | — | 4 | [footstep](https://hackerone.com/footstep) | 2018-08-27 |
-| 152 | [278718](../reports/278718.md) | Improper validation of unicode characters  | None | — | 4 | [code_monkey](https://hackerone.com/code_monkey) | 2017-11-17 |
-| 153 | [242945](../reports/242945.md) | No filteration of null characters in name field | None | — | 4 | [blake12356](https://hackerone.com/blake12356) | 2017-07-27 |
-| 154 | [243616](../reports/243616.md) | Previous password could set as new password | None | — | 4 | [footstep](https://hackerone.com/footstep) | 2017-08-21 |
-| 155 | [223542](../reports/223542.md) | Abuse of Api that causes spamming users and possible DOS due | None | — | 4 | [khalidamin](https://hackerone.com/khalidamin) | 2017-05-17 |
-| 156 | [229909](../reports/229909.md) | No notificatoin sent on email after account deletion. | None | — | 4 | [mansoor_gilal](https://hackerone.com/mansoor_gilal) | 2017-06-02 |
-| 157 | [1454552](../reports/1454552.md) | hosted.weblate.org display of unfiltered results | None | — | 3 | [joshmcman08](https://hackerone.com/joshmcman08) | 2022-01-21 |
-| 158 | [225722](../reports/225722.md) | 7BO: Binary Option Robot URL should be HTTPS | None | — | 3 | [bf7e43565d8cf54de3bc5a7](https://hackerone.com/bf7e43565d8cf54de3bc5a7) | 2017-06-16 |
-| 159 | [224006](../reports/224006.md) | HttpOnly Flag not set  | None | — | 3 | [secachhunew](https://hackerone.com/secachhunew) | 2017-05-18 |
-| 160 | [279945](../reports/279945.md) | Improper validation of unicode characters#2 | None | — | 3 | [code_monkey](https://hackerone.com/code_monkey) | 2020-07-26 |
-| 161 | [223384](../reports/223384.md) | Directory Listing  | None | — | 3 | [red_horse](https://hackerone.com/red_horse) | 2017-06-16 |
-| 162 | [229987](../reports/229987.md) | Password token validation in https://demo.weblate.org/ | None | — | 3 | [brdoors3](https://hackerone.com/brdoors3) | 2017-06-27 |
-| 163 | [224186](../reports/224186.md) | Email spoofing at weblate.org | None | — | 3 | [pyrk2142](https://hackerone.com/pyrk2142) | 2017-06-16 |
-| 164 | [225555](../reports/225555.md) | ClickJacking on Debug | None | — | 2 | [bf7e43565d8cf54de3bc5a7](https://hackerone.com/bf7e43565d8cf54de3bc5a7) | 2017-06-16 |
-| 165 | [225769](../reports/225769.md) | Facebook share URL should be HTTPS | None | — | 2 | [bf7e43565d8cf54de3bc5a7](https://hackerone.com/bf7e43565d8cf54de3bc5a7) | 2017-06-16 |
-| 166 | [224015](../reports/224015.md) | Specify maximal length in translation | None | — | 2 | [amsda](https://hackerone.com/amsda) | 2017-05-17 |
-| 167 | [225540](../reports/225540.md) | Incorrect HTTPS Certificate | None | — | 2 | [numbshiva](https://hackerone.com/numbshiva) | 2017-06-16 |
-| 168 | [228471](../reports/228471.md) | DNSSEC Zone Walk using NSEC Records | None | — | 1 | [pk21](https://hackerone.com/pk21) | 2018-01-30 |
-| 169 | [257384](../reports/257384.md) | No rate limit or captcha to identify humans | None | — | 1 | [alyanwarr](https://hackerone.com/alyanwarr) | 2017-09-15 |
-| 170 | [231062](../reports/231062.md) | CSP "script-src" includes "unsafe-inline" in weblate.org and | None | — | 1 | [mrnull1337](https://hackerone.com/mrnull1337) | 2017-05-23 |
+| 100 | [4157556](../reports/4157556.md) | Blocked user can still create components in the project they | Low — CVSS 2.7 | — | 2 | [notmydaytoday](https://hackerone.com/notmydaytoday) | 2026-12-22 |
+| 101 | [223723](../reports/223723.md) | weblate.org: X-XSS-Protection not enabled | Low | — | 2 | [amsda](https://hackerone.com/amsda) | 2017-05-17 |
+| 102 | [223557](../reports/223557.md) | Abuse of Api that causes spamming users and possible DOS due | Low — CVSS 3.5 | — | 2 | [khalidamin](https://hackerone.com/khalidamin) | 2017-05-17 |
+| 103 | [223362](../reports/223362.md) | Improper Password Reset Policy on https://hosted.weblate.org | Low | — | 2 | [mrnull1337](https://hackerone.com/mrnull1337) | 2017-05-17 |
+| 104 | [223653](../reports/223653.md) | demo.weblate.org is vulnerable to SWEET32 Vulnerability | Low | — | 2 | [d0rkerdevil](https://hackerone.com/d0rkerdevil) | 2017-05-17 |
+| 105 | [223931](../reports/223931.md) | Specify maximal length in new comment | Low | — | 2 | [amsda](https://hackerone.com/amsda) | 2017-05-17 |
+| 106 | [4117330](../reports/4117330.md) | Anonymous Translation Suggestion IP Address Exposure Through | Low | — | 1 | [4upasta](https://hackerone.com/4upasta) | 2026-11-15 |
+| 107 | [2370002](../reports/2370002.md) | Information Disclosure | Low — CVSS 3.7 | — | 0 | [aydinyunus](https://hackerone.com/aydinyunus) | 2024-02-12 |
+| 108 | [3179850](../reports/3179850.md) | exposure of personal IP address via email. | None | — | 61 | [micael1](https://hackerone.com/micael1) | 2025-07-16 |
+| 109 | [3518571](../reports/3518571.md) | Argument Injection in /manage/ssh/ via host parameter leads  | None | — | 31 | [alexb_616](https://hackerone.com/alexb_616) | 2026-04-26 |
+| 110 | [1971589](../reports/1971589.md) | CSRF with logout action | None | — | 29 | [mbi3s](https://hackerone.com/mbi3s) | 2023-06-16 |
+| 111 | [236398](../reports/236398.md) | no captcha for register user and weak question attacker can  | None | — | 29 | [fr0nk](https://hackerone.com/fr0nk) | 2019-10-26 |
+| 112 | [942146](../reports/942146.md) | Open Github Repo Leaking WEBLATE SECRET KEY | None | — | 22 | [nafisaqil](https://hackerone.com/nafisaqil) | 2020-07-26 |
+| 113 | [400826](../reports/400826.md) | Broken Authentication – Session Token bug | None | — | 18 | [code_monkey](https://hackerone.com/code_monkey) | 2018-09-26 |
+| 114 | [253926](../reports/253926.md) | DKIM records not present, Email Hijacking is possible..... | None | — | 12 | [kaamakya](https://hackerone.com/kaamakya) | 2017-09-16 |
+| 115 | [1723445](../reports/1723445.md) | No rate limiting for Remove Account lead to huge Mass mailin | None | — | 12 | [tanvir_0x](https://hackerone.com/tanvir_0x) | 2022-11-20 |
+| 116 | [1971610](../reports/1971610.md) | Logging in without knowing credentials after logged out acti | None | — | 10 | [mbi3s](https://hackerone.com/mbi3s) | 2023-06-16 |
+| 117 | [225901](../reports/225901.md) | Missing filteration of meta characters in full name field on | None | — | 9 | [sumit7](https://hackerone.com/sumit7) | 2017-05-22 |
+| 118 | [243594](../reports/243594.md) | Reset password more than once with a reset link | None | — | 8 | [footstep](https://hackerone.com/footstep) | 2017-08-21 |
+| 119 | [245304](../reports/245304.md) | Running 2 accounts with a single email #3 | None | — | 8 | [footstep](https://hackerone.com/footstep) | 2018-08-27 |
+| 120 | [245450](../reports/245450.md) | Reset password more than once with a reset link #2 | None | — | 8 | [footstep](https://hackerone.com/footstep) | 2017-10-07 |
+| 121 | [1238749](../reports/1238749.md) | No rate Limit on Add new Translation Project  | None | — | 8 | [deathpoolxrs](https://hackerone.com/deathpoolxrs) | 2021-06-21 |
+| 122 | [257376](../reports/257376.md) | Missing Restriction On String Size | None | — | 8 | [alyanwarr](https://hackerone.com/alyanwarr) | 2017-09-16 |
+| 123 | [224072](../reports/224072.md) | Running 2 accounts with a single email | None | — | 7 | [footstep](https://hackerone.com/footstep) | 2017-05-18 |
+| 124 | [244287](../reports/244287.md) | Password token validation in Weblate Bypass #2 | None | — | 7 | [footstep](https://hackerone.com/footstep) | 2017-08-21 |
+| 125 | [230648](../reports/230648.md) | Weblate |Security Misconfiguration| Method Enumeration Possi | None | — | 7 | [sadhu16](https://hackerone.com/sadhu16) | 2017-07-02 |
+| 126 | [241608](../reports/241608.md) | Running 2 accounts with a single email [Part 2] | None | — | 7 | [footstep](https://hackerone.com/footstep) | 2017-10-07 |
+| 127 | [400781](../reports/400781.md) | Browser Self XSS Protection not implemented | None | — | 7 | [hallaleen](https://hackerone.com/hallaleen) | 2018-09-26 |
+| 128 | [229541](../reports/229541.md) | Captcha Bypass at Email Reset can lead to Spamming users. | None | — | 7 | [peeper35](https://hackerone.com/peeper35) | 2017-06-02 |
+| 129 | [926093](../reports/926093.md) | Secret_key in GitHub | None | — | 6 | [fr0gz0x](https://hackerone.com/fr0gz0x) | 2020-07-18 |
+| 130 | [229417](../reports/229417.md) | Design Flaw in session management of password reset  | None | — | 6 | [asaxena2190](https://hackerone.com/asaxena2190) | 2017-06-02 |
+| 131 | [241598](../reports/241598.md) | Full Name Overwrite on Third party login | None | — | 6 | [footstep](https://hackerone.com/footstep) | 2017-08-21 |
+| 132 | [264934](../reports/264934.md) |  Application allowing old password to be set as new password | None | — | 6 | [sadhu16](https://hackerone.com/sadhu16) | 2017-10-05 |
+| 133 | [241623](../reports/241623.md) | Persistence of Third Party Association. | None | — | 6 | [footstep](https://hackerone.com/footstep) | 2017-08-21 |
+| 134 | [243635](../reports/243635.md) | Improper validation of unicode characters #3 | None | — | 6 | [footstep](https://hackerone.com/footstep) | 2017-08-21 |
+| 135 | [223435](../reports/223435.md) | Open SMTP port can let anyone send email from mail.chihar.co | None | — | 6 | [str33](https://hackerone.com/str33) | 2017-05-20 |
+| 136 | [230194](../reports/230194.md) | Option method enabled | None | — | 5 | [hurthearts](https://hackerone.com/hurthearts) | 2017-05-21 |
+| 137 | [241596](../reports/241596.md) | Improper validation of unicode characters still not fixed | None | — | 5 | [footstep](https://hackerone.com/footstep) | 2017-08-21 |
+| 138 | [223846](../reports/223846.md) | Access to completion page without performing any action | None | — | 5 | [footstep](https://hackerone.com/footstep) | 2017-05-18 |
+| 139 | [243842](../reports/243842.md) | Password token validation in Weblate Bypass | None | — | 5 | [footstep](https://hackerone.com/footstep) | 2017-08-21 |
+| 140 | [243611](../reports/243611.md) | Improper validation of unicode characters still not fixed #2 | None | — | 5 | [footstep](https://hackerone.com/footstep) | 2017-08-21 |
+| 141 | [243619](../reports/243619.md) | No Rate Limitation on Regenerate Api Key | None | — | 5 | [footstep](https://hackerone.com/footstep) | 2017-08-21 |
+| 142 | [229735](../reports/229735.md) | Self-XSS can be achieved in the editor link using filter byp | None | — | 5 | [sp1d3rs](https://hackerone.com/sp1d3rs) | 2017-06-02 |
+| 143 | [265987](../reports/265987.md) | Add another email address without verification | None | — | 5 | [tungpun](https://hackerone.com/tungpun) | 2017-10-05 |
+| 144 | [242171](../reports/242171.md) | Improper validation of unicode characters | None | — | 5 | [asaxena2190](https://hackerone.com/asaxena2190) | 2017-08-19 |
+| 145 | [238117](../reports/238117.md) | Open redirect while disconnecting Email | None | — | 5 | [atruba](https://hackerone.com/atruba) | 2017-06-08 |
+| 146 | [403891](../reports/403891.md) | Tab nabbing via window.opener | None | — | 5 | [logan47](https://hackerone.com/logan47) | 2018-09-01 |
+| 147 | [243609](../reports/243609.md) | The username of an account can be .. | None | — | 5 | [blake12356](https://hackerone.com/blake12356) | 2017-07-27 |
+| 148 | [296632](../reports/296632.md) | Audit log validation | None | — | 4 | [mur90210](https://hackerone.com/mur90210) | 2018-08-28 |
+| 149 | [243664](../reports/243664.md) | Error Message When Changing Username | None | — | 4 | [blake12356](https://hackerone.com/blake12356) | 2017-08-17 |
+| 150 | [230633](../reports/230633.md) | Weblate- Banner Grabbing-Ngnix Server version | None | — | 4 | [sadhu16](https://hackerone.com/sadhu16) | 2017-06-05 |
+| 151 | [229483](../reports/229483.md) | Improper validation of unicode characters | None | — | 4 | [rammarj](https://hackerone.com/rammarj) | 2017-06-19 |
+| 152 | [275303](../reports/275303.md) |  Account Restore / Reactivating an old email via old reset l | None | — | 4 | [footstep](https://hackerone.com/footstep) | 2018-08-27 |
+| 153 | [278718](../reports/278718.md) | Improper validation of unicode characters  | None | — | 4 | [code_monkey](https://hackerone.com/code_monkey) | 2017-11-17 |
+| 154 | [242945](../reports/242945.md) | No filteration of null characters in name field | None | — | 4 | [blake12356](https://hackerone.com/blake12356) | 2017-07-27 |
+| 155 | [243616](../reports/243616.md) | Previous password could set as new password | None | — | 4 | [footstep](https://hackerone.com/footstep) | 2017-08-21 |
+| 156 | [223542](../reports/223542.md) | Abuse of Api that causes spamming users and possible DOS due | None | — | 4 | [khalidamin](https://hackerone.com/khalidamin) | 2017-05-17 |
+| 157 | [229909](../reports/229909.md) | No notificatoin sent on email after account deletion. | None | — | 4 | [mansoor_gilal](https://hackerone.com/mansoor_gilal) | 2017-06-02 |
+| 158 | [1454552](../reports/1454552.md) | hosted.weblate.org display of unfiltered results | None | — | 3 | [joshmcman08](https://hackerone.com/joshmcman08) | 2022-01-21 |
+| 159 | [225722](../reports/225722.md) | 7BO: Binary Option Robot URL should be HTTPS | None | — | 3 | [bf7e43565d8cf54de3bc5a7](https://hackerone.com/bf7e43565d8cf54de3bc5a7) | 2017-06-16 |
+| 160 | [224006](../reports/224006.md) | HttpOnly Flag not set  | None | — | 3 | [secachhunew](https://hackerone.com/secachhunew) | 2017-05-18 |
+| 161 | [279945](../reports/279945.md) | Improper validation of unicode characters#2 | None | — | 3 | [code_monkey](https://hackerone.com/code_monkey) | 2020-07-26 |
+| 162 | [223384](../reports/223384.md) | Directory Listing  | None | — | 3 | [red_horse](https://hackerone.com/red_horse) | 2017-06-16 |
+| 163 | [229987](../reports/229987.md) | Password token validation in https://demo.weblate.org/ | None | — | 3 | [brdoors3](https://hackerone.com/brdoors3) | 2017-06-27 |
+| 164 | [224186](../reports/224186.md) | Email spoofing at weblate.org | None | — | 3 | [pyrk2142](https://hackerone.com/pyrk2142) | 2017-06-16 |
+| 165 | [225555](../reports/225555.md) | ClickJacking on Debug | None | — | 2 | [bf7e43565d8cf54de3bc5a7](https://hackerone.com/bf7e43565d8cf54de3bc5a7) | 2017-06-16 |
+| 166 | [225769](../reports/225769.md) | Facebook share URL should be HTTPS | None | — | 2 | [bf7e43565d8cf54de3bc5a7](https://hackerone.com/bf7e43565d8cf54de3bc5a7) | 2017-06-16 |
+| 167 | [224015](../reports/224015.md) | Specify maximal length in translation | None | — | 2 | [amsda](https://hackerone.com/amsda) | 2017-05-17 |
+| 168 | [225540](../reports/225540.md) | Incorrect HTTPS Certificate | None | — | 2 | [numbshiva](https://hackerone.com/numbshiva) | 2017-06-16 |
+| 169 | [228471](../reports/228471.md) | DNSSEC Zone Walk using NSEC Records | None | — | 1 | [pk21](https://hackerone.com/pk21) | 2018-01-30 |
+| 170 | [257384](../reports/257384.md) | No rate limit or captcha to identify humans | None | — | 1 | [alyanwarr](https://hackerone.com/alyanwarr) | 2017-09-15 |
+| 171 | [231062](../reports/231062.md) | CSP "script-src" includes "unsafe-inline" in weblate.org and | None | — | 1 | [mrnull1337](https://hackerone.com/mrnull1337) | 2017-05-23 |

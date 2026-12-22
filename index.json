@@ -248577,6 +248577,25 @@
     "votes": 3
   },
   {
+    "id": 4157556,
+    "url": "https://hackerone.com/reports/4157556",
+    "title": "Blocked user can still create components in the project they were blocked from (POST /create/component/)",
+    "visibility": "full",
+    "program": "Weblate",
+    "program_handle": "weblate",
+    "reporter": "notmydaytoday",
+    "severity": "low",
+    "cvss": 2.7,
+    "weakness": "Improper Access Control - Generic",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-10-29",
+    "disclosed_at": "2026-12-22T13:34:36.228Z",
+    "votes": 2
+  },
+  {
     "id": 4161226,
     "url": "https://hackerone.com/reports/4161226",
     "title": "Permission Model Bypass in recursive fs.watch Leaks Names of Denied Descendants",
