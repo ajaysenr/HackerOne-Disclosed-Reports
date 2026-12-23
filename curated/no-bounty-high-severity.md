@@ -1,4 +1,4 @@
-# High/Critical Severity — No Bounty Paid (2493 total)
+# High/Critical Severity — No Bounty Paid (2494 total)
 
 High or Critical severity reports that received no bounty. Useful for understanding out-of-scope rulings, informative closures, and program policy gaps.
 
@@ -785,6 +785,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [3712343](../reports/3712343.md) | MQTT CONNACK Packet Type Bypass leads to RCE via Malicious Broker | [curl](../by-program/curl.md) | Critical | Informative | 4 |
 | [888331](../reports/888331.md) | [H1-2006 2020]  ^FLAG^736c635d8842751b8aafa556154eb9f3$FLAG$ | [h1-ctf](../by-program/h1-ctf.md) | Critical | Resolved | 4 |
 | [1141623](../reports/1141623.md) | Unexpected input validation of octal literals in nodejs v15.12.0  | [Node.js](../by-program/nodejs.md) | Critical — CVSS 10.0 | Not Applicable | 4 |
+| [4195623](../reports/4195623.md) | Secrets API derives root-key wrapping key from a public translate | [WordPress](../by-program/wordpress.md) | Critical — CVSS 9.3 | Resolved | 4 |
 | [1065493](../reports/1065493.md) | [CTF] I've DDoSed Grinch Network | [h1-ctf](../by-program/h1-ctf.md) | Critical — CVSS 10.0 | Resolved | 4 |
 | [894174](../reports/894174.md) | [H1-2006 2020] In-depth resolution of the h1-2006 CTF | [h1-ctf](../by-program/h1-ctf.md) | Critical | Resolved | 4 |
 | [335608](../reports/335608.md) | Denial of Service: nghttp2 use of uninitialized pointer | [Node.js](../by-program/nodejs.md) | Critical — CVSS 9.3 | Resolved | 4 |

@@ -249041,6 +249041,25 @@
     "votes": 3
   },
   {
+    "id": 4195623,
+    "url": "https://hackerone.com/reports/4195623",
+    "title": "Secrets API derives root-key wrapping key from a public translated phrase on localized 7.2 installs (incomplete fix of PR #15148 after commit `9d9043c",
+    "visibility": "full",
+    "program": "WordPress",
+    "program_handle": "wordpress",
+    "reporter": "eduardom",
+    "severity": "critical",
+    "cvss": 9.3,
+    "weakness": "Use of Hard-coded Cryptographic Key",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-11-12",
+    "disclosed_at": "2026-12-23T20:01:13.806Z",
+    "votes": 4
+  },
+  {
     "id": 4199917,
     "url": "https://hackerone.com/reports/4199917",
     "title": "SFTP connection reuse skips the host-key pin of a later transfer",

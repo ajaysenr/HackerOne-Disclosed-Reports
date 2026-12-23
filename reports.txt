@@ -12736,6 +12736,7 @@ https://hackerone.com/reports/4191812 | Unauthenticated arbitrary local file rea
 https://hackerone.com/reports/4191937 | IDOR: private ████████ post comments can be read and written by any authenticated user
 https://hackerone.com/reports/4193662 | Formula injection via entity names in XLS reports
 https://hackerone.com/reports/4195061 | Reflected XSS through delivery macro re-injection
+https://hackerone.com/reports/4195623 | Secrets API derives root-key wrapping key from a public translated phrase on localized 7.2 installs (incomplete fix of PR #15148 after commit `9d9043c
 https://hackerone.com/reports/4199917 | SFTP connection reuse skips the host-key pin of a later transfer
 https://hackerone.com/reports/4203838 | Unauthenticated Stored XSS via SVG Thumbnail Proxy on api.openverse.org
 https://hackerone.com/reports/4204516 | Cross-agency campaign and banner name disclosure in zone linking
