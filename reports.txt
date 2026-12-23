@@ -12050,6 +12050,7 @@ https://hackerone.com/reports/3599470 | Improper input validation in emoji field
 https://hackerone.com/reports/3601469 | Restricted RPC Policy Bypass on ZMQ JSON-RPC Allows Unauthenticated Remote Admin Actions
 https://hackerone.com/reports/3601655 | Rails::HTML::Sanitizer.allowed_uri? returns true for entity-encoded control-character-split javascript: URLs
 https://hackerone.com/reports/3603300 | SMB READ_ANDX DataOffset not validated
+https://hackerone.com/reports/3604109 | Improper Authorization in Handler for Custom URL Scheme
 https://hackerone.com/reports/3604288 | Access to Deactivated LinkedIn Company Pages via Competitor Analytics API
 https://hackerone.com/reports/3606773 | Stored XSS via SVG Upload — check_content() Blocklist Bypass & 256-Byte Scan Limit (Self-Propagating Worm)
 https://hackerone.com/reports/3608199 | DOM XSS in `fizzy.do` import filename preview enables one-click victim account takeover
@@ -12583,6 +12584,7 @@ https://hackerone.com/reports/4024268 | Out-of-bounds read in curl_formadd when 
 https://hackerone.com/reports/4025056 | HTTP/1.1 response framing violation and unsafe connection reuse when transfer decoding is disabled
 https://hackerone.com/reports/4027511 | Encoded slash traversal in the IPFS/IPNS URL rewrite escapes the configured gateway namespace
 https://hackerone.com/reports/4028616 | Memory exhaustion (DoS) via unbounded file read in `EncodingDiscovery.detect_encoding()`
+https://hackerone.com/reports/4029778 | Mail delegation: a delegate can send mail from aliases of the owner's non-delegated accounts (aliasId is never validated)
 https://hackerone.com/reports/4029867 | WordCamp Meta gpre: password-protected event RSVP list readable without password via /gpre/v1/.../rsvp-responses
 https://hackerone.com/reports/4030333 | CVE-2026-92392: HTTP/2 upload Use-After-Free
 https://hackerone.com/reports/4032763 | Unauthenticated exposure of GatherPress online meeting URL via registered REST post meta (gatherpress_online_event_link)
@@ -12677,6 +12679,7 @@ https://hackerone.com/reports/4124549 | CURLOPT_PROXYHEADER is not part of the H
 https://hackerone.com/reports/4124583 | SSH (SCP/SFTP) host-key verification is skipped on connection reuse — a pinned/known_hosts transfer silently reuses a previously-unverified connection
 https://hackerone.com/reports/4124722 | WebSocket send queue use-after-free during nested curl_ws_send()
 https://hackerone.com/reports/4124849 | CVE-2026-111951: curl -OJ truncate without filename
+https://hackerone.com/reports/4124927 | Nextcloud DAV pagination token replays cached resource properties across authenticated users
 https://hackerone.com/reports/4125043 | netrc credentials leaked to a cross-host redirect target on the Basic auth path (not covered by redirect credential protections)
 https://hackerone.com/reports/4125065 | curl EXPIRE_SHUTDOWN timer never armed for silent servers: connection-shutdown timeout bypass in cshutdn (event-driven mode)
 https://hackerone.com/reports/4125257 | Symlink-following truncation of arbitrary files in `Curl_fopen()` when saving cookie jars, HSTS, or alt-svc caches

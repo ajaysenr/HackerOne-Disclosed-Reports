@@ -235412,6 +235412,25 @@
     "votes": 30
   },
   {
+    "id": 3604109,
+    "url": "https://hackerone.com/reports/3604109",
+    "title": "Improper Authorization in Handler for Custom URL Scheme",
+    "visibility": "no-content",
+    "program": "Nextcloud",
+    "program_handle": "nextcloud",
+    "reporter": "alitoni224",
+    "severity": "medium",
+    "cvss": 5.2,
+    "weakness": "Open Redirect",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "GOOGLE_PLAY_APP_ID",
+    "reported_at": "2026-03-14",
+    "disclosed_at": "2026-12-23T18:06:00.871Z",
+    "votes": 1
+  },
+  {
     "id": 3604288,
     "url": "https://hackerone.com/reports/3604288",
     "title": "Access to Deactivated LinkedIn Company Pages via Competitor Analytics API",
@@ -245973,6 +245992,25 @@
     "votes": 5
   },
   {
+    "id": 4029778,
+    "url": "https://hackerone.com/reports/4029778",
+    "title": "Mail delegation: a delegate can send mail from aliases of the owner's non-delegated accounts (aliasId is never validated)",
+    "visibility": "no-content",
+    "program": "Nextcloud",
+    "program_handle": "nextcloud",
+    "reporter": "jakubk",
+    "severity": "medium",
+    "cvss": 6.5,
+    "weakness": "Improper Access Control - Generic",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-09-14",
+    "disclosed_at": "2026-12-23T18:05:46.130Z",
+    "votes": 1
+  },
+  {
     "id": 4029867,
     "url": "https://hackerone.com/reports/4029867",
     "title": "WordCamp Meta gpre: password-protected event RSVP list readable without password via /gpre/v1/.../rsvp-responses",
@@ -247868,6 +247906,25 @@
     "reported_at": "2026-10-18",
     "disclosed_at": "2026-10-26T07:22:02.063Z",
     "votes": 1
+  },
+  {
+    "id": 4124927,
+    "url": "https://hackerone.com/reports/4124927",
+    "title": "Nextcloud DAV pagination token replays cached resource properties across authenticated users",
+    "visibility": "no-content",
+    "program": "Nextcloud",
+    "program_handle": "nextcloud",
+    "reporter": "dogeshark",
+    "severity": "medium",
+    "cvss": 6.5,
+    "weakness": "Business Logic Errors",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-10-18",
+    "disclosed_at": "2026-12-23T18:05:05.453Z",
+    "votes": 0
   },
   {
     "id": 4125043,

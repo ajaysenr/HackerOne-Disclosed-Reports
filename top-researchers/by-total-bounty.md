@@ -1369,7 +1369,7 @@
 | 1365 | [akku_hunter](https://hackerone.com/akku_hunter) | 1 | $0 | 10 |
 | 1366 | [anandpingsafe](https://hackerone.com/anandpingsafe) | 21 | $0 | 1217 |
 | 1367 | [fransrosen](https://hackerone.com/fransrosen) | 27 | $0 | 3956 |
-| 1368 | [jakubk](https://hackerone.com/jakubk) | 12 | $0 | 44 |
+| 1368 | [jakubk](https://hackerone.com/jakubk) | 13 | $0 | 45 |
 | 1369 | [libio](https://hackerone.com/libio) | 1 | $0 | 55 |
 | 1370 | [sandeep_hodkasia](https://hackerone.com/sandeep_hodkasia) | 4 | $0 | 481 |
 | 1371 | [yottt](https://hackerone.com/yottt) | 2 | $0 | 14 |
@@ -1538,7 +1538,7 @@
 | 1534 | [fdeleite](https://hackerone.com/fdeleite) | 21 | $0 | 437 |
 | 1535 | [nahoragg](https://hackerone.com/nahoragg) | 1 | $0 | 30 |
 | 1536 | [ambisafe](https://hackerone.com/ambisafe) | 1 | $0 | 208 |
-| 1537 | [dogeshark](https://hackerone.com/dogeshark) | 6 | $0 | 18 |
+| 1537 | [dogeshark](https://hackerone.com/dogeshark) | 7 | $0 | 18 |
 | 1538 | [cha5m](https://hackerone.com/cha5m) | 6 | $0 | 218 |
 | 1539 | [r00tdaddy](https://hackerone.com/r00tdaddy) | 3 | $0 | 80 |
 | 1540 | [letm3through](https://hackerone.com/letm3through) | 2 | $0 | 34 |
@@ -1691,7 +1691,7 @@
 | 1687 | [bugme](https://hackerone.com/bugme) | 2 | $0 | 8 |
 | 1688 | [phra](https://hackerone.com/phra) | 3 | $0 | 24 |
 | 1689 | [zhumarin](https://hackerone.com/zhumarin) | 2 | $0 | 12 |
-| 1690 | [alitoni224](https://hackerone.com/alitoni224) | 4 | $0 | 165 |
+| 1690 | [alitoni224](https://hackerone.com/alitoni224) | 5 | $0 | 166 |
 | 1691 | [tolo7010](https://hackerone.com/tolo7010) | 16 | $0 | 446 |
 | 1692 | [masterhackor](https://hackerone.com/masterhackor) | 1 | $0 | 16 |
 | 1693 | [shecantcode2](https://hackerone.com/shecantcode2) | 1 | $0 | 4 |
