@@ -246711,6 +246711,25 @@
     "votes": 1
   },
   {
+    "id": 4084798,
+    "url": "https://hackerone.com/reports/4084798",
+    "title": "Mariadb Connector Nodejs - SQL injection in Pool.escape() when the session uses NO_BACKSLASH_ESCAPES ",
+    "visibility": "full",
+    "program": "MariaDB",
+    "program_handle": "mariadb",
+    "reporter": "buxuwa",
+    "severity": "medium",
+    "cvss": null,
+    "weakness": "SQL Injection",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-10-04",
+    "disclosed_at": "2026-12-23T11:39:27.957Z",
+    "votes": 1
+  },
+  {
     "id": 4084889,
     "url": "https://hackerone.com/reports/4084889",
     "title": "end_to_end_encryption: the v1 metadata read accepts a share token for any file ID the owner owns, skipping the v2 share-binding and password checks",
