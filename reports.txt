@@ -12159,6 +12159,7 @@ https://hackerone.com/reports/3680090 | Stored XSS via malicious usernames in au
 https://hackerone.com/reports/3680234 | libcurl reuses a learned RTSP Session header across different hosts on the same easy handle, enabling cross-host session leak and replay
 https://hackerone.com/reports/3680680 | libcurl omits IPv6 zoneid from host identity and leaks credentials/cookies across scoped link-local realms
 https://hackerone.com/reports/3681690 | ZMQ get_output_distribution duplicate amount DoS
+https://hackerone.com/reports/3682095 | OTP and Identity Verification Bypass via Direct API Request in Registration Flow
 https://hackerone.com/reports/3682163 | Files Confidential tagging can be bypassed with # in filename
 https://hackerone.com/reports/3682666 | Use-after-free in `curl_easy_ssls_export()` during callback re-entrancy
 https://hackerone.com/reports/3683886 | Restricted ZMQ RPC bypasses HTTP restricted-mode resource checks

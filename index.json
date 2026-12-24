@@ -237583,6 +237583,25 @@
     "votes": 12
   },
   {
+    "id": 3682095,
+    "url": "https://hackerone.com/reports/3682095",
+    "title": "OTP and Identity Verification Bypass via Direct API Request in Registration Flow",
+    "visibility": "full",
+    "program": "CoinMate.io",
+    "program_handle": "coinmate",
+    "reporter": "notmore",
+    "severity": "medium",
+    "cvss": 5.3,
+    "weakness": "Improper Authentication - Generic",
+    "bounty": 50.0,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": null,
+    "reported_at": "2026-04-18",
+    "disclosed_at": "2026-12-24T18:25:38.331Z",
+    "votes": 3
+  },
+  {
     "id": 3682163,
     "url": "https://hackerone.com/reports/3682163",
     "title": "Files Confidential tagging can be bypassed with # in filename ",
