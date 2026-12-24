@@ -12696,6 +12696,7 @@ https://hackerone.com/reports/4129638 | TLS session cache ignores CURLOPT_SSL_CT
 https://hackerone.com/reports/4129642 | HSTS cache file: three trailing dots silently disable HSTS for that host
 https://hackerone.com/reports/4129950 | IDN decoding inserts authority delimiters and can redirect proxy CONNECT to a different host
 https://hackerone.com/reports/4130124 | server filename with control characters printed to terminal (`-J`)
+https://hackerone.com/reports/4130845 | One-Click Privacy Pro Account Takeover via Pending-Navigation Bridge Confusion in DuckDuckGo Android
 https://hackerone.com/reports/4131267 | HTTP/2 sessions never clean up if a protocol error is triggered during connection shutdown
 https://hackerone.com/reports/4131903 | A server response that answers nothing is used as the next transfer's reply — and with IMAP, a fully compliant server does this by accident
 https://hackerone.com/reports/4132132 | POP3: data after the end-of-body terminator is written into the retrieved message

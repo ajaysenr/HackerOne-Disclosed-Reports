@@ -1,4 +1,4 @@
-# Asset Type: Android (126 reports)
+# Asset Type: Android (127 reports)
 
 *Sorted by bounty amount, then severity, then votes.*
 
@@ -68,65 +68,66 @@
 | 62 | [1377748](../reports/1377748.md) | 2 click Remote Code execution in Evernote Android | [Evernote](../by-program/evernote.md) | com.evernote.android | High | — | 28 |
 | 63 | [1343300](../reports/1343300.md) | com.basecamp.bc3 Webview Javascript Injection and JS br | [Basecamp](../by-program/basecamp.md) | com.basecamp.bc3 | High — CVSS 7.7 | — | 20 |
 | 64 | [412772](../reports/412772.md) | Hardcoded credentials in Android App | [8x8](../by-program/8x8-bounty.md) | org.vom8x8.sipua | High | — | 17 |
-| 65 | [865828](../reports/865828.md) | Incorrect control of the trial period | [Nord Security](../by-program/nordsecurity.md) | com.nordvpn.android | Medium | — | 188 |
-| 66 | [424443](../reports/424443.md) | [PayPal Android] Remote theft of user session using pus | [PayPal](../by-program/paypal.md) | com.paypal.android.p2pmobile | Medium — CVSS 5.4 | — | 187 |
-| 67 | [401940](../reports/401940.md) | [Venmo Android] Remote theft of user session | [PayPal](../by-program/paypal.md) | com.venmo | Medium — CVSS 6.5 | — | 151 |
-| 68 | [2516732](../reports/2516732.md) | Account takeover via insecure intent handling   | [Basecamp](../by-program/basecamp.md) | com.basecamp.bc3 | Medium — CVSS 6.8 | — | 134 |
-| 69 | [2139260](../reports/2139260.md) | Intent Leads To Unauthorised Video Call Initiation Leak | [Snapchat](../by-program/snapchat.md) | com.snapchat.android | Medium — CVSS 6.5 | — | 126 |
-| 70 | [453791](../reports/453791.md) | Unsafe deserialization leads to token leakage in PayPal | [PayPal](../by-program/paypal.md) | com.paypal.android.p2pmobile | Medium — CVSS 4.0 | — | 93 |
-| 71 | [824931](../reports/824931.md) | Grammarly Keyboard for Android "Authorization Code with | [Superhuman (formerly Grammarly)](../by-program/superhuman.md) | com.grammarly.android.keyboard | Medium — CVSS 6.5 | — | 76 |
-| 72 | [736283](../reports/736283.md) | open Firebase Database: msdict-dev.firebaseio.com | [MobiSystems Ltd.](../by-program/mobisystems_ltd.md) | com.mobisystems.msdict.embedded.wireless | Medium — CVSS 6.1 | — | 69 |
-| 73 | [2553411](../reports/2553411.md) | Path traversal in deeplink query parameter can expose a | [Basecamp](../by-program/basecamp.md) | com.basecamp.bc3 | Medium — CVSS 5.5 | — | 64 |
-| 74 | [1157795](../reports/1157795.md) | Incorrect Deep-link validation leading to unresponsive  | [Flickr](../by-program/flickr.md) | com.yahoo.mobile.client.android.flickr | Medium — CVSS 4.3 | — | 63 |
-| 75 | [1941767](../reports/1941767.md) | MetaMask Browser (on Android) does not enforce Content- | [MetaMask](../by-program/metamask.md) | io.metamask | Medium — CVSS 4.7 | — | 62 |
-| 76 | [1747978](../reports/1747978.md) | bypass two-factor authentication in Android apps and we | [TikTok](../by-program/tiktok.md) | com.ss.android.ugc.now | Medium | — | 55 |
-| 77 | [537670](../reports/537670.md) | [Zomato for Business Android] Vulnerability in exported | [Eternal](../by-program/eternal.md) | com.application.zomatomerchant | Medium | — | 52 |
-| 78 | [283063](../reports/283063.md) | [IRCCloud Android] XSS in ImageViewerActivity | [IRCCloud](../by-program/irccloud.md) | com.irccloud.android | Medium | — | 44 |
-| 79 | [1997029](../reports/1997029.md) | Path traversal allows tricking the Talk Android app int | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.talk2 | Medium — CVSS 4.4 | — | 41 |
-| 80 | [764243](../reports/764243.md) | API - Amazon S3 bucket misconfiguration | [BCM Messenger](../by-program/bcm.md) | com.bcm.messenger | Medium | — | 35 |
-| 81 | [1929915](../reports/1929915.md) | Bypass for forced re-authentication upon biometrics cha | [Bitwarden](../by-program/bitwarden.md) | com.x8bit.bitwarden | Medium — CVSS 6.6 | — | 34 |
-| 82 | [1122177](../reports/1122177.md) | Third party app could steal access token as well as pro | [Reddit](../by-program/reddit.md) | com.reddit.frontpage | Medium | — | 31 |
-| 83 | [2552879](../reports/2552879.md) | Navgraph confusion allows any 3p app to send and read r | [Basecamp](../by-program/basecamp.md) | com.basecamp.hey | Medium — CVSS 5.5 | — | 29 |
-| 84 | [1142918](../reports/1142918.md) | Leak arbitrary file under nextcloud android client priv | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | Medium | — | 25 |
-| 85 | [1058383](../reports/1058383.md) | DoS of LINE client for Android via message containing m | [LY Corporation](../by-program/line.md) | jp.naver.line.android | Medium — CVSS 4.3 | — | 23 |
-| 86 | [1074613](../reports/1074613.md) | com.duckduckgo.mobile.android - Cache corruption | [DuckDuckGo](../by-program/duckduckgo.md) | com.duckduckgo.mobile.android | Medium | — | 17 |
-| 87 | [283058](../reports/283058.md) | [IRCCloud Android] Opening arbitrary URLs/XSS in SAMLAu | [IRCCloud](../by-program/irccloud.md) | com.irccloud.android | Medium | — | 16 |
-| 88 | [1094702](../reports/1094702.md) | Theft of arbitrary files in LINE Lite client for Androi | [LY Corporation](../by-program/line.md) | com.linecorp.linelite | Medium — CVSS 4.3 | — | 12 |
-| 89 | [504731](../reports/504731.md) |  Predictable Random Number Generator | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | Medium | — | 12 |
-| 90 | [1338781](../reports/1338781.md) | User files is disclosed when someone called while the s | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.talk2 | Medium | — | 9 |
-| 91 | [631206](../reports/631206.md) | Passcode Protection in Android Devices Can be Bypassed. | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | Medium | — | 6 |
-| 92 | [462441](../reports/462441.md) | Retrieval and alteration of exposed media on Android Or | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | Medium — CVSS 5.9 | — | 3 |
-| 93 | [1325649](../reports/1325649.md) | com.reddit.frontpage vulernable to Task Hijacking (aka  | [Reddit](../by-program/reddit.md) | com.reddit.frontpage | Medium | — | 2 |
-| 94 | [3604109](../reports/3604109.md) | Improper Authorization in Handler for Custom URL Scheme | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | Medium — CVSS 5.2 | — | 1 |
-| 95 | [3696266](../reports/3696266.md) | Path Traversal in Nextcloud Talk Android Exposes User C | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.talk2 | Medium — CVSS 4.5 | — | 0 |
-| 96 | [668439](../reports/668439.md) | IDOR leading to downloading of any attachment | [BCM Messenger](../by-program/bcm.md) | com.bcm.messenger | Low | — | 113 |
-| 97 | [462416](../reports/462416.md) | Grammarly Keyboard for Android <4.1  leaks user input t | [Superhuman (formerly Grammarly)](../by-program/superhuman.md) | com.grammarly.android.keyboard | Low | — | 84 |
-| 98 | [964467](../reports/964467.md) | Bypass SMS verification to delete TikTok account | [TikTok](../by-program/tiktok.md) | com.zhiliaoapp.musically | Low — CVSS 3.7 | — | 63 |
-| 99 | [331489](../reports/331489.md) | Extremly simple way to bypass Nextcloud-Client PIN/Fing | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | Low — CVSS 2.1 | — | 58 |
-| 100 | [3328343](../reports/3328343.md) | Lack of minimum value bid wheel verification on custome | [Bykea](../by-program/bykea.md) | com.bykea.pk | Low | — | 54 |
-| 101 | [1253926](../reports/1253926.md) | Domain Takeover [3737signals.com] | [Basecamp](../by-program/basecamp.md) | com.basecamp.bc3 | Low | — | 47 |
-| 102 | [1784645](../reports/1784645.md) | Passcode bypass on Talk Android app | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.talk2 | Low — CVSS 2.5 | — | 29 |
-| 103 | [1793940](../reports/1793940.md) | Any user can vote on `Friend Only` video pull | [TikTok](../by-program/tiktok.md) | com.zhiliaoapp.musically | Low — CVSS 3.1 | — | 26 |
-| 104 | [289000](../reports/289000.md) | Vulnerable exported broadcast receiver | [Bitwarden](../by-program/bitwarden.md) | com.x8bit.bitwarden | Low | — | 23 |
-| 105 | [486629](../reports/486629.md) | Improper validation allows user to unlock Zomato Gold m | [Eternal](../by-program/eternal.md) | com.application.zomato | Low | — | 22 |
-| 106 | [1222873](../reports/1222873.md) | Sensitive files/ data exists  post deletion of user acc | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | Low — CVSS 2.1 | — | 20 |
-| 107 | [1596459](../reports/1596459.md) | Talk Android broadcast receiver is not protected by bro | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.talk2 | Low — CVSS 2.6 | — | 19 |
-| 108 | [1825679](../reports/1825679.md) | App pin of the Android app can be bypassed via 3rdparty | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | Low — CVSS 1.8 | — | 17 |
-| 109 | [507172](../reports/507172.md) | Able to bypass "Device credentials" Lock | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | Low — CVSS 3.8 | — | 12 |
-| 110 | [3829030](../reports/3829030.md) | Debug Deep Link Abuse Allows Repeated Forced Logout and | [Yelp](../by-program/yelp.md) | com.yelp.android.biz | Low — CVSS 3.3 | — | 11 |
-| 111 | [1455987](../reports/1455987.md) | Improper Implementation of SDK Allows Universal XSS in  | [EXNESS](../by-program/exness.md) | com.exness.investments | Low | — | 11 |
-| 112 | [331302](../reports/331302.md) | Improper protection of FileContentProvider | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | Low | — | 7 |
-| 113 | [328486](../reports/328486.md) | [Zomato Android/iOS] Theft of user session | [Eternal](../by-program/eternal.md) | com.application.zomato | None | — | 68 |
-| 114 | [1095633](../reports/1095633.md) | [VK Android] Access to app protected components leads t | [VK.com](../by-program/vkcom.md) | com.vkontakte.android | None | — | 43 |
-| 115 | [3399016](../reports/3399016.md) | Improper input validation On Exported deep-link handler | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | None | — | 28 |
-| 116 | [54631](../reports/54631.md) | Vulnerable to JavaScript injection. (WXS)  (Javascript  | [Snapchat](../by-program/snapchat.md) | com.snapchat.android | None | — | 13 |
-| 117 | [792850](../reports/792850.md) | Hard-coded API keys at NordVpn Android App | [Nord Security](../by-program/nordsecurity.md) | com.nordvpn.android | None | — | 11 |
-| 118 | [731724](../reports/731724.md) | Firebase Firestore insecure database | [MobiSystems Ltd.](../by-program/mobisystems_ltd.md) | com.mobisystems.msdict.embedded.wireless | None | — | 11 |
-| 119 | [803941](../reports/803941.md) | NordVPN Android Application privacy violation due to Go | [Nord Security](../by-program/nordsecurity.md) | com.nordvpn.android | None | — | 11 |
-| 120 | [819333](../reports/819333.md) | Mathematical error  found in meals for one | [Eternal](../by-program/eternal.md) | com.application.zomato | None | — | 10 |
-| 121 | [631227](../reports/631227.md) | Some HTML Tags are Getting Executed in com.nextcloud.cl | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | None | — | 9 |
-| 122 | [859136](../reports/859136.md) | Malicious apps can crash Nextcloud Android client by se | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | None | — | 6 |
-| 123 | [764558](../reports/764558.md) | Account Takeover with old password and login QR | [BCM Messenger](../by-program/bcm.md) | com.bcm.messenger | None | — | 5 |
-| 124 | [747726](../reports/747726.md) | Bypassing Passcode/Device credentials | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | None | — | 3 |
-| 125 | [950471](../reports/950471.md) | Lack of Password Confirmation  for Account Deletion | [Eternal](../by-program/eternal.md) | com.application.zomato | None | — | 2 |
-| 126 | [292500](../reports/292500.md) | User provided values passed to PHP unset() function | [Coinbase](../by-program/coinbase.md) | com.coinbase.android | None | — | 1 |
+| 65 | [4130845](../reports/4130845.md) | One-Click Privacy Pro Account Takeover via Pending-Navi | [DuckDuckGo](../by-program/duckduckgo.md) | com.duckduckgo.mobile.android | High — CVSS 8.8 | — | 4 |
+| 66 | [865828](../reports/865828.md) | Incorrect control of the trial period | [Nord Security](../by-program/nordsecurity.md) | com.nordvpn.android | Medium | — | 188 |
+| 67 | [424443](../reports/424443.md) | [PayPal Android] Remote theft of user session using pus | [PayPal](../by-program/paypal.md) | com.paypal.android.p2pmobile | Medium — CVSS 5.4 | — | 187 |
+| 68 | [401940](../reports/401940.md) | [Venmo Android] Remote theft of user session | [PayPal](../by-program/paypal.md) | com.venmo | Medium — CVSS 6.5 | — | 151 |
+| 69 | [2516732](../reports/2516732.md) | Account takeover via insecure intent handling   | [Basecamp](../by-program/basecamp.md) | com.basecamp.bc3 | Medium — CVSS 6.8 | — | 134 |
+| 70 | [2139260](../reports/2139260.md) | Intent Leads To Unauthorised Video Call Initiation Leak | [Snapchat](../by-program/snapchat.md) | com.snapchat.android | Medium — CVSS 6.5 | — | 126 |
+| 71 | [453791](../reports/453791.md) | Unsafe deserialization leads to token leakage in PayPal | [PayPal](../by-program/paypal.md) | com.paypal.android.p2pmobile | Medium — CVSS 4.0 | — | 93 |
+| 72 | [824931](../reports/824931.md) | Grammarly Keyboard for Android "Authorization Code with | [Superhuman (formerly Grammarly)](../by-program/superhuman.md) | com.grammarly.android.keyboard | Medium — CVSS 6.5 | — | 76 |
+| 73 | [736283](../reports/736283.md) | open Firebase Database: msdict-dev.firebaseio.com | [MobiSystems Ltd.](../by-program/mobisystems_ltd.md) | com.mobisystems.msdict.embedded.wireless | Medium — CVSS 6.1 | — | 69 |
+| 74 | [2553411](../reports/2553411.md) | Path traversal in deeplink query parameter can expose a | [Basecamp](../by-program/basecamp.md) | com.basecamp.bc3 | Medium — CVSS 5.5 | — | 64 |
+| 75 | [1157795](../reports/1157795.md) | Incorrect Deep-link validation leading to unresponsive  | [Flickr](../by-program/flickr.md) | com.yahoo.mobile.client.android.flickr | Medium — CVSS 4.3 | — | 63 |
+| 76 | [1941767](../reports/1941767.md) | MetaMask Browser (on Android) does not enforce Content- | [MetaMask](../by-program/metamask.md) | io.metamask | Medium — CVSS 4.7 | — | 62 |
+| 77 | [1747978](../reports/1747978.md) | bypass two-factor authentication in Android apps and we | [TikTok](../by-program/tiktok.md) | com.ss.android.ugc.now | Medium | — | 55 |
+| 78 | [537670](../reports/537670.md) | [Zomato for Business Android] Vulnerability in exported | [Eternal](../by-program/eternal.md) | com.application.zomatomerchant | Medium | — | 52 |
+| 79 | [283063](../reports/283063.md) | [IRCCloud Android] XSS in ImageViewerActivity | [IRCCloud](../by-program/irccloud.md) | com.irccloud.android | Medium | — | 44 |
+| 80 | [1997029](../reports/1997029.md) | Path traversal allows tricking the Talk Android app int | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.talk2 | Medium — CVSS 4.4 | — | 41 |
+| 81 | [764243](../reports/764243.md) | API - Amazon S3 bucket misconfiguration | [BCM Messenger](../by-program/bcm.md) | com.bcm.messenger | Medium | — | 35 |
+| 82 | [1929915](../reports/1929915.md) | Bypass for forced re-authentication upon biometrics cha | [Bitwarden](../by-program/bitwarden.md) | com.x8bit.bitwarden | Medium — CVSS 6.6 | — | 34 |
+| 83 | [1122177](../reports/1122177.md) | Third party app could steal access token as well as pro | [Reddit](../by-program/reddit.md) | com.reddit.frontpage | Medium | — | 31 |
+| 84 | [2552879](../reports/2552879.md) | Navgraph confusion allows any 3p app to send and read r | [Basecamp](../by-program/basecamp.md) | com.basecamp.hey | Medium — CVSS 5.5 | — | 29 |
+| 85 | [1142918](../reports/1142918.md) | Leak arbitrary file under nextcloud android client priv | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | Medium | — | 25 |
+| 86 | [1058383](../reports/1058383.md) | DoS of LINE client for Android via message containing m | [LY Corporation](../by-program/line.md) | jp.naver.line.android | Medium — CVSS 4.3 | — | 23 |
+| 87 | [1074613](../reports/1074613.md) | com.duckduckgo.mobile.android - Cache corruption | [DuckDuckGo](../by-program/duckduckgo.md) | com.duckduckgo.mobile.android | Medium | — | 17 |
+| 88 | [283058](../reports/283058.md) | [IRCCloud Android] Opening arbitrary URLs/XSS in SAMLAu | [IRCCloud](../by-program/irccloud.md) | com.irccloud.android | Medium | — | 16 |
+| 89 | [1094702](../reports/1094702.md) | Theft of arbitrary files in LINE Lite client for Androi | [LY Corporation](../by-program/line.md) | com.linecorp.linelite | Medium — CVSS 4.3 | — | 12 |
+| 90 | [504731](../reports/504731.md) |  Predictable Random Number Generator | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | Medium | — | 12 |
+| 91 | [1338781](../reports/1338781.md) | User files is disclosed when someone called while the s | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.talk2 | Medium | — | 9 |
+| 92 | [631206](../reports/631206.md) | Passcode Protection in Android Devices Can be Bypassed. | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | Medium | — | 6 |
+| 93 | [462441](../reports/462441.md) | Retrieval and alteration of exposed media on Android Or | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | Medium — CVSS 5.9 | — | 3 |
+| 94 | [1325649](../reports/1325649.md) | com.reddit.frontpage vulernable to Task Hijacking (aka  | [Reddit](../by-program/reddit.md) | com.reddit.frontpage | Medium | — | 2 |
+| 95 | [3604109](../reports/3604109.md) | Improper Authorization in Handler for Custom URL Scheme | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | Medium — CVSS 5.2 | — | 1 |
+| 96 | [3696266](../reports/3696266.md) | Path Traversal in Nextcloud Talk Android Exposes User C | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.talk2 | Medium — CVSS 4.5 | — | 0 |
+| 97 | [668439](../reports/668439.md) | IDOR leading to downloading of any attachment | [BCM Messenger](../by-program/bcm.md) | com.bcm.messenger | Low | — | 113 |
+| 98 | [462416](../reports/462416.md) | Grammarly Keyboard for Android <4.1  leaks user input t | [Superhuman (formerly Grammarly)](../by-program/superhuman.md) | com.grammarly.android.keyboard | Low | — | 84 |
+| 99 | [964467](../reports/964467.md) | Bypass SMS verification to delete TikTok account | [TikTok](../by-program/tiktok.md) | com.zhiliaoapp.musically | Low — CVSS 3.7 | — | 63 |
+| 100 | [331489](../reports/331489.md) | Extremly simple way to bypass Nextcloud-Client PIN/Fing | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | Low — CVSS 2.1 | — | 58 |
+| 101 | [3328343](../reports/3328343.md) | Lack of minimum value bid wheel verification on custome | [Bykea](../by-program/bykea.md) | com.bykea.pk | Low | — | 54 |
+| 102 | [1253926](../reports/1253926.md) | Domain Takeover [3737signals.com] | [Basecamp](../by-program/basecamp.md) | com.basecamp.bc3 | Low | — | 47 |
+| 103 | [1784645](../reports/1784645.md) | Passcode bypass on Talk Android app | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.talk2 | Low — CVSS 2.5 | — | 29 |
+| 104 | [1793940](../reports/1793940.md) | Any user can vote on `Friend Only` video pull | [TikTok](../by-program/tiktok.md) | com.zhiliaoapp.musically | Low — CVSS 3.1 | — | 26 |
+| 105 | [289000](../reports/289000.md) | Vulnerable exported broadcast receiver | [Bitwarden](../by-program/bitwarden.md) | com.x8bit.bitwarden | Low | — | 23 |
+| 106 | [486629](../reports/486629.md) | Improper validation allows user to unlock Zomato Gold m | [Eternal](../by-program/eternal.md) | com.application.zomato | Low | — | 22 |
+| 107 | [1222873](../reports/1222873.md) | Sensitive files/ data exists  post deletion of user acc | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | Low — CVSS 2.1 | — | 20 |
+| 108 | [1596459](../reports/1596459.md) | Talk Android broadcast receiver is not protected by bro | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.talk2 | Low — CVSS 2.6 | — | 19 |
+| 109 | [1825679](../reports/1825679.md) | App pin of the Android app can be bypassed via 3rdparty | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | Low — CVSS 1.8 | — | 17 |
+| 110 | [507172](../reports/507172.md) | Able to bypass "Device credentials" Lock | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | Low — CVSS 3.8 | — | 12 |
+| 111 | [3829030](../reports/3829030.md) | Debug Deep Link Abuse Allows Repeated Forced Logout and | [Yelp](../by-program/yelp.md) | com.yelp.android.biz | Low — CVSS 3.3 | — | 11 |
+| 112 | [1455987](../reports/1455987.md) | Improper Implementation of SDK Allows Universal XSS in  | [EXNESS](../by-program/exness.md) | com.exness.investments | Low | — | 11 |
+| 113 | [331302](../reports/331302.md) | Improper protection of FileContentProvider | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | Low | — | 7 |
+| 114 | [328486](../reports/328486.md) | [Zomato Android/iOS] Theft of user session | [Eternal](../by-program/eternal.md) | com.application.zomato | None | — | 68 |
+| 115 | [1095633](../reports/1095633.md) | [VK Android] Access to app protected components leads t | [VK.com](../by-program/vkcom.md) | com.vkontakte.android | None | — | 43 |
+| 116 | [3399016](../reports/3399016.md) | Improper input validation On Exported deep-link handler | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | None | — | 28 |
+| 117 | [54631](../reports/54631.md) | Vulnerable to JavaScript injection. (WXS)  (Javascript  | [Snapchat](../by-program/snapchat.md) | com.snapchat.android | None | — | 13 |
+| 118 | [792850](../reports/792850.md) | Hard-coded API keys at NordVpn Android App | [Nord Security](../by-program/nordsecurity.md) | com.nordvpn.android | None | — | 11 |
+| 119 | [731724](../reports/731724.md) | Firebase Firestore insecure database | [MobiSystems Ltd.](../by-program/mobisystems_ltd.md) | com.mobisystems.msdict.embedded.wireless | None | — | 11 |
+| 120 | [803941](../reports/803941.md) | NordVPN Android Application privacy violation due to Go | [Nord Security](../by-program/nordsecurity.md) | com.nordvpn.android | None | — | 11 |
+| 121 | [819333](../reports/819333.md) | Mathematical error  found in meals for one | [Eternal](../by-program/eternal.md) | com.application.zomato | None | — | 10 |
+| 122 | [631227](../reports/631227.md) | Some HTML Tags are Getting Executed in com.nextcloud.cl | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | None | — | 9 |
+| 123 | [859136](../reports/859136.md) | Malicious apps can crash Nextcloud Android client by se | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | None | — | 6 |
+| 124 | [764558](../reports/764558.md) | Account Takeover with old password and login QR | [BCM Messenger](../by-program/bcm.md) | com.bcm.messenger | None | — | 5 |
+| 125 | [747726](../reports/747726.md) | Bypassing Passcode/Device credentials | [Nextcloud](../by-program/nextcloud.md) | com.nextcloud.client | None | — | 3 |
+| 126 | [950471](../reports/950471.md) | Lack of Password Confirmation  for Account Deletion | [Eternal](../by-program/eternal.md) | com.application.zomato | None | — | 2 |
+| 127 | [292500](../reports/292500.md) | User provided values passed to PHP unset() function | [Coinbase](../by-program/coinbase.md) | com.coinbase.android | None | — | 1 |

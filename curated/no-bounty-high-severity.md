@@ -1,4 +1,4 @@
-# High/Critical Severity — No Bounty Paid (2494 total)
+# High/Critical Severity — No Bounty Paid (2495 total)
 
 High or Critical severity reports that received no bounty. Useful for understanding out-of-scope rulings, informative closures, and program policy gaps.
 
@@ -2234,6 +2234,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [390857](../reports/390857.md) | Prototype Pollution Vulnerability in noble Package | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | High — CVSS 8.6 | Resolved | 4 |
 | [245221](../reports/245221.md) | null pointer dereference and segfault in tile-count-merge | [Mapbox](../by-program/mapbox.md) | High | Resolved | 4 |
 | [1422227](../reports/1422227.md) | Fraudulent claim of business. | [Yelp](../by-program/yelp.md) | High — CVSS 7.5 | Not Applicable | 4 |
+| [4130845](../reports/4130845.md) | One-Click Privacy Pro Account Takeover via Pending-Navigation Bri | [DuckDuckGo](../by-program/duckduckgo.md) | High — CVSS 8.8 | Resolved | 4 |
 | [703415](../reports/703415.md) | [treekill] RCE via insecure command concatenation (only Windows) | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | High — CVSS 7.3 | Resolved | 4 |
 | [200355](../reports/200355.md) | MailPoet Newsletters <= 2.7.2 - Authenticated Reflected Cross-Sit | [Eternal](../by-program/eternal.md) | High | Resolved | 4 |
 | [579517](../reports/579517.md) | [hnzserver] Path Traversal allowing to read any files on the serv | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | High — CVSS 7.5 | Resolved | 4 |

@@ -248251,6 +248251,25 @@
     "votes": 0
   },
   {
+    "id": 4130845,
+    "url": "https://hackerone.com/reports/4130845",
+    "title": "One-Click Privacy Pro Account Takeover via Pending-Navigation Bridge Confusion in DuckDuckGo Android",
+    "visibility": "full",
+    "program": "DuckDuckGo",
+    "program_handle": "duckduckgo",
+    "reporter": "davidbors-snyk",
+    "severity": "high",
+    "cvss": 8.8,
+    "weakness": "Improper Access Control - Generic",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "GOOGLE_PLAY_APP_ID",
+    "reported_at": "2026-10-20",
+    "disclosed_at": "2026-12-24T11:36:28.030Z",
+    "votes": 4
+  },
+  {
     "id": 4131267,
     "url": "https://hackerone.com/reports/4131267",
     "title": "HTTP/2 sessions never clean up if a protocol error is triggered during connection shutdown",
