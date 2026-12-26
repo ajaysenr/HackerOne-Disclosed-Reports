@@ -29,7 +29,7 @@ Use the interactive dashboard to search reports and filter them by severity, yea
 | **Medium** | 3,718 |
 | **Low** | 2,351 |
 
-*Last Updated: December 25, 2026 at 04:44 PM EST*
+*Last Updated: December 25, 2026 at 09:18 PM EST*
 
 ## 📁 Browse
 
@@ -46,7 +46,7 @@ Use the interactive dashboard to search reports and filter them by severity, yea
 
 ## 📄 Data
 
-- `reports.txt` — discovered URL + title list (12,778 unique reports)
+- `reports.txt` — discovered URL + title list (12,782 unique reports)
 - `index.json` — structured metadata (12,907 enriched reports)
 - `reports/` — individual markdown page per report
 
