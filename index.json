@@ -236409,6 +236409,25 @@
     "votes": 37
   },
   {
+    "id": 3639538,
+    "url": "https://hackerone.com/reports/3639538",
+    "title": "PII and Session Key Exfiltration via Bridge Hijack in duckduckgo-privacy-extension",
+    "visibility": "full",
+    "program": "DuckDuckGo",
+    "program_handle": "duckduckgo",
+    "reporter": "aisafe",
+    "severity": "high",
+    "cvss": 8.6,
+    "weakness": "Client-Side Enforcement of Server-Side Security",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-03-31",
+    "disclosed_at": "2026-12-27T15:26:10.669Z",
+    "votes": 2
+  },
+  {
     "id": 3640932,
     "url": "https://hackerone.com/reports/3640932",
     "title": "Missing server identity policy enforcement in SSH connection reuse allows host key verification bypass via pool poisoning",

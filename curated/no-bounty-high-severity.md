@@ -1,4 +1,4 @@
-# High/Critical Severity — No Bounty Paid (2496 total)
+# High/Critical Severity — No Bounty Paid (2497 total)
 
 High or Critical severity reports that received no bounty. Useful for understanding out-of-scope rulings, informative closures, and program policy gaps.
 
@@ -2381,6 +2381,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [812585](../reports/812585.md) | Sensitive Information Leaking Through Navy Website. [█████] | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | High | Resolved | 2 |
 | [1560324](../reports/1560324.md) | Cookie injection from non-secure context | [curl](../by-program/curl.md) | High | Not Applicable | 2 |
 | [804980](../reports/804980.md) | Username&password is Disclosure in readme file in [https://██████ | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | High | Resolved | 2 |
+| [3639538](../reports/3639538.md) | PII and Session Key Exfiltration via Bridge Hijack in duckduckgo- | [DuckDuckGo](../by-program/duckduckgo.md) | High — CVSS 8.6 | Resolved | 2 |
 | [3553340](../reports/3553340.md) | Active Storage Vips Transformer Missing validate_transformation — | [Ruby on Rails](../by-program/rails.md) | High — CVSS 7.5 | Informative | 2 |
 | [3686259](../reports/3686259.md) | `set_daemon` wallet-rpc silently ignores `ssl_allowed_fingerprint | [Monero](../by-program/monero.md) | High — CVSS 7.7 | Resolved | 2 |
 | [4064040](../reports/4064040.md) |  Use-after-free read of the freed referer buffer in `curl_easy_se | [curl](../by-program/curl.md) | High | Not Applicable | 2 |

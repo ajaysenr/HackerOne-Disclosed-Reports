@@ -12101,6 +12101,7 @@ https://hackerone.com/reports/3637898 | OS Command Injection in `aws-cdk-lib` No
 https://hackerone.com/reports/3638715 | Use-After-Free race condition in url_move_hostname() via shared connection pool
 https://hackerone.com/reports/3638909 | GitHub scoped user to server tokens can escape their installation
 https://hackerone.com/reports/3639277 | Bypassing Strict SSH Server Verification via Connection Pool Reuse in libcurl
+https://hackerone.com/reports/3639538 | PII and Session Key Exfiltration via Bridge Hijack in duckduckgo-privacy-extension
 https://hackerone.com/reports/3640932 | Missing server identity policy enforcement in SSH connection reuse allows host key verification bypass via pool poisoning
 https://hackerone.com/reports/3641229 | GitHub user to server tokens can create issues in any public repository
 https://hackerone.com/reports/3641893 | Cookie attribute TAB injection regression in Set-Cookie parsing
