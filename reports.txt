@@ -12781,3 +12781,4 @@ https://hackerone.com/reports/4336400 | CONNECT tunnel reused across different c
 https://hackerone.com/reports/4343179 | Apple SecTrust: CURLSSLOPT_NO_REVOKE bypasses CURLOPT_SSL_VERIFYSTATUS OCSP stapling check
 https://hackerone.com/reports/4351849 | SPNEGO fails open on NTLM restriction errors, leaking NTLM tokens when NTLM is disallowed
 https://hackerone.com/reports/4351918 | • FTP wildcard parser allows Windows path traversal via backslashes and drive letters in LIST filenames
+https://hackerone.com/reports/4378032 | CSRF on Launchpad /identity/replace yields OAuth access to a victim's Basecamp account

@@ -249932,5 +249932,24 @@
     "reported_at": "2026-12-23",
     "disclosed_at": "2026-12-25T22:08:34.541Z",
     "votes": 2
+  },
+  {
+    "id": 4378032,
+    "url": "https://hackerone.com/reports/4378032",
+    "title": "CSRF on Launchpad /identity/replace yields OAuth access to a victim's Basecamp account",
+    "visibility": "no-content",
+    "program": "Basecamp",
+    "program_handle": "basecamp",
+    "reporter": "decobb",
+    "severity": "medium",
+    "cvss": 6.8,
+    "weakness": "Cross-Site Request Forgery (CSRF)",
+    "bounty": 973.0,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "URL",
+    "reported_at": "2026-12-27",
+    "disclosed_at": "2026-12-28T22:48:21.854Z",
+    "votes": 9
   }
 ]
