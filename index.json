@@ -249437,6 +249437,25 @@
     "votes": 2
   },
   {
+    "id": 4223573,
+    "url": "https://hackerone.com/reports/4223573",
+    "title": "Reflected XSS found on ibm.com domain",
+    "visibility": "no-content",
+    "program": "IBM",
+    "program_handle": "ibm",
+    "reporter": "alaxk",
+    "severity": "high",
+    "cvss": 7.4,
+    "weakness": "Cross-site Scripting (XSS) - Reflected",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "OTHER",
+    "reported_at": "2026-11-20",
+    "disclosed_at": "2026-12-29T16:04:12.863Z",
+    "votes": 3
+  },
+  {
     "id": 4224454,
     "url": "https://hackerone.com/reports/4224454",
     "title": "Use-after-free read of the CURLOPT_RESOLVE list after curl_easy_reset()",

@@ -1,4 +1,4 @@
-# High/Critical Severity — No Bounty Paid (2499 total)
+# High/Critical Severity — No Bounty Paid (2500 total)
 
 High or Critical severity reports that received no bounty. Useful for understanding out-of-scope rulings, informative closures, and program policy gaps.
 
@@ -2331,6 +2331,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [268808](../reports/268808.md) | CVE-2017-13038 The PPP parser in tcpdump before 4.9.2 has a buffe | [Internet Bug Bounty](../by-program/ibb.md) | High — CVSS 7.3 | Resolved | 3 |
 | [202960](../reports/202960.md) | CVE-2017-5204: The IPv6 parser in tcpdump before 4.9.0 has a buff | [Internet Bug Bounty](../by-program/ibb.md) | High — CVSS 7.3 | Resolved | 3 |
 | [3781492](../reports/3781492.md) | PHP code injection in delivery-limitation `logical` validation by | [Revive Adserver](../by-program/revive_adserver.md) | High — CVSS 8.8 | Resolved | 3 |
+| [4223573](../reports/4223573.md) | Reflected XSS found on ibm.com domain | [IBM](../by-program/ibm.md) | High — CVSS 7.4 | Resolved | 3 |
 | [3830771](../reports/3830771.md) | Reflected XSS in legacy CGI script /cgi-bin/████████.pl on ██████ | [Essity](../by-program/essity.md) | High | Resolved | 3 |
 | [219870](../reports/219870.md) | mirb only: stack-buffer-overflow (OOB write) in main() | [shopify-scripts](../by-program/shopify-scripts.md) | High | Resolved | 3 |
 | [1189419](../reports/1189419.md) | XMLRPC does not limit deserializable classes. | [Ruby](../by-program/ruby.md) | High | Informative | 3 |

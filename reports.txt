@@ -12756,6 +12756,7 @@ https://hackerone.com/reports/4215040 | Client can make a member trash a whole p
 https://hackerone.com/reports/4215622 | Unauthenticated cross-tracker variable injection can suppress conversions
 https://hackerone.com/reports/4216475 | error based SQL injection on ████████
 https://hackerone.com/reports/4218369 | Cross-IP Cookie Disclosure via Empty Custom Host Header Truncation
+https://hackerone.com/reports/4223573 | Reflected XSS found on ibm.com domain
 https://hackerone.com/reports/4224454 | Use-after-free read of the CURLOPT_RESOLVE list after curl_easy_reset()
 https://hackerone.com/reports/4227402 | Multiple Vulnerabilities in curl/libcurl URL Parser (RFC3986 Compliance Issues)
 https://hackerone.com/reports/4228805 | SQL injection via includebanner array keys in zone-include.php
