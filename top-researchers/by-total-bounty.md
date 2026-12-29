@@ -1284,7 +1284,7 @@
 | 1280 | [adarsh_p](https://hackerone.com/adarsh_p) | 1 | $0 | 58 |
 | 1281 | [simon90](https://hackerone.com/simon90) | 11 | $0 | 31 |
 | 1282 | [thirup](https://hackerone.com/thirup) | 5 | $0 | 56 |
-| 1283 | [fiskekutteren](https://hackerone.com/fiskekutteren) | 4 | $0 | 14 |
+| 1283 | [fiskekutteren](https://hackerone.com/fiskekutteren) | 6 | $0 | 18 |
 | 1284 | [cyberfathy](https://hackerone.com/cyberfathy) | 1 | $0 | 0 |
 | 1285 | [area-51](https://hackerone.com/area-51) | 1 | $0 | 15 |
 | 1286 | [hk755a](https://hackerone.com/hk755a) | 13 | $0 | 478 |

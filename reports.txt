@@ -12721,6 +12721,7 @@ https://hackerone.com/reports/4152553 | Unauthenticated Disclosure of Private, D
 https://hackerone.com/reports/4152726 | Blind SQL Injection — IBM Training Course Search API
 https://hackerone.com/reports/4157556 | Blocked user can still create components in the project they were blocked from (POST /create/component/)
 https://hackerone.com/reports/4161226 | Permission Model Bypass in recursive fs.watch Leaks Names of Denied Descendants
+https://hackerone.com/reports/4162087 | Widget instance `type` is never validated: a CMS-Widgets-only admin can place any block class on the storefront, exposing every newsletter subscriber'
 https://hackerone.com/reports/4162522 | Restricted Component Repository Configuration Disclosed Through Linked Component API
 https://hackerone.com/reports/4162843 | Inconsistent Authorization Allows Glossary Terminology Flag Updates Without `"glossary.edit"`
 https://hackerone.com/reports/4164362 | Remote unauthenticated HTTP/2 heap-buffer-overflow in session.altsvc() with a long origin - github.com/nodejs/node
@@ -12732,6 +12733,7 @@ https://hackerone.com/reports/4175245 | Cross-account stored XSS on app.basecamp
 https://hackerone.com/reports/4177724 | curl 8.23.0 keeps sending requests to an HTTP/3 backend after Alt-Svc: clear
 https://hackerone.com/reports/4179257 | Incomplete fix for GHSA-r9gh-7v7c-6g4j: guests still buy any variant at a cheaper price via the cart
 https://hackerone.com/reports/4180053 | GHSA-rw5f incomplete fix: solidus_admin address save lets user managers set an admin's password
+https://hackerone.com/reports/4180229 | Customer API leaks password-reset tokens to read-only API roles, enabling customer account takeover
 https://hackerone.com/reports/4180338 | Unauthenticated API Writes  to Full IBM Software Access
 https://hackerone.com/reports/4180378 | Bulk Entitlement Management Vulnerability
 https://hackerone.com/reports/4188849 | libfilezilla reuses plaintext HTTP connection for HTTPS, exposing Authorization
@@ -12781,4 +12783,4 @@ https://hackerone.com/reports/4336400 | CONNECT tunnel reused across different c
 https://hackerone.com/reports/4343179 | Apple SecTrust: CURLSSLOPT_NO_REVOKE bypasses CURLOPT_SSL_VERIFYSTATUS OCSP stapling check
 https://hackerone.com/reports/4351849 | SPNEGO fails open on NTLM restriction errors, leaking NTLM tokens when NTLM is disallowed
 https://hackerone.com/reports/4351918 | • FTP wildcard parser allows Windows path traversal via backslashes and drive letters in LIST filenames
-https://hackerone.com/reports/4378032 | CSRF on Launchpad /identity/replace yields OAuth access to a victim's Basecamp account
+https://hackerone.com/reports/4378032 | Opening a malicious page could move a Basecamp account to an attacker's login

@@ -1,4 +1,4 @@
-# High/Critical Severity — No Bounty Paid (2497 total)
+# High/Critical Severity — No Bounty Paid (2499 total)
 
 High or Critical severity reports that received no bounty. Useful for understanding out-of-scope rulings, informative closures, and program policy gaps.
 
@@ -2382,6 +2382,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [1560324](../reports/1560324.md) | Cookie injection from non-secure context | [curl](../by-program/curl.md) | High | Not Applicable | 2 |
 | [804980](../reports/804980.md) | Username&password is Disclosure in readme file in [https://██████ | [U.S. Dept Of Defense](../by-program/deptofdefense.md) | High | Resolved | 2 |
 | [3639538](../reports/3639538.md) | PII and Session Key Exfiltration via Bridge Hijack in duckduckgo- | [DuckDuckGo](../by-program/duckduckgo.md) | High — CVSS 8.6 | Resolved | 2 |
+| [4180229](../reports/4180229.md) | Customer API leaks password-reset tokens to read-only API roles,  | [OpenMage](../by-program/openmage.md) | High — CVSS 7.2 | Resolved | 2 |
 | [3553340](../reports/3553340.md) | Active Storage Vips Transformer Missing validate_transformation — | [Ruby on Rails](../by-program/rails.md) | High — CVSS 7.5 | Informative | 2 |
 | [3686259](../reports/3686259.md) | `set_daemon` wallet-rpc silently ignores `ssl_allowed_fingerprint | [Monero](../by-program/monero.md) | High — CVSS 7.7 | Resolved | 2 |
 | [4064040](../reports/4064040.md) |  Use-after-free read of the freed referer buffer in `curl_easy_se | [curl](../by-program/curl.md) | High | Not Applicable | 2 |
@@ -2419,6 +2420,7 @@ High or Critical severity reports that received no bounty. Useful for understand
 | [202969](../reports/202969.md) | CVE-2017-5482 The Q.933 parser in tcpdump before 4.9.0 has a buff | [Internet Bug Bounty](../by-program/ibb.md) | High — CVSS 7.3 | Resolved | 2 |
 | [3852135](../reports/3852135.md) | DDP methods getThreadsList / getThreadMessages leaks private thre | [Rocket.Chat](../by-program/rocket_chat.md) | High | Resolved | 2 |
 | [3619409](../reports/3619409.md) | Windows installer grants low-privileged users write access to exe | [Monero](../by-program/monero.md) | High — CVSS 7.3 | Resolved | 2 |
+| [4162087](../reports/4162087.md) | Widget instance `type` is never validated: a CMS-Widgets-only adm | [OpenMage](../by-program/openmage.md) | High — CVSS 8.4 | Resolved | 2 |
 | [221163](../reports/221163.md) | heap-buffer-overflow (read outside of buffer) in Sass::Prelexer:: | [LibSass](../by-program/libsass.md) | High | Informative | 2 |
 | [506644](../reports/506644.md) | [@azhou/basemodel] SQL injection | [Node.js third-party modules](../by-program/nodejs-ecosystem.md) | High — CVSS 8.6 | Resolved | 2 |
 | [1018790](../reports/1018790.md) | Subdomains takeover of  register.acronis.com, promo.acronis.com,  | [Acronis](../by-program/acronis.md) | High | Not Applicable | 2 |

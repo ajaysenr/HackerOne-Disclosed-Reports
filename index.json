@@ -248750,6 +248750,25 @@
     "votes": 0
   },
   {
+    "id": 4162087,
+    "url": "https://hackerone.com/reports/4162087",
+    "title": "Widget instance `type` is never validated: a CMS-Widgets-only admin can place any block class on the storefront, exposing every newsletter subscriber'",
+    "visibility": "full",
+    "program": "OpenMage",
+    "program_handle": "openmage",
+    "reporter": "fiskekutteren",
+    "severity": "high",
+    "cvss": 8.4,
+    "weakness": "Improper Authorization",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-10-31",
+    "disclosed_at": "2026-12-29T07:53:29.996Z",
+    "votes": 2
+  },
+  {
     "id": 4162522,
     "url": "https://hackerone.com/reports/4162522",
     "title": "Restricted Component Repository Configuration Disclosed Through Linked Component API",
@@ -248959,6 +248978,25 @@
     "reported_at": "2026-11-07",
     "disclosed_at": "2026-12-04T00:18:16.412Z",
     "votes": 6
+  },
+  {
+    "id": 4180229,
+    "url": "https://hackerone.com/reports/4180229",
+    "title": "Customer API leaks password-reset tokens to read-only API roles, enabling customer account takeover",
+    "visibility": "full",
+    "program": "OpenMage",
+    "program_handle": "openmage",
+    "reporter": "fiskekutteren",
+    "severity": "high",
+    "cvss": 7.2,
+    "weakness": "Insufficiently Protected Credentials",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-11-07",
+    "disclosed_at": "2026-12-29T07:52:40.209Z",
+    "votes": 2
   },
   {
     "id": 4180338,
