@@ -20,16 +20,16 @@ Use the interactive dashboard to search reports and filter them by severity, yea
 
 | Metric | Count |
 |---|---|
-| **Total Reports** | 12,920 |
+| **Total Reports** | 12,921 |
 | **With Bounty** | 2,352 |
 | **With CVE** | 2,132 |
 | **Total Bounty Paid** | $3,998,118 |
 | **Critical** | 1,025 |
 | **High** | 2,030 |
-| **Medium** | 3,723 |
+| **Medium** | 3,724 |
 | **Low** | 2,352 |
 
-*Last Updated: December 30, 2026 at 07:24 AM EST*
+*Last Updated: December 30, 2026 at 02:58 PM EST*
 
 ## 📁 Browse
 
@@ -46,7 +46,7 @@ Use the interactive dashboard to search reports and filter them by severity, yea
 
 ## 📄 Data
 
-- `reports.txt` — discovered URL + title list (12,791 unique reports)
-- `index.json` — structured metadata (12,920 enriched reports)
+- `reports.txt` — discovered URL + title list (12,792 unique reports)
+- `index.json` — structured metadata (12,921 enriched reports)
 - `reports/` — individual markdown page per report
 

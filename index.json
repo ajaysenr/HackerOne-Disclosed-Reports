@@ -238406,6 +238406,25 @@
     "votes": 5
   },
   {
+    "id": 3719306,
+    "url": "https://hackerone.com/reports/3719306",
+    "title": "Remote Code Execution via Command Injection in awslabs/security-hardened-amis-for-eks",
+    "visibility": "full",
+    "program": "AWS VDP",
+    "program_handle": "aws_vdp",
+    "reporter": "davidspielmann",
+    "severity": "medium",
+    "cvss": null,
+    "weakness": "OS Command Injection",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": "WILDCARD",
+    "reported_at": "2026-05-07",
+    "disclosed_at": "2026-12-30T19:31:33.932Z",
+    "votes": 2
+  },
+  {
     "id": 3719670,
     "url": "https://hackerone.com/reports/3719670",
     "title": "`monero-wallet-rpc::rescan_spent` accepts daemon-supplied spent-status from an untrusted daemon, enabling ring-intersection attack on transactions",
