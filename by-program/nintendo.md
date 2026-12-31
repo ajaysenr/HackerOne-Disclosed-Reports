@@ -12,8 +12,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 6 | [1653676](../reports/1653676.md) | [MK8DX] Improper verification of Competition creation allows | High — CVSS 7.2 | — | 23 | [crazy_man123](https://hackerone.com/crazy_man123) | 2022-12-15 |
 | 7 | [1812732](../reports/1812732.md) | [MK8DX] Improper metadata validation 2 | High — CVSS 8.2 | — | 16 | [crazy_man123](https://hackerone.com/crazy_man123) | 2023-08-17 |
 | 8 | [3770768](../reports/3770768.md) | [Switch] Remote stack buffer overflow in the LDN/LP2P DHCP s | High — CVSS 7.0 | — | 5 | [moehw](https://hackerone.com/moehw) | 2026-10-15 |
-| 9 | [3559522](../reports/3559522.md) | Splatoon 3 In-Match Integrity Bypass via Consensus Reflectio | High — CVSS 7.1 | — | 2 | [hana2736](https://hackerone.com/hana2736) | 2026-07-02 |
-| 10 | [3048061](../reports/3048061.md) | [Xenoblade Chronicles X: Definitive Edition] Buffer overflow | High — CVSS 8.2 | — | 2 | [roccodev](https://hackerone.com/roccodev) | 2025-05-15 |
+| 9 | [3048061](../reports/3048061.md) | [Xenoblade Chronicles X: Definitive Edition] Buffer overflow | High — CVSS 8.2 | — | 2 | [roccodev](https://hackerone.com/roccodev) | 2025-05-15 |
+| 10 | [3559522](../reports/3559522.md) | Splatoon 3 In-Match Integrity Bypass via Consensus Reflectio | High — CVSS 7.1 | — | 2 | [hana2736](https://hackerone.com/hana2736) | 2026-07-02 |
 | 11 | [3174987](../reports/3174987.md) | Man-in-the-middle through broken SSL certificate verificatio | Medium — CVSS 6.5 | — | 53 | [kinnay](https://hackerone.com/kinnay) | 2025-08-08 |
 | 12 | [3052880](../reports/3052880.md) | [Xenoblade Chronicles X: Definitive Edition] Improper valida | Medium — CVSS 5.3 | — | 40 | [roccodev](https://hackerone.com/roccodev) | 2025-05-15 |
 | 13 | [924418](../reports/924418.md) | Arbitrary code execution in TSEC Heavy Secure, return-orient | Medium — CVSS 6.7 | — | 37 | [lnchan](https://hackerone.com/lnchan) | 2024-07-22 |
@@ -24,6 +24,6 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 18 | [3042475](../reports/3042475.md) | Splatoon 3 Anticheat Seed Randomization Weakness | None | — | 53 | [hana2736](https://hackerone.com/hana2736) | 2026-02-19 |
 | 19 | [897606](../reports/897606.md) | [3DS][SSL][SDK] Unchecked number of audio channels in Mobicl | None | — | 43 | [mrnbayoh](https://hackerone.com/mrnbayoh) | 2020-12-18 |
 | 20 | [895769](../reports/895769.md) | [3DS][SSL] Use of uninitialized class member leads to RCE in | None | — | 38 | [mrnbayoh](https://hackerone.com/mrnbayoh) | 2020-12-18 |
-| 21 | [687887](../reports/687887.md) | [3DS][StreetPass] Buffer Overflow in Super Mario Maker level | None | — | 30 | [mrnbayoh](https://hackerone.com/mrnbayoh) | 2021-04-20 |
-| 22 | [923240](../reports/923240.md) | [3DS][StreetPass] Heap Overflow in Swapnote parser leads to  | None | — | 30 | [mrnbayoh](https://hackerone.com/mrnbayoh) | 2021-01-18 |
+| 21 | [923240](../reports/923240.md) | [3DS][StreetPass] Heap Overflow in Swapnote parser leads to  | None | — | 30 | [mrnbayoh](https://hackerone.com/mrnbayoh) | 2021-01-18 |
+| 22 | [687887](../reports/687887.md) | [3DS][StreetPass] Buffer Overflow in Super Mario Maker level | None | — | 30 | [mrnbayoh](https://hackerone.com/mrnbayoh) | 2021-04-20 |
 | 23 | [469997](../reports/469997.md) | NEX: Stack overflow in UnicodeToUtf8 | None | — | 23 | [kinnay](https://hackerone.com/kinnay) | 2025-06-27 |

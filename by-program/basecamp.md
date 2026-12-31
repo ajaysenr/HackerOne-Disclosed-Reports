@@ -31,8 +31,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 25 | [919175](../reports/919175.md) | HTTP request smuggling on Basecamp 2 allows web cache poison | Critical | — | 28 | [hazimaslam](https://hackerone.com/hazimaslam) | 2020-10-28 |
 | 26 | [867577](../reports/867577.md) | Unauthenticated request smuggling on launchpad.37signals.com | Critical | — | 24 | [hazimaslam](https://hackerone.com/hazimaslam) | 2020-10-28 |
 | 27 | [2146801](../reports/2146801.md) | Improper authentication via shared cryptographic signing key | Critical | — | 8 | [tuenhi240821](https://hackerone.com/tuenhi240821) | 2026-12-21 |
-| 28 | [3938691](../reports/3938691.md) | Image upload reaches TIFF/JPEG heap overwrite (potential RCE | Critical — CVSS 9.1 | — | 4 | [laudas](https://hackerone.com/laudas) | 2026-11-17 |
-| 29 | [3962925](../reports/3962925.md) | Launchpad file read leaks production keys | Critical — CVSS 9.6 | — | 4 | [bl0rph](https://hackerone.com/bl0rph) | 2026-10-28 |
+| 28 | [3962925](../reports/3962925.md) | Launchpad file read leaks production keys | Critical — CVSS 9.6 | — | 4 | [bl0rph](https://hackerone.com/bl0rph) | 2026-10-28 |
+| 29 | [3938691](../reports/3938691.md) | Image upload reaches TIFF/JPEG heap overwrite (potential RCE | Critical — CVSS 9.1 | — | 4 | [laudas](https://hackerone.com/laudas) | 2026-11-17 |
 | 30 | [3079738](../reports/3079738.md) | Two click Account Takeover  | High — CVSS 8.1 | — | 77 | [fr4via](https://hackerone.com/fr4via) | 2025-11-11 |
 | 31 | [1010132](../reports/1010132.md) | Possible DOM XSS on app.hey.com | High | — | 68 | [enigmaticjohn](https://hackerone.com/enigmaticjohn) | 2020-10-27 |
 | 32 | [403602](../reports/403602.md) | Attachments may be hijacked via AppCache+CookieBombing trick | High | — | 57 | [hudmi](https://hackerone.com/hudmi) | 2020-11-26 |
@@ -43,13 +43,13 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 37 | [4175245](../reports/4175245.md) | Cross-account stored XSS on app.basecamp.com leads to persis | High — CVSS 8.7 | — | 14 | [matty69v](https://hackerone.com/matty69v) | 2026-11-13 |
 | 38 | [4035023](../reports/4035023.md) | Ordinary HEY user can make HEY originate authenticated mail  | High — CVSS 7.0 | — | 8 | [gachikuku](https://hackerone.com/gachikuku) | 2026-10-20 |
 | 39 | [3935469](../reports/3935469.md) | OpenEXR heap overwrite in video poster worker | High — CVSS 8.5 | — | 7 | [laudas](https://hackerone.com/laudas) | 2026-12-15 |
-| 40 | [3999856](../reports/3999856.md) | A third-party Basecamp OAuth token mints a full launchpad we | High — CVSS 8.0 | — | 5 | [deivizzzz](https://hackerone.com/deivizzzz) | 2026-10-30 |
-| 41 | [3934748](../reports/3934748.md) | MagicYUV heap overwrite in video analyzer (Very likely RCE) | High — CVSS 8.5 | — | 5 | [laudas](https://hackerone.com/laudas) | 2026-12-15 |
-| 42 | [3955956](../reports/3955956.md) | launchpad.37signals.com OAuth AS issues victim-bound credent | High — CVSS 8.0 | — | 5 | [rootaccessxvv](https://hackerone.com/rootaccessxvv) | 2026-10-30 |
+| 40 | [3934748](../reports/3934748.md) | MagicYUV heap overwrite in video analyzer (Very likely RCE) | High — CVSS 8.5 | — | 5 | [laudas](https://hackerone.com/laudas) | 2026-12-15 |
+| 41 | [3955956](../reports/3955956.md) | launchpad.37signals.com OAuth AS issues victim-bound credent | High — CVSS 8.0 | — | 5 | [rootaccessxvv](https://hackerone.com/rootaccessxvv) | 2026-10-30 |
+| 42 | [3999856](../reports/3999856.md) | A third-party Basecamp OAuth token mints a full launchpad we | High — CVSS 8.0 | — | 5 | [deivizzzz](https://hackerone.com/deivizzzz) | 2026-10-30 |
 | 43 | [3979217](../reports/3979217.md) |  Cross-account webhook takeover: PUT and DELETE on /<account | High — CVSS 8.3 | — | 4 | [deivizzzz](https://hackerone.com/deivizzzz) | 2026-10-30 |
-| 44 | [3939400](../reports/3939400.md) | HEY PDF preview reaches Type3 glyph heap overwrite | High — CVSS 8.0 | — | 3 | [laudas](https://hackerone.com/laudas) | 2026-12-18 |
-| 45 | [3943339](../reports/3943339.md) | One-click cross-account JavaScript execution steals a victim | High — CVSS 8.7 | — | 3 | [pirikara](https://hackerone.com/pirikara) | 2026-10-02 |
-| 46 | [3957761](../reports/3957761.md) | Avatar upload reaches libwmf command-execution primitive | High — CVSS 8.5 | — | 3 | [laudas](https://hackerone.com/laudas) | 2026-12-19 |
+| 44 | [3943339](../reports/3943339.md) | One-click cross-account JavaScript execution steals a victim | High — CVSS 8.7 | — | 3 | [pirikara](https://hackerone.com/pirikara) | 2026-10-02 |
+| 45 | [3957761](../reports/3957761.md) | Avatar upload reaches libwmf command-execution primitive | High — CVSS 8.5 | — | 3 | [laudas](https://hackerone.com/laudas) | 2026-12-19 |
+| 46 | [3939400](../reports/3939400.md) | HEY PDF preview reaches Type3 glyph heap overwrite | High — CVSS 8.0 | — | 3 | [laudas](https://hackerone.com/laudas) | 2026-12-18 |
 | 47 | [3981292](../reports/3981292.md) | Cross-account XSS on app.basecamp.com: oEmbed option injecti | High — CVSS 8.7 | — | 1 | [deivizzzz](https://hackerone.com/deivizzzz) | 2026-10-28 |
 | 48 | [4370447](../reports/4370447.md) | A crafted message or email reply could act as the person ope | High — CVSS 7.3 | — | 1 | [0fflin3](https://hackerone.com/0fflin3) | 2026-12-30 |
 | 49 | [2516732](../reports/2516732.md) | Account takeover via insecure intent handling   | Medium — CVSS 6.8 | — | 134 | [fr4via](https://hackerone.com/fr4via) | 2024-05-30 |

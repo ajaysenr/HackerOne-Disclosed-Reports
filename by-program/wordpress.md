@@ -10,8 +10,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 4 | [291878](../reports/291878.md) | Arbitrary file deletion in wp-core - guides towards RCE and  | Critical — CVSS 9.9 | — | 17 | [b258ea62bf297b02afa9854](https://hackerone.com/b258ea62bf297b02afa9854) | 2018-08-29 |
 | 5 | [3931777](../reports/3931777.md) | Author → arbitrary file deletion anywhere on disk (site take | Critical — CVSS 9.9 | — | 12 | [jakubk](https://hackerone.com/jakubk) | 2026-08-28 |
 | 6 | [4195623](../reports/4195623.md) | Secrets API derives root-key wrapping key from a public tran | Critical — CVSS 9.3 | — | 4 | [eduardom](https://hackerone.com/eduardom) | 2026-12-23 |
-| 7 | [3931771](../reports/3931771.md) | Author → stored XSS in wp-admin: unescaped sub-size filename | Critical — CVSS 9.0 | — | 3 | [jakubk](https://hackerone.com/jakubk) | 2026-08-28 |
-| 8 | [3801107](../reports/3801107.md) | Unauthenticated disclosure of private and hidden forum conte | Critical — CVSS 9.3 | — | 3 | [winstoncrooker](https://hackerone.com/winstoncrooker) | 2026-10-12 |
+| 7 | [3801107](../reports/3801107.md) | Unauthenticated disclosure of private and hidden forum conte | Critical — CVSS 9.3 | — | 3 | [winstoncrooker](https://hackerone.com/winstoncrooker) | 2026-10-12 |
+| 8 | [3931771](../reports/3931771.md) | Author → stored XSS in wp-admin: unescaped sub-size filename | Critical — CVSS 9.0 | — | 3 | [jakubk](https://hackerone.com/jakubk) | 2026-08-28 |
 | 9 | [643908](../reports/643908.md) | Stored XSS Vulnerability | High | — | 402 | [ali](https://hackerone.com/ali) | 2019-07-18 |
 | 10 | [659419](../reports/659419.md) | Reflected XSS on https://make.wordpress.org via 'channel' pa | High | — | 96 | [gnux](https://hackerone.com/gnux) | 2019-08-26 |
 | 11 | [428019](../reports/428019.md) | CSRF to HTML Injection in Comments | High | — | 95 | [simonscannell](https://hackerone.com/simonscannell) | 2019-05-13 |
@@ -23,18 +23,18 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 17 | [203515](../reports/203515.md) | Wordpress 4.7.2 - Two XSS in Media Upload when file too larg | High | — | 23 | [skansing](https://hackerone.com/skansing) | 2017-07-17 |
 | 18 | [187520](../reports/187520.md) | Wordpress 4.7 - CSRF -> HTTP SSRF any private ip:port and ba | High | — | 21 | [skansing](https://hackerone.com/skansing) | 2017-11-20 |
 | 19 | [633231](../reports/633231.md) | pre-auth Stored XSS in comments via javascript: url when adm | High | — | 12 | [simonscannell](https://hackerone.com/simonscannell) | 2020-08-18 |
-| 20 | [250837](../reports/250837.md) | Stored xss via template injection | High | — | 11 | [morningstar](https://hackerone.com/morningstar) | 2017-12-11 |
-| 21 | [4145445](../reports/4145445.md) | Unauthenticated disclosure of trashed/draft post content via | High | — | 11 | [mrpsycho04](https://hackerone.com/mrpsycho04) | 2026-12-03 |
+| 20 | [4145445](../reports/4145445.md) | Unauthenticated disclosure of trashed/draft post content via | High | — | 11 | [mrpsycho04](https://hackerone.com/mrpsycho04) | 2026-12-03 |
+| 21 | [250837](../reports/250837.md) | Stored xss via template injection | High | — | 11 | [morningstar](https://hackerone.com/morningstar) | 2017-12-11 |
 | 22 | [183568](../reports/183568.md) | [Buddypress] Arbitrary File Deletion through bp_avatar_set | High — CVSS 7.7 | — | 9 | [mopman](https://hackerone.com/mopman) | 2017-08-22 |
-| 23 | [299112](../reports/299112.md) | MediaElements XSS | High | — | 9 | [shay12tg](https://hackerone.com/shay12tg) | 2018-02-15 |
-| 24 | [754352](../reports/754352.md) | Stored XSS on Wordpress 5.3 via Title Post | High | — | 9 | [muhammaddaffa](https://hackerone.com/muhammaddaffa) | 2019-12-10 |
+| 23 | [754352](../reports/754352.md) | Stored XSS on Wordpress 5.3 via Title Post | High | — | 9 | [muhammaddaffa](https://hackerone.com/muhammaddaffa) | 2019-12-10 |
+| 24 | [299112](../reports/299112.md) | MediaElements XSS | High | — | 9 | [shay12tg](https://hackerone.com/shay12tg) | 2018-02-15 |
 | 25 | [388254](../reports/388254.md) | Account takeover vulnerability by editor role privileged use | High | — | 8 | [rewanth_cool](https://hackerone.com/rewanth_cool) | 2018-09-03 |
 | 26 | [4203838](../reports/4203838.md) | Unauthenticated Stored XSS via SVG Thumbnail Proxy on api.op | High | — | 6 | [dark_river](https://hackerone.com/dark_river) | 2026-12-17 |
 | 27 | [4032763](../reports/4032763.md) | Unauthenticated exposure of GatherPress online meeting URL v | High — CVSS 7.8 | — | 5 | [0xbs0d27](https://hackerone.com/0xbs0d27) | 2026-12-05 |
 | 28 | [3942522](../reports/3942522.md) | wordpress.org Rosetta: invite stores unvalidated role — Edit | High — CVSS 8.7 | — | 5 | [0xbs0d27](https://hackerone.com/0xbs0d27) | 2026-11-05 |
 | 29 | [3941626](../reports/3941626.md) | Instamojo CampTix: fail-open MAC + webhook Credit without bi | High — CVSS 8.7 | — | 4 | [0xbs0d27](https://hackerone.com/0xbs0d27) | 2026-11-05 |
-| 30 | [3871816](../reports/3871816.md) | Unauthenticated private CSV export of Meetup organizer PII v | High — CVSS 8.7 | — | 4 | [0xbs0d27](https://hackerone.com/0xbs0d27) | 2026-11-05 |
-| 31 | [263718](../reports/263718.md) | Wordpress 4.8.1 - Rogue editor leads to RCE. And the risks o | High | — | 4 | [skansing](https://hackerone.com/skansing) | 2017-10-04 |
+| 30 | [263718](../reports/263718.md) | Wordpress 4.8.1 - Rogue editor leads to RCE. And the risks o | High | — | 4 | [skansing](https://hackerone.com/skansing) | 2017-10-04 |
+| 31 | [3871816](../reports/3871816.md) | Unauthenticated private CSV export of Meetup organizer PII v | High — CVSS 8.7 | — | 4 | [0xbs0d27](https://hackerone.com/0xbs0d27) | 2026-11-05 |
 | 32 | [3923967](../reports/3923967.md) | WordPress 7.1 Media Processing Race Enables Persistent PHP F | High | — | 3 | [mappymappy123](https://hackerone.com/mappymappy123) | 2026-10-21 |
 | 33 | [228854](../reports/228854.md) | WordPress Automatic Update Protocol Does Not Authenticate Up | High — CVSS 8.1 | — | 2 | [paragonie-scott](https://hackerone.com/paragonie-scott) | 2019-07-22 |
 | 34 | [4152553](../reports/4152553.md) | Unauthenticated Disclosure of Private, Draft, and Password-P | High | — | 1 | [0x200notfound](https://hackerone.com/0x200notfound) | 2026-11-05 |
@@ -47,9 +47,9 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 41 | [230234](../reports/230234.md) | [mercantile.wordpress.org] Reflected XSS via AngularJS Templ | Medium | — | 29 | [ysx](https://hackerone.com/ysx) | 2017-06-14 |
 | 42 | [881918](../reports/881918.md) | Authenticated Stored Cross-site Scripting in bbPress | Medium | — | 24 | [whoisbinit](https://hackerone.com/whoisbinit) | 2020-06-29 |
 | 43 | [179695](../reports/179695.md) | XSS via unicode characters in upload filename | Medium | — | 23 | [kahoots](https://hackerone.com/kahoots) | 2020-08-28 |
-| 44 | [270060](../reports/270060.md) | Reflected Swf XSS In ( plugins.svn.wordpress.org ) | Medium | — | 21 | [m7mdharoun](https://hackerone.com/m7mdharoun) | 2018-09-27 |
-| 45 | [230435](../reports/230435.md) | DOM Based XSS In mercantile.wordpress.org | Medium — CVSS 5.4 | — | 21 | [pabster](https://hackerone.com/pabster) | 2017-06-14 |
-| 46 | [204513](../reports/204513.md) | Infrastructure - Photon - SSRF | Medium | — | 21 | [skansing](https://hackerone.com/skansing) | 2017-07-17 |
+| 44 | [230435](../reports/230435.md) | DOM Based XSS In mercantile.wordpress.org | Medium — CVSS 5.4 | — | 21 | [pabster](https://hackerone.com/pabster) | 2017-06-14 |
+| 45 | [204513](../reports/204513.md) | Infrastructure - Photon - SSRF | Medium | — | 21 | [skansing](https://hackerone.com/skansing) | 2017-07-17 |
+| 46 | [270060](../reports/270060.md) | Reflected Swf XSS In ( plugins.svn.wordpress.org ) | Medium | — | 21 | [m7mdharoun](https://hackerone.com/m7mdharoun) | 2018-09-27 |
 | 47 | [460911](../reports/460911.md) | [FG-VD-18-165] Wordpress Cross-Site Scripting Vulnerability  | Medium — CVSS 6.4 | — | 20 | [yzy9951](https://hackerone.com/yzy9951) | 2019-10-11 |
 | 48 | [881855](../reports/881855.md) | Arbitrary change of blog's background image via CSRF | Medium — CVSS 6.4 | — | 20 | [erwan_lr](https://hackerone.com/erwan_lr) | 2020-12-14 |
 | 49 | [221893](../reports/221893.md) | XSS in the search bar of mercantile.wordpress.org | Medium | — | 19 | [codertom](https://hackerone.com/codertom) | 2017-05-20 |
@@ -67,16 +67,16 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 61 | [4118800](../reports/4118800.md) | CampTix "require login" bypass on WordCamp sites: anonymous  | Medium | — | 7 | [hackwithrijul](https://hackerone.com/hackwithrijul) | 2026-12-10 |
 | 62 | [282176](../reports/282176.md) | Unauthenticated hidden groups disclosure via Ajax groups sea | Medium — CVSS 6.1 | — | 6 | [jdgrimes](https://hackerone.com/jdgrimes) | 2017-11-02 |
 | 63 | [837018](../reports/837018.md) | Privilege Escalation in BuddyPress core allows Moderate to A | Medium | — | 6 | [hoangkien1020](https://hackerone.com/hoangkien1020) | 2020-05-22 |
-| 64 | [914232](../reports/914232.md) | CSRF on comment post | Medium — CVSS 4.2 | — | 5 | [lamscun](https://hackerone.com/lamscun) | 2020-07-16 |
+| 64 | [836187](../reports/836187.md) | CSRF in Profile Fields allows deleting any field in BuddyPre | Medium | — | 5 | [hoangkien1020](https://hackerone.com/hoangkien1020) | 2020-05-22 |
 | 65 | [3893632](../reports/3893632.md) | Unauthenticated disclosure of draft/private/pending post tit | Medium — CVSS 5.3 | — | 5 | [jakubk](https://hackerone.com/jakubk) | 2026-09-28 |
-| 66 | [3909875](../reports/3909875.md) | API Key Masking | Medium — CVSS 6.9 | — | 5 | [nm_khan](https://hackerone.com/nm_khan) | 2026-12-21 |
-| 67 | [836187](../reports/836187.md) | CSRF in Profile Fields allows deleting any field in BuddyPre | Medium | — | 5 | [hoangkien1020](https://hackerone.com/hoangkien1020) | 2020-05-22 |
+| 66 | [914232](../reports/914232.md) | CSRF on comment post | Medium — CVSS 4.2 | — | 5 | [lamscun](https://hackerone.com/lamscun) | 2020-07-16 |
+| 67 | [3909875](../reports/3909875.md) | API Key Masking | Medium — CVSS 6.9 | — | 5 | [nm_khan](https://hackerone.com/nm_khan) | 2026-12-21 |
 | 68 | [4043537](../reports/4043537.md) | CampTix [camptix_private]: the view token is derived from th | Medium — CVSS 6.3 | — | 4 | [jakubk](https://hackerone.com/jakubk) | 2026-10-30 |
 | 69 | [221734](../reports/221734.md) | Administrator(s) Information disclosure via JSON on wordpres | Medium | — | 4 | [596a96cc7bf9108cd896f33c4](https://hackerone.com/596a96cc7bf9108cd896f33c4) | 2017-04-19 |
-| 70 | [3892948](../reports/3892948.md) | Broken access control: any member can self-assign arbitrary  | Medium — CVSS 6.4 | — | 3 | [jakubk](https://hackerone.com/jakubk) | 2026-11-22 |
-| 71 | [3878399](../reports/3878399.md) | Large-site Quick Edit reparses a Contributor display name in | Medium | — | 3 | [mappymappy123](https://hackerone.com/mappymappy123) | 2026-10-21 |
-| 72 | [276105](../reports/276105.md) | Stored XSS in WordPress | Medium | — | 3 | [abdullah](https://hackerone.com/abdullah) | 2018-02-02 |
-| 73 | [4029867](../reports/4029867.md) | WordCamp Meta gpre: password-protected event RSVP list reada | Medium — CVSS 6.9 | — | 3 | [0xbs0d27](https://hackerone.com/0xbs0d27) | 2026-11-05 |
+| 70 | [3878399](../reports/3878399.md) | Large-site Quick Edit reparses a Contributor display name in | Medium | — | 3 | [mappymappy123](https://hackerone.com/mappymappy123) | 2026-10-21 |
+| 71 | [276105](../reports/276105.md) | Stored XSS in WordPress | Medium | — | 3 | [abdullah](https://hackerone.com/abdullah) | 2018-02-02 |
+| 72 | [4029867](../reports/4029867.md) | WordCamp Meta gpre: password-protected event RSVP list reada | Medium — CVSS 6.9 | — | 3 | [0xbs0d27](https://hackerone.com/0xbs0d27) | 2026-11-05 |
+| 73 | [3892948](../reports/3892948.md) | Broken access control: any member can self-assign arbitrary  | Medium — CVSS 6.4 | — | 3 | [jakubk](https://hackerone.com/jakubk) | 2026-11-22 |
 | 74 | [3933198](../reports/3933198.md) | wordpress.org/openverse/: unauthenticated open redirect — `s | Medium — CVSS 6.1 | — | 2 | [jakubk](https://hackerone.com/jakubk) | 2026-10-30 |
 | 75 | [4053546](../reports/4053546.md) | Information Disclosure - Unauthen Leak Private Content | Medium | — | 1 | [thewindghost](https://hackerone.com/thewindghost) | 2026-10-10 |
 | 76 | [592316](../reports/592316.md) | Stored XSS on byddypress Plug-in via groups name | Low | — | 132 | [yxw21](https://hackerone.com/yxw21) | 2019-07-27 |
@@ -94,8 +94,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 88 | [264125](../reports/264125.md) | Clickjacking mercantile.wordpress.org | Low | — | 12 | [villagelad](https://hackerone.com/villagelad) | 2017-09-08 |
 | 89 | [384112](../reports/384112.md) | xss - reflected | Low | — | 10 | [arunthelegion](https://hackerone.com/arunthelegion) | 2018-07-24 |
 | 90 | [4127368](../reports/4127368.md) | CampTix partial refunds (#2185) can be raced: parallel refun | Low | — | 9 | [hackwithrijul](https://hackerone.com/hackwithrijul) | 2026-12-10 |
-| 91 | [224556](../reports/224556.md) | Self-XSS in WordPress Editor Link Modal | Low | — | 8 | [0xbarq](https://hackerone.com/0xbarq) | 2017-11-08 |
-| 92 | [258283](../reports/258283.md) | Clickjacking - https://mercantile.wordpress.org/ | Low | — | 8 | [giantfire](https://hackerone.com/giantfire) | 2017-08-28 |
+| 91 | [258283](../reports/258283.md) | Clickjacking - https://mercantile.wordpress.org/ | Low | — | 8 | [giantfire](https://hackerone.com/giantfire) | 2017-08-28 |
+| 92 | [224556](../reports/224556.md) | Self-XSS in WordPress Editor Link Modal | Low | — | 8 | [0xbarq](https://hackerone.com/0xbarq) | 2017-11-08 |
 | 93 | [222224](../reports/222224.md) | Stored but [SELF] XSS in mercantile.wordpress.org | Low | — | 8 | [codertom](https://hackerone.com/codertom) | 2017-05-26 |
 | 94 | [277502](../reports/277502.md) | [BuddyPress 2.9.1] Open Redirect via "wp_http_referer" param | Low | — | 7 | [ysx](https://hackerone.com/ysx) | 2017-11-02 |
 | 95 | [3863343](../reports/3863343.md) | DOM-based XSS in playground.wordpress.net (/scope:*/wp-inclu | Low | — | 3 | [ariverapoblet](https://hackerone.com/ariverapoblet) | 2026-11-11 |
@@ -106,11 +106,11 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 100 | [221507](../reports/221507.md) | Multiple stored XSS in WordPress | None | — | 35 | [opnsec](https://hackerone.com/opnsec) | 2018-11-16 |
 | 101 | [149589](../reports/149589.md) | CSRF to add admin [wordpress] | None | — | 15 | [abdullah](https://hackerone.com/abdullah) | 2017-06-30 |
 | 102 | [309714](../reports/309714.md) | [support.wordcamp.org] - publicly accessible .svn repository | None | — | 12 | [kazan71p](https://hackerone.com/kazan71p) | 2018-02-01 |
-| 103 | [682344](../reports/682344.md) | Parameter tampering : Price Manipulation of Products | None | — | 9 | [ashketchum](https://hackerone.com/ashketchum) | 2019-08-29 |
-| 104 | [355773](../reports/355773.md) | XSS on support.wordcamp.org in ajax-quote.php | None | — | 9 | [mopman](https://hackerone.com/mopman) | 2018-07-23 |
+| 103 | [355773](../reports/355773.md) | XSS on support.wordcamp.org in ajax-quote.php | None | — | 9 | [mopman](https://hackerone.com/mopman) | 2018-07-23 |
+| 104 | [682344](../reports/682344.md) | Parameter tampering : Price Manipulation of Products | None | — | 9 | [ashketchum](https://hackerone.com/ashketchum) | 2019-08-29 |
 | 105 | [224214](../reports/224214.md) | Lack of Password Confirmation when Changing Password and Ema | None | — | 7 | [0xspade](https://hackerone.com/0xspade) | 2017-04-28 |
 | 106 | [153093](../reports/153093.md) | WordPress core  - Denial of Service via Cross Site Request F | None | — | 6 | [spipm](https://hackerone.com/spipm) | 2017-11-16 |
-| 107 | [267075](../reports/267075.md) | Clickjacking irclogs.wordpress.org | None | — | 2 | [sameull](https://hackerone.com/sameull) | 2017-10-12 |
-| 108 | [4100259](../reports/4100259.md) | Stored XSS in the Classic block element path | None | — | 2 | [pinkdraconian](https://hackerone.com/pinkdraconian) | 2026-11-11 |
+| 107 | [4100259](../reports/4100259.md) | Stored XSS in the Classic block element path | None | — | 2 | [pinkdraconian](https://hackerone.com/pinkdraconian) | 2026-11-11 |
+| 108 | [267075](../reports/267075.md) | Clickjacking irclogs.wordpress.org | None | — | 2 | [sameull](https://hackerone.com/sameull) | 2017-10-12 |
 | 109 | [3460138](../reports/3460138.md) | Open Email Relay on WordPress Gutenberg Plugin via formActio | None | — | 1 | [zadwon](https://hackerone.com/zadwon) | 2026-11-08 |
 | 110 | [282843](../reports/282843.md) | UnResolved ChangeSet are Visible to Public That also Causes  | None | — | 1 | [hackerwahab](https://hackerone.com/hackerwahab) | 2018-02-05 |
