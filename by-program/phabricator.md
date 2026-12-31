@@ -16,8 +16,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 10 | [3930](../reports/3930.md) | OAuth Stealing Attack (New) | None | $400 | 9 | [krangbuster](https://hackerone.com/krangbuster) | 2014-04-13 |
 | 11 | [850114](../reports/850114.md) | SSRF in notifications.server configuration | Medium — CVSS 4.7 | $300 | 28 | [codeprivate](https://hackerone.com/codeprivate) | 2020-05-15 |
 | 12 | [202499](../reports/202499.md) | User with only Viewing Privilege can send message to Room | Low | $300 | 14 | [lucasveigaf](https://hackerone.com/lucasveigaf) | 2017-02-01 |
-| 13 | [434116](../reports/434116.md) | Exposing voting results on the Slowvote application without  | Low | $300 | 12 | [mishre](https://hackerone.com/mishre) | 2018-11-05 |
-| 14 | [317243](../reports/317243.md) | Window.opener fix bypass | Low | $300 | 12 | [mishre](https://hackerone.com/mishre) | 2018-02-18 |
+| 13 | [317243](../reports/317243.md) | Window.opener fix bypass | Low | $300 | 12 | [mishre](https://hackerone.com/mishre) | 2018-02-18 |
+| 14 | [434116](../reports/434116.md) | Exposing voting results on the Slowvote application without  | Low | $300 | 12 | [mishre](https://hackerone.com/mishre) | 2018-11-05 |
 | 15 | [661978](../reports/661978.md) | IDOR bug to See hidden slowvote of any user even when you do | None | $300 | 34 | [ranjit_p](https://hackerone.com/ranjit_p) | 2019-08-29 |
 | 16 | [774](../reports/774.md) | Log in a user to another account | None | $300 | 21 | [dawidczagan](https://hackerone.com/dawidczagan) | 2014-02-22 |
 | 17 | [306414](../reports/306414.md) | Window.opener protection  Bypass | None | $300 | 19 | [ranjit_p](https://hackerone.com/ranjit_p) | 2018-02-17 |
@@ -56,16 +56,16 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 50 | [28792](../reports/28792.md) | Content Spoofing through URL | None | — | 5 | [shahmeer-amir](https://hackerone.com/shahmeer-amir) | 2014-09-20 |
 | 51 | [203614](../reports/203614.md) | Enumerating emails through "Forgot Password" form | None | — | 5 | [denispugachev](https://hackerone.com/denispugachev) | 2017-02-06 |
 | 52 | [1563142](../reports/1563142.md) | Slowvote and Countdown can cause Denial of Service due to re | None | — | 5 | [dyls](https://hackerone.com/dyls) | 2022-05-09 |
-| 53 | [22858](../reports/22858.md) | Password Reset Links Not Expiring | None | — | 4 | [andi_r](https://hackerone.com/andi_r) | 2014-09-06 |
-| 54 | [156196](../reports/156196.md) | Error page Text Injection. | None | — | 4 | [akshay_raj](https://hackerone.com/akshay_raj) | 2016-08-25 |
-| 55 | [139965](../reports/139965.md) | No authentication required to add an email address. | None | — | 3 | [apok](https://hackerone.com/apok) | 2016-05-27 |
-| 56 | [164483](../reports/164483.md) | link reset problem | None | — | 3 | [pradeepsmehta](https://hackerone.com/pradeepsmehta) | 2016-08-30 |
-| 57 | [27564](../reports/27564.md) | Content spoofing | None | — | 3 | [djadmin](https://hackerone.com/djadmin) | 2014-09-11 |
-| 58 | [203658](../reports/203658.md) | Restricted file access when it exists in old versions of tas | None | — | 3 | [denispugachev](https://hackerone.com/denispugachev) | 2017-02-06 |
-| 59 | [220909](../reports/220909.md) | Autoclose can close any task regardless of policies/spaces | None | — | 3 | [almanac](https://hackerone.com/almanac) | 2017-04-24 |
-| 60 | [50537](../reports/50537.md) | Server Side Request Forgery in macro creation | None | — | 3 | [haquaman](https://hackerone.com/haquaman) | 2015-03-09 |
-| 61 | [26758](../reports/26758.md) | Password Policy issue | None | — | 3 | [shahmeer-amir](https://hackerone.com/shahmeer-amir) | 2014-10-02 |
-| 62 | [21064](../reports/21064.md) | Back - Refresh - Attack To  Obtain User Credentials | None | — | 3 | [xtross1](https://hackerone.com/xtross1) | 2014-07-23 |
+| 53 | [156196](../reports/156196.md) | Error page Text Injection. | None | — | 4 | [akshay_raj](https://hackerone.com/akshay_raj) | 2016-08-25 |
+| 54 | [22858](../reports/22858.md) | Password Reset Links Not Expiring | None | — | 4 | [andi_r](https://hackerone.com/andi_r) | 2014-09-06 |
+| 55 | [26758](../reports/26758.md) | Password Policy issue | None | — | 3 | [shahmeer-amir](https://hackerone.com/shahmeer-amir) | 2014-10-02 |
+| 56 | [220909](../reports/220909.md) | Autoclose can close any task regardless of policies/spaces | None | — | 3 | [almanac](https://hackerone.com/almanac) | 2017-04-24 |
+| 57 | [203658](../reports/203658.md) | Restricted file access when it exists in old versions of tas | None | — | 3 | [denispugachev](https://hackerone.com/denispugachev) | 2017-02-06 |
+| 58 | [164483](../reports/164483.md) | link reset problem | None | — | 3 | [pradeepsmehta](https://hackerone.com/pradeepsmehta) | 2016-08-30 |
+| 59 | [21064](../reports/21064.md) | Back - Refresh - Attack To  Obtain User Credentials | None | — | 3 | [xtross1](https://hackerone.com/xtross1) | 2014-07-23 |
+| 60 | [139965](../reports/139965.md) | No authentication required to add an email address. | None | — | 3 | [apok](https://hackerone.com/apok) | 2016-05-27 |
+| 61 | [50537](../reports/50537.md) | Server Side Request Forgery in macro creation | None | — | 3 | [haquaman](https://hackerone.com/haquaman) | 2015-03-09 |
+| 62 | [27564](../reports/27564.md) | Content spoofing | None | — | 3 | [djadmin](https://hackerone.com/djadmin) | 2014-09-11 |
 | 63 | [2857](../reports/2857.md) | CSRF token valid even after the session logout of a particul | None | — | 2 | [anandpingsafe](https://hackerone.com/anandpingsafe) | 2014-06-26 |
 | 64 | [139626](../reports/139626.md) | Passphrase credential lock bypass | None | — | 2 | [vorpal](https://hackerone.com/vorpal) | 2016-05-18 |
 | 65 | [36112](../reports/36112.md) | Content injection  | None | — | 2 | [not_hackerone_hacker](https://hackerone.com/not_hackerone_hacker) | 2014-12-15 |
