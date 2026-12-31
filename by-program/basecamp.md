@@ -43,8 +43,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 37 | [4175245](../reports/4175245.md) | Cross-account stored XSS on app.basecamp.com leads to persis | High — CVSS 8.7 | — | 14 | [matty69v](https://hackerone.com/matty69v) | 2026-11-13 |
 | 38 | [4035023](../reports/4035023.md) | Ordinary HEY user can make HEY originate authenticated mail  | High — CVSS 7.0 | — | 8 | [gachikuku](https://hackerone.com/gachikuku) | 2026-10-20 |
 | 39 | [3935469](../reports/3935469.md) | OpenEXR heap overwrite in video poster worker | High — CVSS 8.5 | — | 7 | [laudas](https://hackerone.com/laudas) | 2026-12-15 |
-| 40 | [3934748](../reports/3934748.md) | MagicYUV heap overwrite in video analyzer (Very likely RCE) | High — CVSS 8.5 | — | 5 | [laudas](https://hackerone.com/laudas) | 2026-12-15 |
-| 41 | [3955956](../reports/3955956.md) | launchpad.37signals.com OAuth AS issues victim-bound credent | High — CVSS 8.0 | — | 5 | [rootaccessxvv](https://hackerone.com/rootaccessxvv) | 2026-10-30 |
+| 40 | [3955956](../reports/3955956.md) | launchpad.37signals.com OAuth AS issues victim-bound credent | High — CVSS 8.0 | — | 5 | [rootaccessxvv](https://hackerone.com/rootaccessxvv) | 2026-10-30 |
+| 41 | [3934748](../reports/3934748.md) | MagicYUV heap overwrite in video analyzer (Very likely RCE) | High — CVSS 8.5 | — | 5 | [laudas](https://hackerone.com/laudas) | 2026-12-15 |
 | 42 | [3999856](../reports/3999856.md) | A third-party Basecamp OAuth token mints a full launchpad we | High — CVSS 8.0 | — | 5 | [deivizzzz](https://hackerone.com/deivizzzz) | 2026-10-30 |
 | 43 | [3979217](../reports/3979217.md) |  Cross-account webhook takeover: PUT and DELETE on /<account | High — CVSS 8.3 | — | 4 | [deivizzzz](https://hackerone.com/deivizzzz) | 2026-10-30 |
 | 44 | [3943339](../reports/3943339.md) | One-click cross-account JavaScript execution steals a victim | High — CVSS 8.7 | — | 3 | [pirikara](https://hackerone.com/pirikara) | 2026-10-02 |
@@ -66,8 +66,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 60 | [1024880](../reports/1024880.md) | SSL expired subdomain leads to API swap with main and flagge | Medium | — | 15 | [babykeem](https://hackerone.com/babykeem) | 2020-12-03 |
 | 61 | [4211547](../reports/4211547.md) | 37signals ID account takeover: Launchpad /authenticate leaks | Medium — CVSS 6.8 | — | 8 | [matty69v](https://hackerone.com/matty69v) | 2026-12-13 |
 | 62 | [3972760](../reports/3972760.md) | Open redirect on app.hey.com bypasses HEY desktop's internal | Medium — CVSS 6.1 | — | 5 | [nasrysami](https://hackerone.com/nasrysami) | 2026-10-15 |
-| 63 | [4379483](../reports/4379483.md) | A malicious website could trick someone into giving it acces | Medium — CVSS 6.8 | — | 1 | [z3phyrus](https://hackerone.com/z3phyrus) | 2026-12-30 |
-| 64 | [4379876](../reports/4379876.md) | A malicious website could run its code in HEY Calendar after | Medium | — | 1 | [z3phyrus](https://hackerone.com/z3phyrus) | 2026-12-30 |
+| 63 | [4379876](../reports/4379876.md) | A malicious website could run its code in HEY Calendar after | Medium | — | 1 | [z3phyrus](https://hackerone.com/z3phyrus) | 2026-12-30 |
+| 64 | [4379483](../reports/4379483.md) | A malicious website could trick someone into giving it acces | Medium — CVSS 6.8 | — | 1 | [z3phyrus](https://hackerone.com/z3phyrus) | 2026-12-30 |
 | 65 | [1241849](../reports/1241849.md) | Information Disclosure .htaccess accesible for public | Low | — | 76 | [aloneh1](https://hackerone.com/aloneh1) | 2021-07-18 |
 | 66 | [1253926](../reports/1253926.md) | Domain Takeover [3737signals.com] | Low | — | 47 | [mrmax4o4](https://hackerone.com/mrmax4o4) | 2021-08-13 |
 | 67 | [981796](../reports/981796.md) | Information Disclosure of Garbage Collection Cycle | Low | — | 33 | [ahmd_halabi](https://hackerone.com/ahmd_halabi) | 2020-11-04 |

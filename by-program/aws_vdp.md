@@ -34,8 +34,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 28 | [2972435](../reports/2972435.md) | Non-Production API Endpoints for the cloudwatch Service Fail | Medium — CVSS 5.0 | — | 23 | [nick_frichette_dd](https://hackerone.com/nick_frichette_dd) | 2025-04-25 |
 | 29 | [3029552](../reports/3029552.md) | Non-Production API Endpoints for the Global Accelerator Serv | Medium | — | 23 | [nick_frichette_dd](https://hackerone.com/nick_frichette_dd) | 2025-05-28 |
 | 30 | [3419587](../reports/3419587.md) | AWS Auto Scaling Service Reporting "AWS Internal" for CloudT | Medium | — | 23 | [nick_frichette_dd](https://hackerone.com/nick_frichette_dd) | 2026-01-05 |
-| 31 | [2805173](../reports/2805173.md) | A potential risk in the cloudFrontExtensionsConsole which ca | Medium — CVSS 6.5 | — | 21 | [zolaer9527](https://hackerone.com/zolaer9527) | 2024-11-19 |
-| 32 | [3042588](../reports/3042588.md) | Non-Production API Endpoints for the Health Service Fail to  | Medium — CVSS 5.0 | — | 21 | [nick_frichette_dd](https://hackerone.com/nick_frichette_dd) | 2025-05-28 |
+| 31 | [3042588](../reports/3042588.md) | Non-Production API Endpoints for the Health Service Fail to  | Medium — CVSS 5.0 | — | 21 | [nick_frichette_dd](https://hackerone.com/nick_frichette_dd) | 2025-05-28 |
+| 32 | [2805173](../reports/2805173.md) | A potential risk in the cloudFrontExtensionsConsole which ca | Medium — CVSS 6.5 | — | 21 | [zolaer9527](https://hackerone.com/zolaer9527) | 2024-11-19 |
 | 33 | [3072841](../reports/3072841.md) | Amazon Pinpoint SMS and Voice, version 2  Service Reporting  | Medium | — | 18 | [nick_frichette_dd](https://hackerone.com/nick_frichette_dd) | 2025-05-28 |
 | 34 | [3418966](../reports/3418966.md) | Non-Production API Endpoints for the AI Ops Service Fails to | Medium | — | 18 | [nick_frichette_dd](https://hackerone.com/nick_frichette_dd) | 2026-01-06 |
 | 35 | [3031512](../reports/3031512.md) | Non-Production API Endpoints for the Glue Service Fail to Lo | Medium | — | 18 | [nick_frichette_dd](https://hackerone.com/nick_frichette_dd) | 2025-04-25 |
@@ -48,10 +48,10 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 42 | [3632577](../reports/3632577.md) | Bedrock AgentCore Starter Toolkit Creates Gateway IAM Roles  | Medium | — | 3 | [mistercloudsec](https://hackerone.com/mistercloudsec) | 2026-07-15 |
 | 43 | [4077800](../reports/4077800.md) | Unescaped consent-prompt renderer (HTML()) enables concealed | Medium | — | 3 | [hope_no_dupe](https://hackerone.com/hope_no_dupe) | 2026-11-06 |
 | 44 | [3780277](../reports/3780277.md) | Non-Production API Endpoints for the Amazon S3 Tables Servic | Medium | — | 3 | [nick_frichette_dd](https://hackerone.com/nick_frichette_dd) | 2026-07-02 |
-| 45 | [3891423](../reports/3891423.md) | Python Sandbox Escape in AWS MCP Server `run_script` | Medium — CVSS 6.4 | — | 3 | [xplo1t](https://hackerone.com/xplo1t) | 2026-11-24 |
-| 46 | [3633146](../reports/3633146.md) | Sandbox User Can Inject Rogue CA Certificate into OS Trust S | Medium | — | 3 | [mistercloudsec](https://hackerone.com/mistercloudsec) | 2026-07-28 |
-| 47 | [3719306](../reports/3719306.md) | Remote Code Execution via Command Injection in awslabs/secur | Medium | — | 2 | [davidspielmann](https://hackerone.com/davidspielmann) | 2026-12-30 |
-| 48 | [3702072](../reports/3702072.md) | bedrock-mantle.api.aws accepts Bedrock API keys outside the  | Medium | — | 2 | [mistercloudsec](https://hackerone.com/mistercloudsec) | 2026-07-14 |
+| 45 | [3633146](../reports/3633146.md) | Sandbox User Can Inject Rogue CA Certificate into OS Trust S | Medium | — | 3 | [mistercloudsec](https://hackerone.com/mistercloudsec) | 2026-07-28 |
+| 46 | [3891423](../reports/3891423.md) | Python Sandbox Escape in AWS MCP Server `run_script` | Medium — CVSS 6.4 | — | 3 | [xplo1t](https://hackerone.com/xplo1t) | 2026-11-24 |
+| 47 | [3702072](../reports/3702072.md) | bedrock-mantle.api.aws accepts Bedrock API keys outside the  | Medium | — | 2 | [mistercloudsec](https://hackerone.com/mistercloudsec) | 2026-07-14 |
+| 48 | [3719306](../reports/3719306.md) | Remote Code Execution via Command Injection in awslabs/secur | Medium | — | 2 | [davidspielmann](https://hackerone.com/davidspielmann) | 2026-12-30 |
 | 49 | [3775702](../reports/3775702.md) | Non-Production API Endpoints for the Amazon Cloudwatch Fails | Medium | — | 2 | [nick_frichette_dd](https://hackerone.com/nick_frichette_dd) | 2026-07-27 |
 | 50 | [3966599](../reports/3966599.md) | Unauthenticated go-httpbin servers : Leads to Cookie Tossing | Medium | — | 0 | [notnotnotveg](https://hackerone.com/notnotnotveg) | 2026-10-16 |
 | 51 | [3426839](../reports/3426839.md) | Unlimited Reuse of Coupon Code Allows Free Shipping on All O | Low | — | 66 | [aneeeketh](https://hackerone.com/aneeeketh) | 2026-02-09 |
@@ -64,8 +64,8 @@ Sorted by bounty amount, then severity, then votes. Reports with no bounty shown
 | 58 | [3591725](../reports/3591725.md) | SQL Injection Detection Bypass in AWS WAF Managed Rules (AWS | None | — | 36 | [killnet-edc](https://hackerone.com/killnet-edc) | 2026-04-15 |
 | 59 | [3217840](../reports/3217840.md) | Remote Code Execution in Amazon MWAA due to outdated Apache  | None | — | 24 | [ricardojoserf](https://hackerone.com/ricardojoserf) | 2025-08-14 |
 | 60 | [3620761](../reports/3620761.md) | Health check errors silently dropped when channel buffer ful | None | — | 21 | [misop00p](https://hackerone.com/misop00p) | 2026-04-07 |
-| 61 | [3620760](../reports/3620760.md) | Encryption context keys and values logged at INFO level | None | — | 19 | [misop00p](https://hackerone.com/misop00p) | 2026-04-10 |
-| 62 | [3427370](../reports/3427370.md) | Command Injection on Amazon Q Developer CLI via malicious .a | None | — | 19 | [farmer](https://hackerone.com/farmer) | 2026-01-16 |
+| 61 | [3427370](../reports/3427370.md) | Command Injection on Amazon Q Developer CLI via malicious .a | None | — | 19 | [farmer](https://hackerone.com/farmer) | 2026-01-16 |
+| 62 | [3620760](../reports/3620760.md) | Encryption context keys and values logged at INFO level | None | — | 19 | [misop00p](https://hackerone.com/misop00p) | 2026-04-10 |
 | 63 | [3577145](../reports/3577145.md) | QuickSight Authorization Bypass: Chat Agents Accessible Desp | None | — | 10 | [jcow](https://hackerone.com/jcow) | 2026-05-12 |
 | 64 | [3738654](../reports/3738654.md) |  Firecracker Out-of-bounds Read/Write Local Privilege Escala | None | — | 4 | [terrynini38514](https://hackerone.com/terrynini38514) | 2026-06-11 |
 | 65 | [3083011](../reports/3083011.md) | Private AWS AMIs are temporarily being exposed publicly | None | — | 4 | [seth_art_dd](https://hackerone.com/seth_art_dd) | 2025-05-29 |
