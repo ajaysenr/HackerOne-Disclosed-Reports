@@ -249195,6 +249195,25 @@
     "votes": 2
   },
   {
+    "id": 4199990,
+    "url": "https://hackerone.com/reports/4199990",
+    "title": "Unauthenticated Automatic Open Redirect via Whitespace Validation Bypass in /redirect",
+    "visibility": "full",
+    "program": "Khan Academy",
+    "program_handle": "khanacademy",
+    "reporter": "eng_abdallah",
+    "severity": "medium",
+    "cvss": null,
+    "weakness": "Open Redirect",
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "resolved",
+    "asset_type": null,
+    "reported_at": "2026-11-13",
+    "disclosed_at": "2026-12-31T22:05:44.835Z",
+    "votes": 3
+  },
+  {
     "id": 4203838,
     "url": "https://hackerone.com/reports/4203838",
     "title": "Unauthenticated Stored XSS via SVG Thumbnail Proxy on api.openverse.org",
