@@ -12738,6 +12738,7 @@ https://hackerone.com/reports/4180229 | Customer API leaks password-reset tokens
 https://hackerone.com/reports/4180338 | Unauthenticated API Writes  to Full IBM Software Access
 https://hackerone.com/reports/4180378 | Bulk Entitlement Management Vulnerability
 https://hackerone.com/reports/4188849 | libfilezilla reuses plaintext HTTP connection for HTTPS, exposing Authorization
+https://hackerone.com/reports/4189761 | Revoked Unix group membership remains usable by new FileZilla Server FTP sessions
 https://hackerone.com/reports/4191812 | Unauthenticated arbitrary local file read via ABCpdf on www.████████
 https://hackerone.com/reports/4191937 | IDOR: private ████████ post comments can be read and written by any authenticated user
 https://hackerone.com/reports/4193662 | Formula injection via entity names in XLS reports
