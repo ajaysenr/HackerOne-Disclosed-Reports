@@ -12792,3 +12792,4 @@ https://hackerone.com/reports/4370447 | A crafted message or email reply could a
 https://hackerone.com/reports/4378032 | Opening a malicious page could move a Basecamp account to an attacker's login
 https://hackerone.com/reports/4379483 | A malicious website could trick someone into giving it access to their HEY mailbox
 https://hackerone.com/reports/4379876 | A malicious website could run its code in HEY Calendar after an unlikely action
+https://hackerone.com/reports/4404559 | Cookie bucket scan cutoff bypasses cookie_sort_prio() and evicts newer Secure/__Host- cookies

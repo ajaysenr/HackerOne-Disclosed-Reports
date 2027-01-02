@@ -250141,5 +250141,24 @@
     "reported_at": "2026-12-28",
     "disclosed_at": "2026-12-30T11:35:46.921Z",
     "votes": 1
+  },
+  {
+    "id": 4404559,
+    "url": "https://hackerone.com/reports/4404559",
+    "title": "Cookie bucket scan cutoff bypasses cookie_sort_prio() and evicts newer Secure/__Host- cookies",
+    "visibility": "full",
+    "program": "curl",
+    "program_handle": "curl",
+    "reporter": "usef0x",
+    "severity": "low",
+    "cvss": null,
+    "weakness": null,
+    "bounty": null,
+    "cve_ids": [],
+    "substate": "not-applicable",
+    "asset_type": "SOURCE_CODE",
+    "reported_at": "2026-12-31",
+    "disclosed_at": "2027-01-01T23:11:43.237Z",
+    "votes": 0
   }
 ]
